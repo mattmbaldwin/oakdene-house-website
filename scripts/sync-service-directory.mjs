@@ -26,7 +26,30 @@ async function feed() {
   return doc;
 }
 
-const blank = v => (v === undefined || v === null || (typeof v === 'string' && v.trim() === '')) ? null : (typeof v === 'string' ? v.trim() : v);
+// Logos drawn in white on a transparent background, which vanish on a white tile, so the card shows them on the dark
+// teal one. HubEasy decides this in the browser (OrgLogo.needsDarkBox in js/org-logo.js); the website cannot, because
+// the logos are on another site and the browser will not let a page read another site's pixels. This list is the
+// same rule run once over HubEasy's org-logos/ folder (2 Dec 2026). A logo added later gets the white tile until the
+// list is rerun.
+const DARK_LOGOS = new Set(JSON.parse(await readFile(new URL('./org-logo-dark.json', import.meta.url), 'utf8')));
+
+// The organisation's logo as served by HubEasy, only when it is an image in HubEasy's org-logos/ folder.
+function logoOf(org) {
+  const url = blank(org.logo);
+  if (!url) return { logo: null, logoDark: false };
+  try {
+    const u = new URL(url), feed = new URL(FEED);
+    const path = u.pathname.replace(/^\//, '');
+    if (u.protocol !== 'https:' || u.host !== feed.host || !/^org-logos\/[A-Za-z0-9][A-Za-z0-9._-]*\.(png|jpe?g|svg|webp|gif|avif)$/i.test(path)) {
+      return { logo: null, logoDark: false };
+    }
+    return { logo: u.href, logoDark: DARK_LOGOS.has(path) };
+  } catch {
+    return { logo: null, logoDark: false };
+  }
+}
+
+const blank = v =>(v === undefined || v === null || (typeof v === 'string' && v.trim() === '')) ? null : (typeof v === 'string' ? v.trim() : v);
 
 function toService(org, svc) {
   // A service's own accounts win (Carer Gateway's page is not The Benevolent Society's); otherwise the organisation's.
@@ -41,9 +64,12 @@ function toService(org, svc) {
   return {
     serviceName: blank(svc.name),
     organisation: blank(org.name),
+    ...logoOf(org),
     category: blank(svc.category),
     categoryGroup: blank(svc.categoryGroup),
     serviceType: blank(svc.serviceType),
+    // What the service does and who it is for, written for the public in HubEasy (2 Dec 2026).
+    description: blank(svc.description),
     contact: { phone: blank(c.phone), email: blank(c.email), website: blank(c.website) },
     social,
     location: { suburb: blank(l.suburb), lga: blank(l.lga), coverage: blank(l.coverage) },

@@ -138,6 +138,10 @@ const otherDirs = directoryData.otherDirectories.filter((d: any) => d.name !== '
           const badge      = badgeVariant(coverage);
           const locText    = locationText(s.location?.suburb, s.location?.lga, coverage);
           const catVisible = showCategory(s.category, s.categoryGroup);
+          // Written for the public in HubEasy. Older copies of the file have no description, so it is optional.
+          const description = (s as { description?: string | null }).description ?? null;
+          // The organisation's logo from HubEasy; logoDark puts a white logo on the dark tile. Optional, as above.
+          const { logo = null, logoDark = false } = s as { logo?: string | null; logoDark?: boolean };
 
           const social     = s.social ?? {};
           const socialEntries = Object.entries(social).filter(([, url]) => !!url) as [string, string][];
@@ -151,11 +155,17 @@ const otherDirs = directoryData.otherDirectories.filter((d: any) => d.name !== '
               data-name={s.serviceName.toLowerCase()}
               data-org={(s.organisation ?? '').toLowerCase()}
               data-type={(s.serviceType ?? '').toLowerCase()}
+              data-desc={description ? description.toLowerCase() : undefined}
               data-group={s.categoryGroup ?? ''}
               data-coverage={coverage ?? ''}
             >
               {/* ── Header: name + badge ── */}
               <div class="svc-card__header">
+                {logo && (
+                  <div class={logoDark ? 'svc-card__logo svc-card__logo--dark' : 'svc-card__logo'}>
+                    <img src={logo} alt={`${s.organisation ?? s.serviceName} logo`} loading="lazy" decoding="async" width="56" height="56" />
+                  </div>
+                )}
                 <div class="svc-card__title-group">
                   <h3 class="svc-card__name">{s.serviceName}</h3>
                   {orgVisible && <p class="svc-card__org">{cards.byPrefix} {s.organisation}</p>}
@@ -175,6 +185,9 @@ const otherDirs = directoryData.otherDirectories.filter((d: any) => d.name !== '
                   <p class="svc-card__type">{s.serviceType}</p>
                 )}
               </div>
+
+              {/* ── Description ── */}
+              {description && <p class="svc-card__desc">{description}</p>}
 
               {/* ── Contact ── */}
               <div class="svc-card__contact">
@@ -338,6 +351,13 @@ const otherDirs = directoryData.otherDirectories.filter((d: any) => d.name !== '
 
     const cards = Array.from(cardsGrid.querySelectorAll<HTMLElement>('article.svc-card'));
 
+    // A logo that will not load (moved or removed in HubEasy) takes its tile with it rather than showing a broken image.
+    cardsGrid.querySelectorAll<HTMLImageElement>('.svc-card__logo img').forEach(img => {
+      const drop = () => img.parentElement?.remove();
+      if (img.complete && img.naturalWidth === 0) drop();
+      else img.addEventListener('error', drop, { once: true });
+    });
+
     function applyFilters() {
       const query    = searchInput.value.toLowerCase().trim();
       const group    = groupSelect.value;
@@ -350,7 +370,8 @@ const otherDirs = directoryData.otherDirectories.filter((d: any) => d.name !== '
           !query ||
           (card.dataset.name  ?? '').includes(query) ||
           (card.dataset.org   ?? '').includes(query) ||
-          (card.dataset.type  ?? '').includes(query);
+          (card.dataset.type  ?? '').includes(query) ||
+          (card.dataset.desc  ?? '').includes(query);
 
         const matchGroup    = !group    || card.dataset.group    === group;
         const matchCoverage = !coverage || card.dataset.coverage === coverage;
@@ -545,6 +566,44 @@ const otherDirs = directoryData.otherDirectories.filter((d: any) => d.name !== '
     color: var(--color-muted);
     margin-bottom: 0;
     line-height: 1.4;
+  }
+
+  /* Organisation logo (from HubEasy) */
+  .svc-card__logo {
+    flex-shrink: 0;
+    width: 56px;
+    height: 56px;
+    padding: 6px;
+    box-sizing: border-box;
+    border: 1px solid var(--color-secondary);
+    border-radius: 8px;
+    background-color: var(--color-white);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+  }
+
+  .svc-card__logo--dark {
+    background-color: var(--color-primary);
+    border-color: var(--color-primary);
+  }
+
+  .svc-card__logo img {
+    max-width: 100%;
+    max-height: 100%;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+    display: block;
+  }
+
+  /* Description */
+  .svc-card__desc {
+    font-size: 0.875rem;
+    color: var(--color-text);
+    line-height: 1.5;
+    margin-bottom: 0;
   }
 
   /* Contact */
