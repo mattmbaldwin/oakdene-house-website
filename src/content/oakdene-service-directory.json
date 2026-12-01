@@ -3,7 +3,7 @@
     "version": "v6",
     "lastVerified": "2026-12-02",
     "generatedAt": "2026-12-02",
-    "totalServices": 698,
+    "totalServices": 714,
     "source": "HubEasy service directory, synced automatically",
     "description": "ABN + ACNC links + complete socials",
     "notes": [
@@ -47,9 +47,12 @@
         "Child development",
         "Disability Services / General Disability Services",
         "Health Services / Allied Health",
-        "Housing / Homelessness"
+        "Housing / Homelessness",
+        "Children & Families",
+        "Disability Services / Disability Employment & Training Services",
+        "Sport / Field Team Sports"
       ],
-      "count": 236
+      "count": 241
     },
     {
       "name": "Mental Health & AOD",
@@ -66,7 +69,7 @@
         "Men's Services",
         "Public health service"
       ],
-      "count": 202
+      "count": 208
     },
     {
       "name": "Family, Children & DV",
@@ -93,7 +96,7 @@
         "Child development",
         "Community Services"
       ],
-      "count": 105
+      "count": 108
     },
     {
       "name": "Legal & Justice",
@@ -133,7 +136,7 @@
         "Multicultural / CALD",
         "Neighbourhood Centre"
       ],
-      "count": 59
+      "count": 60
     },
     {
       "name": "Aboriginal Services",
@@ -163,14 +166,14 @@
         "Mental Disorders",
         "Neighbourhood Centre"
       ],
-      "count": 23
+      "count": 24
     }
   ],
   "coverageTiers": [
     {
       "name": "Local",
       "definition": "Single LGA in/near Western Sydney",
-      "count": 394
+      "count": 406
     },
     {
       "name": "Regional",
@@ -209,7 +212,7 @@
     },
     {
       "name": "South Western Sydney",
-      "count": 38
+      "count": 40
     },
     {
       "name": "Inner West",
@@ -225,7 +228,7 @@
     },
     {
       "name": "Western Sydney",
-      "count": 22
+      "count": 24
     },
     {
       "name": "Hawkesbury",
@@ -251,7 +254,7 @@
     {
       "name": "Parramatta",
       "description": "Western Sydney — central CBD",
-      "count": 69
+      "count": 70
     },
     {
       "name": "Sydney",
@@ -266,7 +269,7 @@
     {
       "name": "Cumberland",
       "description": "Western Sydney — Auburn / Merrylands area",
-      "count": 30
+      "count": 31
     },
     {
       "name": "The Hills",
@@ -276,7 +279,7 @@
     {
       "name": "Canterbury-Bankstown",
       "description": "South-West Sydney",
-      "count": 56
+      "count": 59
     },
     {
       "name": "Inner West",
@@ -286,12 +289,12 @@
     {
       "name": "Penrith",
       "description": "Western Sydney — outer west",
-      "count": 45
+      "count": 46
     },
     {
       "name": "Fairfield",
       "description": "South-Western Sydney",
-      "count": 40
+      "count": 43
     },
     {
       "name": "Multi-LGA (Blacktown + Cumberland)",
@@ -316,7 +319,7 @@
     {
       "name": "Campbelltown",
       "description": "Macarthur region",
-      "count": 51
+      "count": 52
     },
     {
       "name": "Multi-LGA (Parramatta + Cumberland)",
@@ -345,7 +348,7 @@
     },
     {
       "name": "Liverpool",
-      "count": 36
+      "count": 37
     },
     {
       "name": "South Western Sydney",
@@ -381,7 +384,7 @@
     },
     {
       "name": "The Hills Shire",
-      "count": 3
+      "count": 5
     },
     {
       "name": "Across Western Sydney",
@@ -421,11 +424,11 @@
     },
     {
       "name": "Camden",
-      "count": 11
+      "count": 12
     },
     {
       "name": "Fairfield City",
-      "count": 6
+      "count": 7
     },
     {
       "name": "Bankstown (Canterbury-Bankstown)",
@@ -441,7 +444,7 @@
     },
     {
       "name": "Liverpool City",
-      "count": 4
+      "count": 5
     },
     {
       "name": "Fairfield; Canterbury-Bankstown",
@@ -4474,6 +4477,36 @@
       "listedIn": null
     },
     {
+      "serviceName": "Centre for Addiction Medicine",
+      "organisation": "Centre for Addiction Medicine",
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/centre-for-addiction-medicine.png",
+      "logoDark": false,
+      "category": "Mental Disorders",
+      "categoryGroup": "Mental Health & AOD",
+      "serviceType": "Community service",
+      "description": "A Western Sydney Local Health District drug and alcohol service offering outpatient detoxification, pharmacotherapy and counselling for people with drug and substance problems. GP referral is preferred, but people can refer themselves through the intake line. There is no fee for people with a Medicare card.",
+      "contact": {
+        "phone": "02 8860 2565",
+        "email": "wslhd-drughealthservices@health.nsw.gov.au",
+        "website": "https://www.nsw.gov.au/departments-and-agencies/wslhd/services/drug-alcohol"
+      },
+      "social": {},
+      "location": {
+        "suburb": "North Parramatta",
+        "lga": "Parramatta",
+        "coverage": "Western Sydney"
+      },
+      "identifiers": {
+        "abn": null,
+        "acncLink": null
+      },
+      "flags": {
+        "aod": true,
+        "legal": false
+      },
+      "listedIn": null
+    },
+    {
       "serviceName": "Centre for Women's, Children's and Family Health (The Benevolent Society)",
       "organisation": "The Benevolent Society",
       "logo": null,
@@ -4502,6 +4535,36 @@
       "identifiers": {
         "abn": "95 084 695 045",
         "acncLink": "https://www.acnc.gov.au/charity?search_text=95084695045"
+      },
+      "flags": {
+        "aod": false,
+        "legal": false
+      },
+      "listedIn": null
+    },
+    {
+      "serviceName": "Cerebral Palsy Alliance - Prairiewood",
+      "organisation": "Cerebral Palsy Alliance - Prairiewood",
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/cerebral-palsy-alliance-prairiewood.svg",
+      "logoDark": false,
+      "category": "Children & Families",
+      "categoryGroup": "Health & Community",
+      "serviceType": "Parenting and family support",
+      "description": "Cerebral Palsy Alliance runs the Prairiewood Marconi Lifestyles Centre on Restwell Road. It offers centre-based programs, individualised home and community supports and youth programs for teenagers and adults with cerebral palsy and similar conditions. Contact the centre directly to ask about access and funding.",
+      "contact": {
+        "phone": "(02) 8777 1777",
+        "email": "info@cerebralpalsy.org.au",
+        "website": "https://www.cerebralpalsy.org.au"
+      },
+      "social": {},
+      "location": {
+        "suburb": "Prairiewood",
+        "lga": "Fairfield City",
+        "coverage": "Local"
+      },
+      "identifiers": {
+        "abn": "45 000 062 288",
+        "acncLink": "https://www.acnc.gov.au/charity?search_text=45000062288"
       },
       "flags": {
         "aod": false,
@@ -5665,6 +5728,40 @@
       "listedIn": null
     },
     {
+      "serviceName": "Community Mental Health Service Team Canterbury",
+      "organisation": "Sydney Local Health District",
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/sydney-local-health-district.png",
+      "logoDark": false,
+      "category": "Mental Disorders",
+      "categoryGroup": "Mental Health & AOD",
+      "serviceType": "Community service",
+      "description": "Sydney Local Health District community mental health team based at Canterbury Hospital in Campsie. It provides counselling, medication, rehabilitation and case management for people of all ages living in the area. People can refer themselves through the NSW Mental Health Line.",
+      "contact": {
+        "phone": "02 9153 3500",
+        "email": null,
+        "website": "https://slhd.health.nsw.gov.au/mental-health/community"
+      },
+      "social": {
+        "facebook": "https://www.facebook.com/SydneyLHD/",
+        "instagram": "https://www.instagram.com/Sydneylocalhealthdistrict/",
+        "youtube": "http://www.youtube.com/user/SydneyLHD"
+      },
+      "location": {
+        "suburb": "Campsie",
+        "lga": "Canterbury-Bankstown",
+        "coverage": "Local"
+      },
+      "identifiers": {
+        "abn": "17 520 269 052",
+        "acncLink": null
+      },
+      "flags": {
+        "aod": false,
+        "legal": false
+      },
+      "listedIn": null
+    },
+    {
       "serviceName": "Community Mental Health St Marys",
       "organisation": "Nepean Blue Mountains Local Health District",
       "logo": "https://oakdene.hubeasy.com.au/org-logos/nepean-blue-mountains-local-health-district.png",
@@ -5755,6 +5852,42 @@
       "location": {
         "suburb": "Carramar",
         "lga": "Fairfield",
+        "coverage": "Local"
+      },
+      "identifiers": {
+        "abn": null,
+        "acncLink": null
+      },
+      "flags": {
+        "aod": false,
+        "legal": false
+      },
+      "listedIn": null
+    },
+    {
+      "serviceName": "Community Mental Health Team Merrylands",
+      "organisation": "Community Mental Health Team Merrylands",
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/community-mental-health-team-merrylands.png",
+      "logoDark": false,
+      "category": "Mental Disorders",
+      "categoryGroup": "Mental Health & AOD",
+      "serviceType": "Community service",
+      "description": "Community mental health team based at Merrylands Community Health Centre. Provides assessment, intervention and case management for people with mental health issues, and support for families. Access is through the 24 hour NSW Mental Health Access Line or a doctor referral.",
+      "contact": {
+        "phone": "02 9860 9800",
+        "email": "wslhd-mlchc-admin@health.nsw.gov.au",
+        "website": "http://www.wslhd.health.nsw.gov.au/Mental-Health-Services/contact-visit"
+      },
+      "social": {
+        "facebook": "http://www.facebook.com/WesternSydneyHealth",
+        "instagram": "https://www.instagram.com/westernsydneyhealth/",
+        "linkedin": "https://www.linkedin.com/company/westernsydneylocalhealthdistrict/",
+        "x": "http://twitter.com/westsydhealth",
+        "youtube": "http://www.youtube.com/channel/UCFNqZkhr6AoT2ifPdh-eT_w"
+      },
+      "location": {
+        "suburb": "Merrylands",
+        "lga": "Cumberland",
         "coverage": "Local"
       },
       "identifiers": {
@@ -5932,6 +6065,41 @@
       "identifiers": {
         "abn": "91 161 127 340",
         "acncLink": "https://www.acnc.gov.au/charity?search_text=91161127340"
+      },
+      "flags": {
+        "aod": false,
+        "legal": false
+      },
+      "listedIn": null
+    },
+    {
+      "serviceName": "Core Community Centre",
+      "organisation": "CORE Community Services Limited",
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/core-community-services-limited.svg",
+      "logoDark": false,
+      "category": "Community Organisation",
+      "categoryGroup": "Migrant & Multicultural",
+      "serviceType": "Community service",
+      "description": "CORE Community Services runs a community centre in Cabramatta offering information and referrals, social inclusion programs, workshops, and education and training. It includes settlement support for newly arrived migrants and refugees, and family and domestic violence support. People can contact CORE for details of current programs.",
+      "contact": {
+        "phone": "02 8582 4200",
+        "email": "info@corecs.org.au",
+        "website": "https://corecs.org.au/"
+      },
+      "social": {
+        "facebook": "https://www.facebook.com/corecsorgau",
+        "instagram": "https://www.instagram.com/corecsorgau",
+        "linkedin": "https://www.linkedin.com/company/core-community-services/",
+        "youtube": "https://www.youtube.com/channel/UCCIurcPnxvrmi5qCd6bCxuw"
+      },
+      "location": {
+        "suburb": "Cabramatta",
+        "lga": "Fairfield",
+        "coverage": "Local"
+      },
+      "identifiers": {
+        "abn": "14 381 178 268",
+        "acncLink": "https://www.acnc.gov.au/charity?search_text=14381178268"
       },
       "flags": {
         "aod": false,
@@ -11016,6 +11184,76 @@
       "listedIn": "NSW Law Society registry; Lawyers Weekly"
     },
     {
+      "serviceName": "Learning Links Bella Vista",
+      "organisation": "Learning Links",
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/learning-links.svg",
+      "logoDark": true,
+      "category": "Mental Disorders",
+      "categoryGroup": "Family, Children & DV",
+      "serviceType": "Community service",
+      "description": "Learning Links is a charity that supports children and families with learning difficulties, including through early childhood programs and assessments. The Bella Vista centre serves families in north west Sydney. Families can contact the intake team to ask about fees and NDIS funding.",
+      "contact": {
+        "phone": "1300 003 900",
+        "email": "bellavista@learninglinks.org.au",
+        "website": "https://www.learninglinks.org.au/"
+      },
+      "social": {
+        "facebook": "https://www.facebook.com/learninglinksau/",
+        "instagram": "https://www.instagram.com/learninglinksau/",
+        "linkedin": "https://www.linkedin.com/company/learning-links/",
+        "youtube": "https://www.youtube.com/channel/UCuYKkvF1W3hwRtG269M1FTg"
+      },
+      "location": {
+        "suburb": "Bella Vista",
+        "lga": "The Hills Shire",
+        "coverage": "Local"
+      },
+      "identifiers": {
+        "abn": "71 097 577 636",
+        "acncLink": "https://www.acnc.gov.au/charity?search_text=71097577636"
+      },
+      "flags": {
+        "aod": false,
+        "legal": false
+      },
+      "listedIn": null
+    },
+    {
+      "serviceName": "Learning Links Gledswood Hills",
+      "organisation": "Learning Links",
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/learning-links.svg",
+      "logoDark": true,
+      "category": "Mental Disorders",
+      "categoryGroup": "Family, Children & DV",
+      "serviceType": "Community service",
+      "description": "Learning Links centre in Gledswood Hills for children with learning difficulties in the Macarthur region. Offers speech therapy, literacy and numeracy support, assessments and psychological intervention. Families can contact Learning Links directly. Fees may apply.",
+      "contact": {
+        "phone": "1300 003 900",
+        "email": "gledswoodhills@learninglinks.org.au",
+        "website": "https://www.learninglinks.org.au/"
+      },
+      "social": {
+        "facebook": "https://www.facebook.com/learninglinksau/",
+        "instagram": "https://www.instagram.com/learninglinksau/",
+        "linkedin": "https://www.linkedin.com/company/learning-links/",
+        "youtube": "https://www.youtube.com/channel/UCuYKkvF1W3hwRtG269M1FTg"
+      },
+      "location": {
+        "suburb": "Gledswood Hills",
+        "lga": "Camden",
+        "coverage": "Local"
+      },
+      "identifiers": {
+        "abn": "71 097 577 636",
+        "acncLink": "https://www.acnc.gov.au/charity?search_text=71097577636"
+      },
+      "flags": {
+        "aod": false,
+        "legal": false
+      },
+      "listedIn": null
+    },
+    {
       "serviceName": "Lebanese Muslim Association",
       "organisation": "Lebanese Muslim Association",
       "logo": "https://oakdene.hubeasy.com.au/org-logos/lebanese-muslim-association.png",
@@ -12130,6 +12368,40 @@
       "identifiers": {
         "abn": "52 551 005 502",
         "acncLink": "https://www.acnc.gov.au/charity?search_text=52551005502"
+      },
+      "flags": {
+        "aod": false,
+        "legal": false
+      },
+      "listedIn": null
+    },
+    {
+      "serviceName": "Macarthur Mental Health Service",
+      "organisation": "Macarthur Mental Health Service",
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/macarthur-mental-health-service.png",
+      "logoDark": true,
+      "category": "Mental Disorders",
+      "categoryGroup": "Mental Health & AOD",
+      "serviceType": "Community service",
+      "description": "Public community mental health service in Campbelltown, with a community emergency team and a team providing ongoing care for people with complex needs. Open weekdays. For urgent help or to start access, people can call the 24 hour NSW Mental Health Line.",
+      "contact": {
+        "phone": "02 4633 0400",
+        "email": null,
+        "website": "https://www.swslhd.health.nsw.gov.au/MentalHealth/"
+      },
+      "social": {
+        "facebook": "https://www.facebook.com/SWSLHD",
+        "x": "https://twitter.com/SWSLHD",
+        "youtube": "https://www.youtube.com/user/SWSHealth"
+      },
+      "location": {
+        "suburb": "Campbelltown",
+        "lga": "Campbelltown",
+        "coverage": "Local"
+      },
+      "identifiers": {
+        "abn": null,
+        "acncLink": null
       },
       "flags": {
         "aod": false,
@@ -13486,6 +13758,41 @@
       },
       "location": {
         "suburb": "Fairfield",
+        "lga": "Fairfield",
+        "coverage": "Local"
+      },
+      "identifiers": {
+        "abn": "26 046 112 702",
+        "acncLink": "https://www.acnc.gov.au/charity?search_text=26046112702"
+      },
+      "flags": {
+        "aod": false,
+        "legal": false
+      },
+      "listedIn": null
+    },
+    {
+      "serviceName": "MTC FutureReady - Wetherill Park",
+      "organisation": "MTC FutureReady Ltd",
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/mtc-futureready-ltd.png",
+      "logoDark": false,
+      "category": "Disability Services / Disability Employment & Training Services",
+      "categoryGroup": "Health & Community",
+      "serviceType": "Community service",
+      "description": "MTC FutureReady runs a Wetherill Park office in the Market Town Shopping Centre, delivering the Inclusive Employment Australia disability employment program. It helps people with disability, injury or a health condition to find and keep work. The office is open on Monday, Wednesday and Friday.",
+      "contact": {
+        "phone": "1300 232 663",
+        "email": "info@mtcfutureready.org.au",
+        "website": "https://www.mtcfutureready.org.au/employment-services/inclusive-employment-australia/"
+      },
+      "social": {
+        "facebook": "https://www.facebook.com/MTCFutureReady",
+        "instagram": "https://www.instagram.com/MTCFutureReady",
+        "linkedin": "https://www.linkedin.com/company/mtc-futureready",
+        "youtube": "https://www.youtube.com/@MTCFutureReady"
+      },
+      "location": {
+        "suburb": "Wetherill Park",
         "lga": "Fairfield",
         "coverage": "Local"
       },
@@ -15217,6 +15524,40 @@
       },
       "identifiers": {
         "abn": "48 702 394 764",
+        "acncLink": null
+      },
+      "flags": {
+        "aod": false,
+        "legal": false
+      },
+      "listedIn": null
+    },
+    {
+      "serviceName": "Older Peoples Mental Health Service (OPMH) - Bankstown",
+      "organisation": "Older Peoples Mental Health Service (OPMH) - Bankstown",
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/older-peoples-mental-health-service-bankstown.png",
+      "logoDark": true,
+      "category": "Mental Disorders",
+      "categoryGroup": "Mental Health & AOD",
+      "serviceType": "Community service",
+      "description": "A public specialist mental health service for older people, generally aged 65 and over. Teams see people in clinics, at home and in residential aged care, and also support carers and family. Anyone can start a referral by phoning the NSW Mental Health Line.",
+      "contact": {
+        "phone": "1800 011 511",
+        "email": null,
+        "website": "https://www.swslhd.health.nsw.gov.au/MentalHealth/SpecMental.html"
+      },
+      "social": {
+        "facebook": "http://facebook.com/SWSLHD",
+        "x": "https://twitter.com/SWSLHD",
+        "youtube": "http://www.youtube.com/user/SWSHealth"
+      },
+      "location": {
+        "suburb": "Bankstown",
+        "lga": "Canterbury-Bankstown",
+        "coverage": "South Western Sydney"
+      },
+      "identifiers": {
+        "abn": null,
         "acncLink": null
       },
       "flags": {
@@ -16993,6 +17334,38 @@
       "identifiers": {
         "abn": "39 922 848 563",
         "acncLink": "https://www.acnc.gov.au/charity?search_text=39922848563"
+      },
+      "flags": {
+        "aod": false,
+        "legal": false
+      },
+      "listedIn": null
+    },
+    {
+      "serviceName": "Recreation, Sports and Aquatics Club",
+      "organisation": "Recreation, Sports and Aquatics Club",
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/recreation-sports-and-aquatics-club.png",
+      "logoDark": false,
+      "category": "Mental Disorders",
+      "categoryGroup": "Health & Community",
+      "serviceType": "Community service",
+      "description": "The Recreation, Sports and Aquatics Club in Bankstown offers sport, arts and social activities for people with disability, their carers and families. Programs include recreation, holiday outings and camps. Membership fees apply, and people can contact the club directly to join.",
+      "contact": {
+        "phone": "02 9790 5001",
+        "email": "rsaclub@rsac.org.au",
+        "website": "https://rsac.org.au/"
+      },
+      "social": {
+        "facebook": "https://www.facebook.com/opportunitiesforpeoplewithdisability"
+      },
+      "location": {
+        "suburb": "Bankstown",
+        "lga": "Canterbury-Bankstown",
+        "coverage": "Local"
+      },
+      "identifiers": {
+        "abn": "59 726 089 873",
+        "acncLink": "https://www.acnc.gov.au/charity?search_text=59726089873"
       },
       "flags": {
         "aod": false,
@@ -20544,6 +20917,41 @@
       "listedIn": null
     },
     {
+      "serviceName": "The Hub at Miller",
+      "organisation": "CORE Community Services Limited",
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/core-community-services-limited.svg",
+      "logoDark": false,
+      "category": "Neighbourhood Centre",
+      "categoryGroup": "Health & Community",
+      "serviceType": "Community Support",
+      "description": "Community hub in Miller run by CORE Community Services. Programs include food relief, a youth service, multilingual outreach, a needle exchange and Justice of the Peace services. People can phone, visit or use CORE's referral service to refer themselves or someone else.",
+      "contact": {
+        "phone": "02 8582 4110",
+        "email": "strongfamilies@corecs.org.au",
+        "website": "https://www.corecs.org.au"
+      },
+      "social": {
+        "facebook": "https://www.facebook.com/corecsorgau",
+        "instagram": "https://www.instagram.com/corecsorgau",
+        "linkedin": "https://www.linkedin.com/company/core-community-services/",
+        "youtube": "https://www.youtube.com/channel/UCCIurcPnxvrmi5qCd6bCxuw"
+      },
+      "location": {
+        "suburb": "Miller",
+        "lga": "Liverpool",
+        "coverage": "Local"
+      },
+      "identifiers": {
+        "abn": "14 381 178 268",
+        "acncLink": "https://www.acnc.gov.au/charity?search_text=14381178268"
+      },
+      "flags": {
+        "aod": false,
+        "legal": false
+      },
+      "listedIn": null
+    },
+    {
       "serviceName": "The Junction Works",
       "organisation": "The Junction Works Limited",
       "logo": "https://oakdene.hubeasy.com.au/org-logos/the-junction-works-limited.png",
@@ -20898,6 +21306,36 @@
         "suburb": "Macquarie Fields",
         "lga": "Campbelltown",
         "coverage": "Local"
+      },
+      "identifiers": {
+        "abn": null,
+        "acncLink": null
+      },
+      "flags": {
+        "aod": false,
+        "legal": false
+      },
+      "listedIn": null
+    },
+    {
+      "serviceName": "The Shepherd Centre for Deaf Children - Casula",
+      "organisation": "The Shepherd Centre for Deaf Children - Casula",
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/the-shepherd-centre-for-deaf-children-casula.webp",
+      "logoDark": false,
+      "category": "Mental Health",
+      "categoryGroup": "Family, Children & DV",
+      "serviceType": "Family counselling service",
+      "description": "A children's charity that helps children with hearing loss learn to listen and speak, through early intervention for babies and toddlers. It has a Liverpool area centre at Casula, with a preschool on the same site, and a centre at Oran Park. Families can phone or use the website contact form to enquire.",
+      "contact": {
+        "phone": "(02) 9370 4404",
+        "email": "cpa@shepherdcentre.org.au",
+        "website": "https://shepherdcentre.org.au/"
+      },
+      "social": {},
+      "location": {
+        "suburb": "Casula",
+        "lga": "Liverpool City",
+        "coverage": "South Western Sydney"
       },
       "identifiers": {
         "abn": null,
@@ -22190,6 +22628,39 @@
       "listedIn": null
     },
     {
+      "serviceName": "WalkSoccer (Wetherill Park)",
+      "organisation": "Walking Football NSW",
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/walking-football-nsw.png",
+      "logoDark": false,
+      "category": "Sport / Field Team Sports",
+      "categoryGroup": "Health & Community",
+      "serviceType": "Community service",
+      "description": "Low-impact walking football at the Emerson Park futsal courts in Wetherill Park, for women over 40 and men over 50, with a session for people over 65. No experience is needed. The first session is free to try. Contact the organiser to join.",
+      "contact": {
+        "phone": "0411 377 165",
+        "email": "john.hanley@wfnsw.org",
+        "website": "https://wfnsw.org/"
+      },
+      "social": {
+        "facebook": "https://www.facebook.com/WalkingFootballNSW/",
+        "linkedin": "http://www.linkedin.com/company/walking-football-nsw"
+      },
+      "location": {
+        "suburb": "Wetherill Park",
+        "lga": "Fairfield",
+        "coverage": "Local"
+      },
+      "identifiers": {
+        "abn": null,
+        "acncLink": null
+      },
+      "flags": {
+        "aod": false,
+        "legal": false
+      },
+      "listedIn": null
+    },
+    {
       "serviceName": "WASH House",
       "organisation": "WASH House",
       "logo": "https://oakdene.hubeasy.com.au/org-logos/wash-house.png",
@@ -22585,6 +23056,43 @@
       "listedIn": null
     },
     {
+      "serviceName": "Wellways Australia - Penrith",
+      "organisation": "Wellways Australia",
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/wellways-australia.jpg",
+      "logoDark": false,
+      "category": "Mental Health",
+      "categoryGroup": "Mental Health & AOD",
+      "serviceType": "Community service",
+      "description": "Wellways office in Penrith offering mental health and carer support, including Community Living Support, YouThrive and Carer Gateway services. Wellways is a not-for-profit organisation. People can contact the national line to arrange an appointment at this location.",
+      "contact": {
+        "phone": "1300 111 400",
+        "email": "enquiries@wellways.org",
+        "website": "https://www.wellways.org/"
+      },
+      "social": {
+        "facebook": "https://www.facebook.com/Wellwaysau",
+        "instagram": "https://www.instagram.com/wellwaysau",
+        "linkedin": "https://www.linkedin.com/company/wellways-australia",
+        "x": "https://twitter.com/Wellwaysau",
+        "youtube": "https://www.youtube.com/channel/UCkPfxRtdllWedc4c6ktZMCg",
+        "tiktok": "https://www.tiktok.com/@wellwaysau"
+      },
+      "location": {
+        "suburb": "Penrith",
+        "lga": "Penrith",
+        "coverage": "Local"
+      },
+      "identifiers": {
+        "abn": "93 093 357 165",
+        "acncLink": "https://www.acnc.gov.au/charity?search_text=93093357165"
+      },
+      "flags": {
+        "aod": false,
+        "legal": false
+      },
+      "listedIn": null
+    },
+    {
       "serviceName": "WentWest - Western Sydney PHN",
       "organisation": "WentWest",
       "logo": "https://oakdene.hubeasy.com.au/org-logos/wentwest.svg",
@@ -22640,6 +23148,40 @@
       "identifiers": {
         "abn": null,
         "acncLink": null
+      },
+      "flags": {
+        "aod": false,
+        "legal": false
+      },
+      "listedIn": null
+    },
+    {
+      "serviceName": "Wesley Counselling Services Bella Vista",
+      "organisation": "Wesley Mission",
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/wesley-mission.svg",
+      "logoDark": false,
+      "category": "Mental Disorders",
+      "categoryGroup": "Other Support",
+      "serviceType": "Community service",
+      "description": "Free financial counselling from Wesley Mission at its Bella Vista location, for people struggling to manage money or spending more than they earn. Counsellors help with debt and budgeting. People book an appointment by phone or email and are asked for documents to verify identity and circumstances.",
+      "contact": {
+        "phone": "1300 827 638",
+        "email": "financialcounselling@wesleymission.org.au",
+        "website": "https://www.wesleymission.org.au/"
+      },
+      "social": {
+        "facebook": "https://www.facebook.com/wesleymission",
+        "instagram": "https://www.instagram.com/wesleymission",
+        "linkedin": "https://www.linkedin.com/company/wesley-mission"
+      },
+      "location": {
+        "suburb": "Bella Vista",
+        "lga": "The Hills Shire",
+        "coverage": "Western Sydney"
+      },
+      "identifiers": {
+        "abn": "42 164 655 145",
+        "acncLink": "https://www.acnc.gov.au/charity?search_text=42164655145"
       },
       "flags": {
         "aod": false,
