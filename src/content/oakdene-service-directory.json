@@ -3,7 +3,7 @@
     "version": "v6",
     "lastVerified": "2026-12-02",
     "generatedAt": "2026-12-02",
-    "totalServices": 714,
+    "totalServices": 716,
     "source": "HubEasy service directory, synced automatically",
     "description": "ABN + ACNC links + complete socials",
     "notes": [
@@ -50,9 +50,10 @@
         "Housing / Homelessness",
         "Children & Families",
         "Disability Services / Disability Employment & Training Services",
-        "Sport / Field Team Sports"
+        "Sport / Field Team Sports",
+        "Multicultural"
       ],
-      "count": 241
+      "count": 242
     },
     {
       "name": "Mental Health & AOD",
@@ -166,14 +167,14 @@
         "Mental Disorders",
         "Neighbourhood Centre"
       ],
-      "count": 24
+      "count": 25
     }
   ],
   "coverageTiers": [
     {
       "name": "Local",
       "definition": "Single LGA in/near Western Sydney",
-      "count": 406
+      "count": 407
     },
     {
       "name": "Regional",
@@ -212,7 +213,7 @@
     },
     {
       "name": "South Western Sydney",
-      "count": 40
+      "count": 41
     },
     {
       "name": "Inner West",
@@ -244,7 +245,7 @@
     {
       "name": "Blacktown",
       "description": "Western Sydney — largest LGA in NSW",
-      "count": 78
+      "count": 79
     },
     {
       "name": "Multi-LGA (Western Sydney)",
@@ -444,7 +445,7 @@
     },
     {
       "name": "Liverpool City",
-      "count": 5
+      "count": 6
     },
     {
       "name": "Fairfield; Canterbury-Bankstown",
@@ -4919,7 +4920,7 @@
       "serviceType": "Child & Family Health",
       "description": "Free public occupational therapy for children from birth to 12 years, covering fine motor skills, sensory processing, play, self-care and feeding. Anyone can refer or self-refer by phone or email. Children accessing or eligible for the NDIS are not accepted, and the Liverpool area is excluded.",
       "contact": {
-        "phone": "02 9616 4405",
+        "phone": "(02) 9794 1700",
         "email": "swslhd-liverpoolrainbowcottage@health.nsw.gov.au",
         "website": "https://www.swslhd.health.nsw.gov.au/CommunityHealth/speechPathology.html"
       },
@@ -10079,6 +10080,36 @@
       "listedIn": null
     },
     {
+      "serviceName": "Humanity First Australia - Marsden Park",
+      "organisation": "Humanity First Australia",
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/humanity-first-australia.png",
+      "logoDark": false,
+      "category": "Community Support",
+      "categoryGroup": "Other Support",
+      "serviceType": "Emergency assistance",
+      "description": "Humanity First Australia provides disaster relief and runs local food distribution and a Community Care program from Marsden Park. Contact the charity to find out how to get help.",
+      "contact": {
+        "phone": "0405 075 938",
+        "email": "info@au.humanityfirst.org",
+        "website": "https://au.humanityfirst.org/"
+      },
+      "social": {},
+      "location": {
+        "suburb": "Marsden Park",
+        "lga": "Blacktown",
+        "coverage": "Local"
+      },
+      "identifiers": {
+        "abn": null,
+        "acncLink": null
+      },
+      "flags": {
+        "aod": false,
+        "legal": false
+      },
+      "listedIn": null
+    },
+    {
       "serviceName": "Humanity Matters Inc",
       "organisation": "Humanity Matters Inc",
       "logo": "https://oakdene.hubeasy.com.au/org-logos/humanity-matters-inc.png",
@@ -14646,7 +14677,7 @@
       "serviceType": "Community Support",
       "description": "A peer-support program for young people up to 25 in western Sydney who are experiencing suicidality. Support workers help set goals and link people with clinical, health, housing and other services. Young people, families, GPs and schools can refer using the online form. It is not a crisis service.",
       "contact": {
-        "phone": null,
+        "phone": "1300 426 4373",
         "email": "iam@newhorizons.org.au",
         "website": "https://www.newhorizons.org.au/i-am-support-lives-here/"
       },
@@ -19735,6 +19766,41 @@
       "listedIn": null
     },
     {
+      "serviceName": "SWSLHD Community Hiv/Aids Related Program (HARP)",
+      "organisation": "South Western Sydney Local Health District",
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/south-western-sydney-local-health-district.png",
+      "logoDark": true,
+      "category": "Multicultural",
+      "categoryGroup": "Health & Community",
+      "serviceType": "Refugee health service",
+      "description": "The HIV and Related Programs (HARP) Unit is a South Western Sydney Local Health District public health team based at Liverpool Hospital. It coordinates HIV, sexual health, viral hepatitis and needle and syringe programs across South Western Sydney.",
+      "contact": {
+        "phone": "(02) 8738 4844",
+        "email": null,
+        "website": null
+      },
+      "social": {
+        "facebook": "https://www.facebook.com/SWSLHD",
+        "linkedin": "https://www.linkedin.com/company/1785587",
+        "x": "https://twitter.com/SWSLHD",
+        "youtube": "https://www.youtube.com/user/SWSHealth"
+      },
+      "location": {
+        "suburb": "Liverpool",
+        "lga": "Liverpool City",
+        "coverage": "South Western Sydney"
+      },
+      "identifiers": {
+        "abn": "46 738 965 845",
+        "acncLink": null
+      },
+      "flags": {
+        "aod": false,
+        "legal": false
+      },
+      "listedIn": null
+    },
+    {
       "serviceName": "SWSLHD Drug & Alcohol Youth Service (DAYS)",
       "organisation": "South Western Sydney Local Health District",
       "logo": "https://oakdene.hubeasy.com.au/org-logos/south-western-sydney-local-health-district.png",
@@ -21165,7 +21231,9 @@
         "email": "support@therehabilitationproject.org",
         "website": "https://therehabilitationproject.org"
       },
-      "social": {},
+      "social": {
+        "facebook": "https://www.facebook.com/people/The-Rehabilitation-Project/100079731046659/"
+      },
       "location": {
         "suburb": "Punchbowl",
         "lga": "Canterbury-Bankstown",
