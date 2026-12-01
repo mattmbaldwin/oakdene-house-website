@@ -39,7 +39,7 @@ intro:
       - label: Phone
         value: "[0415 156 100](tel:0415156100)"
 banner:
-  src: /images/kitchen/kitchen-3x-staff-serving.png
+  src: /images/kitchen/kitchen-3x-staff-serving.jpg
   alt: Oakdene Kitchen staff serving a meal
 rules:
   heading:

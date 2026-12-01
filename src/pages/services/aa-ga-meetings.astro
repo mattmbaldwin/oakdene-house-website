@@ -19,6 +19,7 @@ const aaSchedule = sortRows(programSchedules.sections.aa);
 ---
 
 <BaseLayout
+  heroImage="/images/centre/interior-meetings-1-img_2657-v2.jpg"
   title={seo.title}
   description={seo.description}
   ogImage={seo.image}
@@ -187,11 +188,18 @@ const aaSchedule = sortRows(programSchedules.sections.aa);
   .aa-hero {
     position: relative;
     min-height: 380px;
-    background-image: url('/images/centre/interior-meetings-1-img_2657-v2.png');
+    background-image: url('/images/centre/interior-meetings-1-img_2657-v2.jpg');
     background-size: cover;
     background-position: center;
     display: flex;
     align-items: flex-end;
+  }
+
+  /* Phones get the 1080px copy (also preloaded by BaseLayout). */
+  @media (max-width: 768px) {
+    .aa-hero {
+      background-image: url('/images/centre/interior-meetings-1-img_2657-v2-1080.jpg');
+    }
   }
 
   .aa-hero__overlay {

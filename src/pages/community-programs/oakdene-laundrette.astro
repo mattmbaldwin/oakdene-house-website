@@ -22,6 +22,7 @@ const serviceRows = detailRows(ID, intro.details, [
 ---
 
 <BaseLayout
+  heroImage="/images/laundrette/laundrette-interior-1.jpg"
   title={seo.title}
   description={fillHours(seo.description, hours.laundrette.seoDescription)}
   ogImage={seo.image}
@@ -161,6 +162,13 @@ const serviceRows = detailRows(ID, intro.details, [
     background-position: center;
     display: flex;
     align-items: flex-end;
+  }
+
+  /* Phones get the 1080px copy (also preloaded by BaseLayout). */
+  @media (max-width: 768px) {
+    .laundry-hero {
+      background-image: url('/images/laundrette/laundrette-interior-1-1080.jpg');
+    }
   }
 
   .laundry-hero__overlay {

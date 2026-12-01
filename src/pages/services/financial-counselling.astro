@@ -20,6 +20,7 @@ const serviceRows = overview.details.rows.map((r, i) => ({
 ---
 
 <BaseLayout
+  heroImage="/images/generic/colour-business-man_distress.jpg"
   title={seo.title}
   description={seo.description}
   ogImage={seo.image}
@@ -114,11 +115,18 @@ const serviceRows = overview.details.rows.map((r, i) => ({
   .fc-hero {
     position: relative;
     min-height: 380px;
-    background-image: url('/images/generic/colour-business-man_distress.png');
+    background-image: url('/images/generic/colour-business-man_distress.jpg');
     background-size: cover;
     background-position: center top;
     display: flex;
     align-items: flex-end;
+  }
+
+  /* Phones get the 1080px copy (also preloaded by BaseLayout). */
+  @media (max-width: 768px) {
+    .fc-hero {
+      background-image: url('/images/generic/colour-business-man_distress-1080.jpg');
+    }
   }
 
   .fc-hero__overlay {

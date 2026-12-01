@@ -21,6 +21,7 @@ const serviceRows = detailRows(ID, intro.details, [
 ---
 
 <BaseLayout
+  heroImage="/images/boutique/boutique-interior-clothing-rack.jpg"
   title={seo.title}
   description={seo.description}
   ogImage={seo.image}
@@ -121,6 +122,13 @@ const serviceRows = detailRows(ID, intro.details, [
     background-position: center;
     display: flex;
     align-items: flex-end;
+  }
+
+  /* Phones get the 1080px copy (also preloaded by BaseLayout). */
+  @media (max-width: 768px) {
+    .clothing-hero {
+      background-image: url('/images/boutique/boutique-interior-clothing-rack-1080.jpg');
+    }
   }
 
   .clothing-hero__overlay {

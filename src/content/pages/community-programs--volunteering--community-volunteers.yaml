@@ -4,7 +4,7 @@ layout: community-volunteers
 seo:
   title: Community Volunteers — Oakdene House Foundation
   description: Volunteer in the community at Oakdene House Foundation — supporting the Kitchen, Boutique, Laundrette and community programs in Fairfield, Western Sydney.
-  image: /images/volunteers/oakdene-volunteer-kitchen-1a.png
+  image: /images/volunteers/oakdene-volunteer-kitchen-1a.jpg
 hero:
   breadcrumb: Community Volunteers
   heading: Community Volunteers
@@ -26,7 +26,7 @@ overview:
   photos:
     - src: /images/kitchen/oakdene-kitchen-volunteer-serving-with-smile.jpg
       alt: Smiling volunteer serving food at Oakdene Kitchen
-    - src: /images/kitchen/oakdene-kitchen-volunteers-with-food.jpg
+    - src: /images/kitchen/oakdene-kitchen-volunteers-wrappimg-bread.jpg
       alt: Volunteers preparing food at Oakdene
 lookFor:
   heading:

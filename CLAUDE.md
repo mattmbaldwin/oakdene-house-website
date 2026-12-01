@@ -84,7 +84,7 @@ These match the custom properties in src/styles/global.css. Use the variables (v
 - Muted text: #666666
 - Link colour: #003E51
 - Link hover: #005A76
-- Font: DM Sans (Google Fonts) — weights 400, 500, 600, 700
+- Font: DM Sans, self-hosted from @fontsource-variable/dm-sans (imported in BaseLayout, latin file preloaded). Weights 400, 500, 600, 700. Do not add Google Fonts links back: they block the first paint. The 'DM Sans Fallback' @font-face in global.css sizes Arial to match DM Sans so text does not jump when the font arrives
 - Body size: 16px, line-height 1.6
 - H1: 40–48px, weight 700
 - H2: 28–32px, weight 600
@@ -239,7 +239,9 @@ Second set (available for other pages):
 - Shared client-side scripts: src/scripts/ (TypeScript modules imported by component and page <script> tags)
 - Page words and images (website editor, stage W4 onwards): one YAML file per page in src/content/pages/, named after the URL path with -- for each / (services--aa-ga-meetings.yaml). Each file names its `layout:`, whose Zod schema is in src/content/schemas.mjs (with the shared field types: heading, prose, link, button, image, seo). The .astro page keeps the markup and reads the file with pageContent() from src/lib/pages.ts; paragraphs go through Prose.astro. After changing a schema run npm run build:cms. Done so far: life-choices-program, aa-ga-meetings, group-dbt-therapy, then (W10) index (home), contact, support-us, need-help-now, resources, resources--flyers-and-brochures, resources--information-sheets, service-directory. Header and footer words are in src/content/site.yaml ("Site-wide text" in /admin), read with siteContent() from src/lib/site.ts; their link addresses stay in the components. Text with a {total} or {date} token in service-directory.yaml is replaced by the page; the opening hours, FAQs and testimonials on these pages still come from their own files
 - All content files: JSON in src/content/. Exception: the video watch page reads video.json and transcript.txt from docs/video-launch/content/ at build time, so the launch pack stays the single source
-- Images served from /images/ (files live in public/images/)
+- Images served from /images/ (files live in public/images/). New photos go in as JPEG, no more than 1920px on the long edge, quality around 80. Keep PNG only for images that need transparency, such as logos
+- Phone-sized photos: npm run images (scripts/image-sizes.mjs) writes name-640.jpg and name-1080.jpg next to each photo referenced in src/ (page YAML included) and lists them in src/content/image-sizes.json. Run it after adding or replacing a photo and commit the new files. At build time integrations/responsive-images.mjs adds srcset, sizes, width and height to every <img> that has copies, so pages keep plain src paths
+- Page banners: pass the banner photo to BaseLayout as heroImage (it is preloaded at high priority, the 1080 copy on phones). Hero.astro shows the 1080 copy on screens up to 768px; banners set in page CSS have a matching max-width: 768px rule. The Oakdene Story banner keeps the full-size panorama on phones on purpose, because the 1080 copy is too short for its tall phone banner
 - PDFs in public/downloads/
 - Never use inline styles — always CSS classes or custom properties
 - Never use !important
@@ -249,7 +251,7 @@ Second set (available for other pages):
 
 ## Component conventions
 - Every page uses BaseLayout.astro
-- BaseLayout accepts: title, description (optional), ogImage (optional, defaults to /images/hero/hero-centre-1.jpg), noindex (optional boolean), ogType (optional, defaults to 'website'). It has a named slot "head" for page-specific head content such as JSON-LD (use slot="head" on the element)
+- BaseLayout accepts: title, description (optional), ogImage (optional, defaults to /images/hero/hero-centre-1.jpg), noindex (optional boolean), ogType (optional, defaults to 'website'), heroImage (optional, the page's banner photo to preload). It has a named slot "head" for page-specific head content such as JSON-LD (use slot="head" on the element)
 - Hero.astro accepts: heading, subheading, image, imageAlt, buttons array of {text, href, variant: 'white' | 'white-outline'}
 - CTABand.astro accepts: heading, subheading, primaryBtn {text, href}, secondaryBtn {text, href}, dark boolean (defaults to true)
 - ServiceCard.astro accepts: title, summary, href, image, imageAlt, imagePosition, icon, eyebrow (all but the first three optional)
@@ -325,5 +327,5 @@ Config in public/admin/config.yml. Staff edit via /admin/ in browser.
 - [x] Contact page built
 - [x] 404 and Thank You pages built
 - [ ] Decap CMS configured
-- [ ] Images optimised for web
+- [x] Images optimised for web (December 2026: photos referenced by the site as JPEG, phone-sized copies)
 - [x] Deployed to Cloudflare Pages (from mattmbaldwin/oakdene-house-website; see Build and deploy)

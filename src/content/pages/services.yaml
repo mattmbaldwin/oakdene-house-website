@@ -4,7 +4,7 @@ layout: services
 seo:
   title: Services — Oakdene House Foundation
   description: Oakdene House Foundation offers counselling, practical support, community programs and referral pathways for people experiencing hardship in Fairfield, Western Sydney.
-  image: /images/centre/interior-img_2655-with-people.png
+  image: /images/centre/interior-img_2655-with-people.jpg
 hero:
   heading: Addiction support that meets people where they are
   lead: Oakdene provides structured addiction support — counselling, group programs, peer meetings, and financial guidance — for people working through gambling, alcohol, and other dependencies. **Our team specialises in gambling and alcohol dependency, with experienced counsellors trained in these areas.**
@@ -37,49 +37,49 @@ services:
       href: /services/life-choices-program/
       eyebrow: Community-Based Support
       image:
-        src: /images/centre/outside-meeting.png
+        src: /images/centre/outside-meeting.jpg
         alt: Group meeting room at Oakdene House
     - title: Group DBT Therapy
       summary: Practical, evidence-based skills for managing emotions, relationships, and difficult moments.
       href: /services/group-dbt-therapy/
       eyebrow: Counselling and Support
       image:
-        src: /images/dbt/dbt-hero-photo.png
+        src: /images/dbt/dbt-hero-photo.jpg
         alt: Group meeting room at Oakdene House
     - title: Outpatients Program
       summary: Structured rehabilitation with counselling, group sessions, 12-step support and peer mentoring.
       href: /services/outpatients-program/
       eyebrow: Counselling and Support
       image:
-        src: /images/centre/interior-img_2655-with-people.png
+        src: /images/centre/interior-img_2655-with-people.jpg
         alt: Interior support space at Oakdene House
     - title: Individual Counselling
       summary: Confidential one-on-one counselling for people affected by addiction and related challenges.
       href: /services/individual-counselling/
       eyebrow: Counselling and Support
       image:
-        src: /images/centre/interior-interior-2-img_2656-with-people.png
+        src: /images/centre/interior-interior-2-img_2656-with-people.jpg
         alt: Individual counselling space at Oakdene House
     - title: Gambling Counselling
       summary: Free, confidential gambling counselling provided by Catholic Care — by appointment.
       href: /services/gambling-counselling/
       eyebrow: Counselling and Support
       image:
-        src: /images/generic/colour-distressed-woman.png
+        src: /images/generic/colour-distressed-woman.jpg
         alt: Person seeking support — gambling counselling
     - title: AA & GA Meetings
       summary: Alcoholics Anonymous and Gamblers Anonymous meetings, including Spanish-speaking sessions.
       href: /services/aa-ga-meetings/
       eyebrow: Community-Based Support
       image:
-        src: /images/centre/interior-meetings-1-img_2657-v2.png
+        src: /images/centre/interior-meetings-1-img_2657-v2.jpg
         alt: Meeting room at Oakdene House
     - title: Financial Counselling
       summary: Free guidance for people experiencing financial hardship — managing debt, bills and planning ahead.
       href: /services/financial-counselling/
       eyebrow: Referral Pathways
       image:
-        src: /images/generic/colour-business-man_distress.png
+        src: /images/generic/colour-business-man_distress.jpg
         alt: Person experiencing financial stress
 steps:
   heading:

@@ -28,6 +28,7 @@ const practicalServices = services.cards.map((c, i) => ({
 ---
 
 <BaseLayout
+  heroImage="/images/generic/bandw-forset-sun-beam.jpeg"
   title={seo.title}
   description={seo.description}
   ogImage={seo.image}
@@ -207,6 +208,13 @@ const practicalServices = services.cards.map((c, i) => ({
     background-position: center;
     display: flex;
     align-items: flex-end;
+  }
+
+  /* Phones get the 1080px copy (also preloaded by BaseLayout). */
+  @media (max-width: 768px) {
+    .cp-hero {
+      background-image: url('/images/generic/bandw-forset-sun-beam-1080.jpeg');
+    }
   }
 
   .cp-hero__overlay {
