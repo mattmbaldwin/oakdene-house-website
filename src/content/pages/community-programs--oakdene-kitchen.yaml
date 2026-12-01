@@ -2,8 +2,8 @@
 # The days and hours come from src/content/opening-hours.json. {hours} in the search description is filled in from it.
 layout: oakdene-kitchen
 seo:
-  title: Oakdene Kitchen — Oakdene House Foundation
-  description: Free hot lunches {hours} at Oakdene Kitchen, 9/2 Dale Street, Fairfield. Open to people experiencing hardship.
+  title: Free Lunch in Fairfield | Oakdene Kitchen
+  description: Free hot lunches {hours} at Oakdene Kitchen, Dale St, Fairfield. Open to people experiencing hardship.
   image: /images/kitchen/oakdene-kitchen-exterior-line-up.jpg
 hero:
   breadcrumb: Oakdene Kitchen
@@ -35,7 +35,7 @@ intro:
       hours: Hours
     rows:
       - label: Location
-        value: 9/2 Dale Street, Fairfield
+        value: Dale St, Fairfield
       - label: Cost
         value: Free
       - label: Email

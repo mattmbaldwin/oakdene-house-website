@@ -3,8 +3,8 @@
 # Keep {total} and {date}: the page replaces them with the number of services and the last-verified date.
 layout: service-directory
 seo:
-  title: Community Service Directory — Oakdene House Foundation
-  description: Browse 318 support services across Western Sydney and beyond — counselling, housing, legal, family, AOD, mental health and more. Curated by Oakdene House Foundation.
+  title: Community Services Directory, Western Sydney | Oakdene
+  description: 'Find community support services across Western Sydney: counselling, housing, legal, family, AOD, mental health and more. Curated by Oakdene House.'
 hero:
   ariaLabel: Service directory
   heading: Community service directory

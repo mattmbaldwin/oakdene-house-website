@@ -2,8 +2,8 @@
 # The day and hours come from src/content/opening-hours.json. {hours} marks where it is filled in.
 layout: staple-food-packs
 seo:
-  title: Staple Food Packs — Oakdene House Foundation
-  description: Free take-home grocery packs {hours} at Oakdene House, Fairfield. Includes fresh produce, pantry staples and hygiene items.
+  title: Free Food Packs in Fairfield | Oakdene House
+  description: 'Free grocery packs {hours} at Oakdene House, Fairfield: fresh produce, pantry staples and hygiene items for people experiencing hardship.'
   image: /images/kitchen/oakdene-kitchen-interior-with-food-stacks.jpg
 hero:
   breadcrumb: Staple Food Packs

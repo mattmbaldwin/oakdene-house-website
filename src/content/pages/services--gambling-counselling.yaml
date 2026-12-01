@@ -1,8 +1,8 @@
 # Words and images for /services/gambling-counselling/. Layout: src/pages/services/gambling-counselling.astro.
 layout: gambling-counselling
 seo:
-  title: Gambling Counselling — Oakdene House Foundation
-  description: Free, confidential gambling counselling at Oakdene House, provided by Catholic Care. By appointment. Fairfield, Western Sydney.
+  title: Free Gambling Counselling in Fairfield | Oakdene House
+  description: Free, confidential gambling counselling in Fairfield, Western Sydney, provided by Catholic Care. For people affected by gambling harm. By appointment.
   image: /images/generic/bandw-distressed-woman.jpeg
 hero:
   breadcrumb: Gambling Counselling

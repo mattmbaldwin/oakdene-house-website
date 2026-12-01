@@ -150,7 +150,7 @@ All images are in public/images/ and served from /images/
 ### Oakdene Kitchen
 - Days: Tuesday, Wednesday, Thursday
 - Hours: 12pm–2pm
-- Location: 9/2 Dale Street, Fairfield
+- Location: Dale St, Fairfield (no street number; Simon, 2 Dec 2026)
 - Cost: Free
 - Eligibility: Centrelink Income Statement + photo ID, under $1,200/fortnight
 - Important note: If you use Oakdene Kitchen support, you will no longer be able to be a member of Fairfield RSL

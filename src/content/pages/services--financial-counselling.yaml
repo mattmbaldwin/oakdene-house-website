@@ -1,8 +1,8 @@
 # Words and images for /services/financial-counselling/. Layout: src/pages/services/financial-counselling.astro.
 layout: financial-counselling
 seo:
-  title: Financial Counselling — Oakdene House Foundation
-  description: Free financial counselling at Oakdene House for people experiencing hardship. Help with debt, bills, expenses and financial planning in Fairfield, Western Sydney.
+  title: Free Financial Counselling in Fairfield | Oakdene House
+  description: Free help with debt, bills and money stress in Fairfield, Western Sydney, including gambling-related debt. Confidential appointments.
   image: /images/generic/colour-business-man_distress.png
 hero:
   breadcrumb: Financial Counselling

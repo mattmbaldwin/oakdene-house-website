@@ -2,8 +2,8 @@
 # The GA and AA meeting tables are not here: they come from src/content/program-schedules.json (HubEasy).
 layout: aa-ga-meetings
 seo:
-  title: AA & GA Meetings — Oakdene House Foundation
-  description: Alcoholics Anonymous and Gamblers Anonymous meetings at Oakdene House, Fairfield — including Spanish-speaking sessions. Free and open to all.
+  title: AA & GA Meetings in Fairfield, incl. Spanish | Oakdene
+  description: Alcoholics Anonymous and Gamblers Anonymous meetings at Oakdene House, Fairfield, including Spanish-speaking sessions. Free and open to all.
   image: /images/centre/interior-meetings-1-img_2657.jpg
 hero:
   breadcrumb: AA & GA Meetings

@@ -2,7 +2,7 @@
 # The days, hours and last entry come from src/content/opening-hours.json. {hours} marks where it is filled in.
 layout: oakdene-laundrette
 seo:
-  title: Oakdene Laundrette — Oakdene House Foundation
+  title: Free Laundry in Fairfield | Oakdene Laundrette
   description: Free community laundry service at 1 Dale Street, Fairfield. {hours}
   image: /images/laundrette/laundrette-interior-1.jpg
 hero:
