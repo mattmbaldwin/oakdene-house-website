@@ -270,7 +270,7 @@ All in src/pages/. URLs use trailing slashes.
 - /community-programs/ with subpages: oakdene-kitchen, staple-food-packs, oakdene-laundrette, used-clothing-store, ladies-boutique
 - /community-programs/volunteering/ (Jotform) with subpages community-volunteers, corporate-volunteering and thank-you
 - /resources/ with subpages flyers-and-brochures and information-sheets
-- /service-directory/
+- /service-directory/, plus one page per category group at /service-directory/<slug>/ (src/pages/service-directory/[category].astro). Both use src/components/ServiceDirectoryPage.astro. The category pages and their words are `categoryPages` in src/content/pages/service-directory.yaml; a new group from the HubEasy sync stays on /service-directory/ and the build warns until it has an entry there
 - /need-help-now/
 - /contact/ (form posts to /api/contact)
 - /faq/

@@ -6932,6 +6932,86 @@ collections:
                     pattern:
                       - ^(?:https?:\/\/[^\s<>"]+|mailto:[^\s<>"]+|tel:\+?[0-9]+|\/[^\s<>"]*|#[^\s<>"]*)$
                       - Must match ^(?:https?:\/\/[^\s<>"]+|mailto:[^\s<>"]+|tel:\+?[0-9]+|\/[^\s<>"]*|#[^\s<>"]*)$
+          - name: oakdeneBand
+            label: Oakdene band
+            hint: Shown above the listing on the directory and every category page.
+            widget: object
+            fields:
+              - name: heading
+                label: Heading
+                widget: string
+              - name: text
+                label: Text
+                widget: markdown
+                buttons:
+                  - bold
+                  - italic
+                  - link
+                editor_components: []
+              - name: button
+                label: Button
+                widget: object
+                fields:
+                  - name: label
+                    label: Text
+                    widget: string
+                  - name: href
+                    label: Goes to
+                    hint: "A page on this site (/contact/), a web address (https://…), mailto: or tel:."
+                    widget: string
+                    pattern:
+                      - ^(?:https?:\/\/[^\s<>"]+|mailto:[^\s<>"]+|tel:\+?[0-9]+|\/[^\s<>"]*|#[^\s<>"]*)$
+                      - Must match ^(?:https?:\/\/[^\s<>"]+|mailto:[^\s<>"]+|tel:\+?[0-9]+|\/[^\s<>"]*|#[^\s<>"]*)$
+          - name: categoryNav
+            label: Category links
+            widget: object
+            fields:
+              - name: label
+                label: Heading above the category links
+                widget: string
+              - name: all
+                label: Link back to all services
+                widget: string
+          - name: categoryPages
+            label: Category pages
+            widget: list
+            summary: "{{fields.heading}}"
+            label_singular: Category page
+            fields:
+              - name: group
+                label: Category group
+                hint: Exactly as the directory sync names it.
+                widget: hidden
+              - name: slug
+                label: Address
+                hint: The page is /service-directory/<slug>/.
+                widget: hidden
+              - name: linkText
+                label: Link text
+                hint: Shown in the category links.
+                widget: string
+              - name: seo
+                label: Search and sharing
+                widget: object
+                fields:
+                  - name: title
+                    label: Page title
+                    hint: Shown in the browser tab and as the search result heading.
+                    widget: string
+                  - name: description
+                    label: Search description
+                    hint: "Keep {count}: it is replaced by the number of services."
+                    widget: text
+              - name: heading
+                label: Page heading
+                widget: string
+              - name: lead
+                label: Line under the heading
+                hint: "Keep {count}: it is replaced by the number of services."
+                widget: text
+            allow_add: false
+            allow_remove: false
+            allow_reorder: false
       - name: about
         label: About
         file: src/content/pages/about.yaml

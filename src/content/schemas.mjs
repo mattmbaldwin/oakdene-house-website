@@ -1490,6 +1490,46 @@ export const serviceDirectoryLayout = z
       .meta({ title: 'Disclaimer' }),
     otherDirectories: z.strictObject({ heading: sectionHeading({ lead: true }) }).meta({ title: 'Wider directories', description: 'The list itself comes from the directory sync.' }),
     cta: ctaBandW10({ subheading: false }),
+    // Directory category pages (/service-directory/<slug>/), one per category group in the synced directory.
+    oakdeneBand: z
+      .strictObject({
+        heading: heading(),
+        text: prose('Text'),
+        button: link('Button'),
+      })
+      .meta({ title: 'Oakdene band', description: 'Shown above the listing on the directory and every category page.' }),
+    categoryNav: z
+      .strictObject({
+        label: text('Heading above the category links'),
+        all: text('Link back to all services'),
+      })
+      .meta({ title: 'Category links' }),
+    categoryPages: z
+      .array(
+        z
+          .strictObject({
+            group: z
+              .string()
+              .min(1)
+              .meta({ title: 'Category group', description: 'Exactly as the directory sync names it.', cms: { hidden: true } }),
+            slug: z
+              .string()
+              .regex(/^[a-z][a-z0-9-]*$/)
+              .meta({ title: 'Address', description: 'The page is /service-directory/<slug>/.', cms: { hidden: true } }),
+            linkText: text('Link text', 'Shown in the category links.'),
+            seo: z
+              .strictObject({
+                title: text('Page title', 'Shown in the browser tab and as the search result heading.'),
+                description: longText('Search description', 'Keep {count}: it is replaced by the number of services.'),
+              })
+              .meta({ title: 'Search and sharing' }),
+            heading: heading('Page heading'),
+            lead: longText('Line under the heading', 'Keep {count}: it is replaced by the number of services.'),
+          })
+          .meta({ title: 'Category page' }),
+      )
+      .min(1)
+      .meta({ title: 'Category pages', cms: { summary: '{{fields.heading}}' } }),
   })
   .meta({ title: 'Service Directory page' });
 
