@@ -40,3 +40,77 @@ cta:
   secondary:
     label: Get Support
     href: /forms/
+oakdeneBand:
+  heading: Oakdene House, Fairfield
+  text: We offer free counselling for gambling, alcohol and drug addiction, free hot lunches, a free laundrette and weekly food packs, from our centre in Fairfield.
+  button:
+    label: See our services
+    href: /services/
+categoryNav:
+  label: Browse by category
+  all: All services
+categoryPages:
+  - group: Mental Health & AOD
+    slug: mental-health-aod
+    linkText: Mental health, alcohol and drugs
+    seo:
+      title: Mental Health and AOD Services, Western Sydney | Oakdene
+      description: '{count} mental health, alcohol and drug services across Western Sydney: counselling, treatment, helplines and support for families.'
+    heading: Mental health, alcohol and drug services
+    lead: '{count} services offering counselling, treatment and support for mental health, alcohol and other drugs, in Western Sydney and by phone or online.'
+  - group: Other Support
+    slug: gambling-money-support
+    linkText: Gambling, money and other support
+    seo:
+      title: Gambling Help and Money Support, Western Sydney | Oakdene
+      description: '{count} services for gambling help, financial counselling, no-interest loans, food relief and other practical support across Western Sydney.'
+    heading: Gambling, money and other support
+    lead: '{count} services for gambling help, financial counselling, no-interest loans, food relief and other practical support.'
+  - group: Housing & Homelessness
+    slug: housing-homelessness
+    linkText: Housing and homelessness
+    seo:
+      title: Housing and Homelessness Services, Western Sydney | Oakdene
+      description: '{count} services for crisis accommodation, social housing and help for people who are homeless or at risk, across Western Sydney.'
+    heading: Housing and homelessness services
+    lead: '{count} services for crisis accommodation, social and community housing, and help for people who are homeless or at risk of losing their home.'
+  - group: Family, Children & DV
+    slug: family-children-dv
+    linkText: Family, children and domestic violence
+    seo:
+      title: Family, Children and DV Support, Western Sydney | Oakdene
+      description: '{count} services supporting parents, children and families, and people affected by domestic and family violence, across Western Sydney.'
+    heading: Family, children and domestic violence support
+    lead: '{count} services supporting parents, children and families, and anyone affected by domestic and family violence. If you are in danger now, call 000.'
+  - group: Legal & Justice
+    slug: legal-justice
+    linkText: Legal and justice
+    seo:
+      title: Legal and Justice Services in Western Sydney | Oakdene
+      description: '{count} legal services in Western Sydney: Legal Aid, community legal centres, solicitors, justice advocacy and Community Corrections offices.'
+    heading: Legal and justice services
+    lead: '{count} services including Legal Aid, community legal centres, solicitors, justice advocacy and Community Corrections offices.'
+  - group: Migrant & Multicultural
+    slug: migrant-multicultural
+    linkText: Migrant and multicultural
+    seo:
+      title: Migrant and Multicultural Services, Western Sydney | Oakdene
+      description: '{count} settlement, community and support services for migrants, refugees, people seeking asylum and culturally diverse families in Western Sydney.'
+    heading: Migrant and multicultural services
+    lead: '{count} settlement, community and support services for migrants, refugees, people seeking asylum and culturally diverse families.'
+  - group: Aboriginal Services
+    slug: aboriginal-services
+    linkText: Aboriginal services
+    seo:
+      title: Aboriginal Services in Western Sydney | Oakdene House
+      description: '{count} health, wellbeing, housing, legal and community services for Aboriginal and Torres Strait Islander people in Western Sydney and NSW.'
+    heading: Aboriginal and Torres Strait Islander services
+    lead: '{count} health, wellbeing, housing and community services for Aboriginal and Torres Strait Islander people.'
+  - group: Health & Community
+    slug: health-community
+    linkText: Health and community
+    seo:
+      title: Community Health and Support, Western Sydney | Oakdene
+      description: '{count} community health centres, hospitals, neighbourhood centres and general support services across Western Sydney.'
+    heading: Health and community services
+    lead: '{count} community health centres, hospitals, neighbourhood centres and general support services.'

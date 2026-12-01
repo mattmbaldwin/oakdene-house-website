@@ -1,0 +1,22 @@
+---
+// One page per directory category group, e.g. /service-directory/housing-homelessness/. The list of pages and their
+// words are `categoryPages` in src/content/pages/service-directory.yaml; a group with no listed services gets no page.
+import type { GetStaticPaths } from 'astro';
+import { getEntry } from 'astro:content';
+import ServiceDirectoryPage from '../../components/ServiceDirectoryPage.astro';
+import directoryData from '../../content/oakdene-service-directory.json';
+import { categoryPagesToBuild, groupsWithoutPage } from '../../lib/directory.mjs';
+
+export const getStaticPaths = (async () => {
+  const entry = await getEntry('pages', 'service-directory');
+  if (!entry || entry.data.layout !== 'service-directory') throw new Error('src/content/pages/service-directory.yaml: missing');
+  // A new group from the HubEasy sync still shows on /service-directory/; it gets its own page once it has words.
+  for (const g of groupsWithoutPage(entry.data.categoryPages, directoryData.services)) {
+    console.warn(`service directory: group "${g}" has no entry in categoryPages (src/content/pages/service-directory.yaml), so no category page`);
+  }
+  return categoryPagesToBuild(entry.data.categoryPages, directoryData.services).map((p) => ({ params: { category: p.slug } }));
+}) satisfies GetStaticPaths;
+
+const { category } = Astro.params;
+---
+<ServiceDirectoryPage category={category} />
