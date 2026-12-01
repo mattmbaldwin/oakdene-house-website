@@ -21,18 +21,18 @@ intro:
     - Group areas for programs and peer connection
     - Community service areas including the kitchen, laundrette and boutique
   image:
-    src: /images/centre/interior-img_2655-with-people.png
+    src: /images/centre/interior-img_2655-with-people.jpg
     alt: Inside Oakdene House Foundation centre
 gallery:
   heading:
     eyebrow: The Building
     heading: Inside and outside our centre
   images:
-    - src: /images/centre/exterior-exterior-2-img_2649-with-people.png
+    - src: /images/centre/exterior-exterior-2-img_2649-with-people.jpg
       alt: Oakdene House centre exterior side view
     - src: /images/centre/interior-interior-1-with-people-img_2654.jpg
       alt: Oakdene House centre interior main space
-    - src: /images/centre/interior-meetings-1-img_2657-v2.png
+    - src: /images/centre/interior-meetings-1-img_2657-v2.jpg
       alt: Oakdene House centre meeting room
 location:
   heading:

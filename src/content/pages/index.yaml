@@ -42,7 +42,7 @@ mission:
     label: Learn More About Us
     href: /about/
   image:
-    src: /images/hero/hero-centre-3-with-people.png
+    src: /images/hero/hero-centre-3-with-people.jpg
     alt: Oakdene House Foundation centre building exterior
 impact:
   ariaLabel: Our impact in numbers
@@ -81,14 +81,14 @@ services:
     summary: Free nutritious meals for eligible community members
     href: /community-programs/oakdene-kitchen/
     image:
-      src: /images/kitchen/oakdene-kitchen-around-table.png
+      src: /images/kitchen/oakdene-kitchen-around-table.jpg
       alt: Oakdene Kitchen interior dining room
   boutique:
     title: Ladies Boutique
     summary: A welcoming space offering affordable clothing and salon support for women. No woman is turned away due to financial difficulty.
     href: /community-programs/ladies-boutique/
     image:
-      src: /images/boutique/boutique-interior-looking-down-shop-with-people.png
+      src: /images/boutique/boutique-interior-looking-down-shop-with-people.jpg
       alt: Oakdene Boutique interior
   button:
     label: View All Services
@@ -108,7 +108,7 @@ steps:
     - title: Next Steps
       body: We help people move forward with clearer options and stronger connection.
   image:
-    src: /images/centre/interior-interior-2-img_2656-with-people.png
+    src: /images/centre/interior-interior-2-img_2656-with-people.jpg
     alt: Oakdene House Foundation centre interior
 testimonials:
   heading:

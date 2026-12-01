@@ -12,10 +12,12 @@
     "check:cms": "node scripts/build-cms-config.mjs --check",
     "preview": "astro preview",
     "astro": "astro",
-    "test": "node --test 'scripts/**/*.test.mjs' 'src/**/*.test.mjs'"
+    "test": "node --test 'scripts/**/*.test.mjs' 'src/**/*.test.mjs'",
+    "images": "node scripts/image-sizes.mjs"
   },
   "dependencies": {
     "@astrojs/sitemap": "^3.7.4",
+    "@fontsource-variable/dm-sans": "^5.3.0",
     "astro": "^6.1.5",
     "js-yaml": "^4.3.2"
   },

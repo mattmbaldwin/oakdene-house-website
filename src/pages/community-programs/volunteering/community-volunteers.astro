@@ -12,6 +12,7 @@ const src = (path: string) => fieldSource(ID, path);
 ---
 
 <BaseLayout
+  heroImage="/images/volunteers/oakdene-volunteer-kitchen-1a.jpg"
   title={seo.title}
   description={seo.description}
   ogImage={seo.image}
@@ -105,11 +106,18 @@ const src = (path: string) => fieldSource(ID, path);
   .cv-hero {
     position: relative;
     min-height: 380px;
-    background-image: url('/images/volunteers/oakdene-volunteer-kitchen-1a.png');
+    background-image: url('/images/volunteers/oakdene-volunteer-kitchen-1a.jpg');
     background-size: cover;
     background-position: center;
     display: flex;
     align-items: flex-end;
+  }
+
+  /* Phones get the 1080px copy (also preloaded by BaseLayout). */
+  @media (max-width: 768px) {
+    .cv-hero {
+      background-image: url('/images/volunteers/oakdene-volunteer-kitchen-1a-1080.jpg');
+    }
   }
 
   .cv-hero__overlay {

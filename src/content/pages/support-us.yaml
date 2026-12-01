@@ -3,12 +3,12 @@ layout: support-us
 seo:
   title: Support Oakdene House
   description: Help Oakdene House provide practical, dignified support to people and families facing addiction, hardship and homelessness in Sydney. Donations of $2 or more are tax-deductible.
-  image: /images/hero/hero-support-us.png
+  image: /images/hero/hero-support-us.jpg
 hero:
   heading: Your support changes real lives
   subheading: Every donation to Oakdene House goes directly into practical support for people and families in our community. Whether you give once or become a monthly supporter, your contribution helps someone take the next step.
   image:
-    src: /images/hero/hero-support-us.png
+    src: /images/hero/hero-support-us.jpg
     alt: Community members supported by Oakdene House Foundation
   buttons: []
 intro:

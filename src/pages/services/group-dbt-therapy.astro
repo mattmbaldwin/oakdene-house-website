@@ -17,6 +17,7 @@ const schedule = sortRows(programSchedules.sections.dbt);
 ---
 
 <BaseLayout
+  heroImage="/images/dbt/dbt-hero-photo.jpg"
   title={seo.title}
   description={seo.description}
   ogImage={seo.image}
@@ -155,11 +156,18 @@ const schedule = sortRows(programSchedules.sections.dbt);
   .dbt-hero {
     position: relative;
     min-height: 380px;
-    background-image: url('/images/dbt/dbt-hero-photo.png');
+    background-image: url('/images/dbt/dbt-hero-photo.jpg');
     background-size: cover;
     background-position: center;
     display: flex;
     align-items: flex-end;
+  }
+
+  /* Phones get the 1080px copy (also preloaded by BaseLayout). */
+  @media (max-width: 768px) {
+    .dbt-hero {
+      background-image: url('/images/dbt/dbt-hero-photo-1080.jpg');
+    }
   }
 
   .dbt-hero__overlay {

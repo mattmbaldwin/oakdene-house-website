@@ -16,6 +16,7 @@ const schedule = sortRows(programSchedules.sections['life-choices']);
 ---
 
 <BaseLayout
+  heroImage="/images/centre/outside-meeting-2.jpg"
   title={seo.title}
   description={seo.description}
   ogImage={seo.image}
@@ -150,11 +151,18 @@ const schedule = sortRows(programSchedules.sections['life-choices']);
   .lcp-hero {
     position: relative;
     min-height: 400px;
-    background-image: url('/images/centre/outside-meeting-2.png');
+    background-image: url('/images/centre/outside-meeting-2.jpg');
     background-size: cover;
     background-position: center;
     display: flex;
     align-items: flex-end;
+  }
+
+  /* Phones get the 1080px copy (also preloaded by BaseLayout). */
+  @media (max-width: 768px) {
+    .lcp-hero {
+      background-image: url('/images/centre/outside-meeting-2-1080.jpg');
+    }
   }
 
   .lcp-hero__overlay {

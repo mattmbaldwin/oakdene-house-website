@@ -1,6 +1,7 @@
 // @ts-check
 import { defineConfig } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
+import responsiveImages from './integrations/responsive-images.mjs';
 
 // Pages left out of the sitemap: error and form thank-you pages, plus pages
 // that already carry a noindex tag (our-board, support-us). Everything under
@@ -25,5 +26,6 @@ export default defineConfig({
         return !SITEMAP_EXCLUDE.includes(pathname) && !pathname.startsWith('/admin/');
       },
     }),
+    responsiveImages(),
   ],
 });

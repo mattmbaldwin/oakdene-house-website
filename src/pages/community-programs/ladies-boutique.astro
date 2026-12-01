@@ -20,6 +20,7 @@ const offeringIcons = ['clothing', 'salon', 'private', 'community'];
 const offerings = page.offerings.cards.map((c, i) => ({ ...c, icon: offeringIcons[i] }));
 ---
 <BaseLayout
+  heroImage="/images/boutique/ladies-boutique-edited.jpg"
   title={seo.title}
   description={seo.description}
   ogImage={seo.image}
@@ -179,11 +180,18 @@ const offerings = page.offerings.cards.map((c, i) => ({ ...c, icon: offeringIcon
   .boutique-hero {
     position: relative;
     min-height: 420px;
-    background-image: url('/images/boutique/ladies-boutique-edited.png');
+    background-image: url('/images/boutique/ladies-boutique-edited.jpg');
     background-size: cover;
     background-position: center;
     display: flex;
     align-items: flex-end;
+  }
+
+  /* Phones get the 1080px copy (also preloaded by BaseLayout). */
+  @media (max-width: 768px) {
+    .boutique-hero {
+      background-image: url('/images/boutique/ladies-boutique-edited-1080.jpg');
+    }
   }
   .boutique-hero__overlay {
     position: absolute;

@@ -12,6 +12,7 @@ const src = (path: string) => fieldSource(ID, path);
 ---
 
 <BaseLayout
+  heroImage="/images/kitchen/oakdene-kitchen-volunteer-serving-with-smile.jpg"
   title={seo.title}
   description={seo.description}
   ogImage={seo.image}
@@ -58,6 +59,13 @@ const src = (path: string) => fieldSource(ID, path);
     background-position: center;
     display: flex;
     align-items: flex-end;
+  }
+
+  /* Phones get the 1080px copy (also preloaded by BaseLayout). */
+  @media (max-width: 768px) {
+    .ty-hero {
+      background-image: url('/images/kitchen/oakdene-kitchen-volunteer-serving-with-smile-1080.jpg');
+    }
   }
 
   .ty-hero__overlay {

@@ -4,7 +4,7 @@ layout: life-choices-program
 seo:
   title: Life Choices Program — Oakdene House Foundation
   description: A 6-week group program at Oakdene House to understand addiction, build life skills and connect with others. Multiple sessions available in-person and online.
-  image: /images/centre/outside-meeting-2.png
+  image: /images/centre/outside-meeting-2.jpg
 hero:
   breadcrumb: Life Choices Program
   heading: Life Choices Program
@@ -25,7 +25,7 @@ overview:
   whoLabel: Who it's for
   whoText: Life Choices is suitable for people who are ready to engage in a group-based program that supports change, accountability and future planning.
   image:
-    src: /images/centre/interior-meetings-1-img_2657-v2.png
+    src: /images/centre/interior-meetings-1-img_2657-v2.jpg
     alt: Group meeting room at Oakdene House
 schedule:
   heading:

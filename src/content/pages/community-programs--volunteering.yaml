@@ -4,7 +4,7 @@ layout: volunteering
 seo:
   title: Volunteer in Fairfield, Western Sydney | Oakdene House
   description: Volunteer at our Kitchen, Laundrette and Boutique, or bring your team for a corporate volunteering day in Fairfield, Western Sydney.
-  image: /images/volunteers/oakdene-volunteer-kitchen-1.png
+  image: /images/volunteers/oakdene-volunteer-kitchen-1.jpg
 hero:
   breadcrumb: Volunteering
   heading: Volunteer with Oakdene House Foundation
@@ -35,13 +35,13 @@ types:
       description: Join our day-to-day operations — supporting the Kitchen, Boutique, Laundrette, and programs. Open to individuals who want to make a direct local contribution.
       href: /community-programs/volunteering/community-volunteers/
       image:
-        src: /images/volunteers/oakdene-volunteer-kitchen-2.png
+        src: /images/volunteers/oakdene-volunteer-kitchen-2.jpg
         alt: Volunteer serving food at Oakdene Kitchen
     - heading: Corporate Volunteering
       description: Bring your team to Oakdene for structured volunteering days or partnership programs. A meaningful way to give back and build team purpose.
       href: /community-programs/volunteering/corporate-volunteering/
       image:
-        src: /images/volunteers/oakdene-volunteer-kitchen-3.png
+        src: /images/volunteers/oakdene-volunteer-kitchen-3.jpg
         alt: Volunteers at Oakdene wrapping food
 expect:
   heading:

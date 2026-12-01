@@ -69,7 +69,7 @@ services:
       summary: Free hot lunches in a safe and welcoming community space, {hours}.
       href: /community-programs/oakdene-kitchen/
       image:
-        src: /images/kitchen/kitchen-3x-staff-serving.png
+        src: /images/kitchen/kitchen-3x-staff-serving.jpg
         alt: Oakdene Kitchen staff serving meals
       eyebrow: Practical Assistance
     - title: Staple Food Packs
@@ -97,7 +97,7 @@ services:
       summary: A warm, private space offering quality clothing, salon services and community connection for women.
       href: /community-programs/ladies-boutique/
       image:
-        src: /images/boutique/ladies-boutique-edited.png
+        src: /images/boutique/ladies-boutique-edited.jpg
         alt: Oakdene Ladies Boutique
       eyebrow: Community Support
 involvement:

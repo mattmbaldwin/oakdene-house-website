@@ -23,6 +23,7 @@ const locationRows = [
 ---
 
 <BaseLayout
+  heroImage="/images/centre/exterior-exterior-1-img_2651.jpg"
   title={seo.title}
   description={seo.description}
   ogImage={seo.image}
@@ -156,6 +157,13 @@ const locationRows = [
     background-position: center;
     display: flex;
     align-items: flex-end;
+  }
+
+  /* Phones get the 1080px copy (also preloaded by BaseLayout). */
+  @media (max-width: 768px) {
+    .centre-hero {
+      background-image: url('/images/centre/exterior-exterior-1-img_2651-1080.jpg');
+    }
   }
 
   .centre-hero__overlay {
