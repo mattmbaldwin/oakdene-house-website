@@ -3,7 +3,7 @@
     "version": "v6",
     "lastVerified": "2026-12-02",
     "generatedAt": "2026-12-02",
-    "totalServices": 767,
+    "totalServices": 811,
     "source": "HubEasy service directory, synced automatically",
     "description": "ABN + ACNC links + complete socials",
     "notes": [
@@ -52,9 +52,10 @@
         "Disability Services / Disability Employment & Training Services",
         "Sport / Field Team Sports",
         "Multicultural",
-        "Community hub"
+        "Community hub",
+        "Employment & Training"
       ],
-      "count": 245
+      "count": 250
     },
     {
       "name": "Mental Health & AOD",
@@ -71,7 +72,7 @@
         "Men's Services",
         "Public health service"
       ],
-      "count": 209
+      "count": 223
     },
     {
       "name": "Family, Children & DV",
@@ -98,7 +99,7 @@
         "Child development",
         "Community Services"
       ],
-      "count": 115
+      "count": 120
     },
     {
       "name": "Legal & Justice",
@@ -110,7 +111,7 @@
         "Courts",
         "Legal"
       ],
-      "count": 34
+      "count": 41
     },
     {
       "name": "Housing & Homelessness",
@@ -125,7 +126,7 @@
         "Social housing",
         "Youth homelessness"
       ],
-      "count": 44
+      "count": 50
     },
     {
       "name": "Migrant & Multicultural",
@@ -144,7 +145,7 @@
         "Multicultural / CALD",
         "Neighbourhood Centre"
       ],
-      "count": 60
+      "count": 62
     },
     {
       "name": "Aboriginal Services",
@@ -177,29 +178,29 @@
         "Food",
         "Food and emergency relief"
       ],
-      "count": 42
+      "count": 47
     }
   ],
   "coverageTiers": [
     {
       "name": "Local",
       "definition": "Single LGA in/near Western Sydney",
-      "count": 438
+      "count": 457
     },
     {
       "name": "Regional",
       "definition": "Multi-LGA region (e.g. Western Sydney, SW Sydney)",
-      "count": 109
+      "count": 125
     },
     {
       "name": "Statewide",
       "definition": "NSW-wide service",
-      "count": 66
+      "count": 72
     },
     {
       "name": "National",
       "definition": "Australia-wide service / national helpline",
-      "count": 71
+      "count": 74
     },
     {
       "name": "Telehealth",
@@ -250,7 +251,7 @@
     {
       "name": "<empty>",
       "description": "No specific LGA — service is national/statewide/online",
-      "count": 71
+      "count": 82
     },
     {
       "name": "Blacktown",
@@ -265,12 +266,12 @@
     {
       "name": "Parramatta",
       "description": "Western Sydney — central CBD",
-      "count": 70
+      "count": 69
     },
     {
       "name": "Sydney",
       "description": "City of Sydney CBD",
-      "count": 32
+      "count": 33
     },
     {
       "name": "Multi-LGA (South Western Sydney)",
@@ -290,22 +291,22 @@
     {
       "name": "Canterbury-Bankstown",
       "description": "South-West Sydney",
-      "count": 59
+      "count": 61
     },
     {
       "name": "Inner West",
       "description": "Inner Sydney — Marrickville/Leichhardt",
-      "count": 5
+      "count": 6
     },
     {
       "name": "Penrith",
       "description": "Western Sydney — outer west",
-      "count": 46
+      "count": 47
     },
     {
       "name": "Fairfield",
       "description": "South-Western Sydney",
-      "count": 49
+      "count": 53
     },
     {
       "name": "Multi-LGA (Blacktown + Cumberland)",
@@ -330,7 +331,7 @@
     {
       "name": "Campbelltown",
       "description": "Macarthur region",
-      "count": 69
+      "count": 87
     },
     {
       "name": "Multi-LGA (Parramatta + Cumberland)",
@@ -347,11 +348,11 @@
     },
     {
       "name": "NSW",
-      "count": 40
+      "count": 37
     },
     {
       "name": "Western Sydney",
-      "count": 42
+      "count": 41
     },
     {
       "name": "Australia",
@@ -359,7 +360,7 @@
     },
     {
       "name": "Liverpool",
-      "count": 63
+      "count": 73
     },
     {
       "name": "South Western Sydney",
@@ -435,7 +436,7 @@
     },
     {
       "name": "Camden",
-      "count": 12
+      "count": 14
     },
     {
       "name": "Fairfield City",
@@ -455,7 +456,7 @@
     },
     {
       "name": "Liverpool City",
-      "count": 6
+      "count": 5
     },
     {
       "name": "Fairfield; Canterbury-Bankstown",
@@ -819,6 +820,41 @@
       }
     },
     {
+      "serviceName": "AA Meetings - Liverpool",
+      "organisation": "Alcoholics Anonymous Australia",
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/alcoholics-anonymous-australia.svg",
+      "logoDark": false,
+      "category": "Drug & Alcohol",
+      "categoryGroup": "Mental Health & AOD",
+      "serviceType": "Mutual help group",
+      "description": "Free Alcoholics Anonymous meetings for anyone who wants to stop drinking. No referral or booking: just walk in. Meetings at Dr Pirie Community Centre on Sunday at 10am and 2pm, Wednesday at 7pm (for beginners) and Saturday at 7pm, and at Blacket Hall, St Luke's Church, 156 Northumberland Street, on Tuesday evenings. Check times on the AA meetings website or call 1300 222 222.",
+      "contact": {
+        "phone": "1300 222 222",
+        "email": null,
+        "website": "https://meetings.aa.org.au/"
+      },
+      "social": {},
+      "location": {
+        "suburb": "Liverpool",
+        "lga": "Liverpool",
+        "coverage": "Local"
+      },
+      "identifiers": {
+        "abn": null,
+        "acncLink": null
+      },
+      "flags": {
+        "aod": false,
+        "legal": false
+      },
+      "listedIn": null,
+      "geo": {
+        "lat": -33.9238,
+        "lng": 150.9195,
+        "approx": true
+      }
+    },
+    {
       "serviceName": "Aboriginal Counselling Services",
       "organisation": "Aboriginal Counselling Services",
       "logo": "https://oakdene.hubeasy.com.au/org-logos/aboriginal-counselling-services.png",
@@ -891,7 +927,7 @@
     {
       "serviceName": "Aboriginal Housing Office - Services Our Way (South West Sydney)",
       "organisation": "Aboriginal Housing Office",
-      "logo": null,
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/aboriginal-housing-office.jpg",
       "logoDark": false,
       "category": "Aboriginal & Torres Strait Islander",
       "categoryGroup": "Aboriginal Services",
@@ -926,7 +962,7 @@
     {
       "serviceName": "Aboriginal Legal Service NSW/ACT",
       "organisation": "Aboriginal Legal Service NSW/ACT",
-      "logo": null,
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/aboriginal-legal-service-nsw-act.png",
       "logoDark": false,
       "category": "Legal / Justice",
       "categoryGroup": "Legal & Justice",
@@ -1034,7 +1070,7 @@
     {
       "serviceName": "ACON Pride Counselling",
       "organisation": "ACON",
-      "logo": null,
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/acon.png",
       "logoDark": false,
       "category": "Mental Health",
       "categoryGroup": "Mental Health & AOD",
@@ -1063,6 +1099,46 @@
       "flags": {
         "aod": false,
         "legal": true
+      },
+      "listedIn": null,
+      "geo": {
+        "lat": -33.88618,
+        "lng": 151.20837,
+        "approx": false
+      }
+    },
+    {
+      "serviceName": "ACON Sexual, Domestic and Family Violence Support",
+      "organisation": "ACON",
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/acon.png",
+      "logoDark": false,
+      "category": "Domestic & Family Violence",
+      "categoryGroup": "Family, Children & DV",
+      "serviceType": "Domestic and family violence support",
+      "description": "Counselling and short-term support for LGBTQ+ people who have experienced sexual, domestic or family violence, by telehealth anywhere in NSW. Start with ACON's online enquiry form, or phone the Sydney office.",
+      "contact": {
+        "phone": "02 9206 2000",
+        "email": "acon@acon.org.au",
+        "website": "https://www.acon.org.au/what-we-are-here-for/domestic-family-violence/"
+      },
+      "social": {
+        "facebook": "https://www.facebook.com/aconhealth/",
+        "instagram": "https://www.instagram.com/aconnsw/",
+        "linkedin": "https://www.linkedin.com/company/acon-health/",
+        "youtube": "https://www.youtube.com/user/aconhealth"
+      },
+      "location": {
+        "suburb": "Surry Hills",
+        "lga": "Sydney",
+        "coverage": "Statewide"
+      },
+      "identifiers": {
+        "abn": "38 136 883 915",
+        "acncLink": "https://www.acnc.gov.au/charity?search_text=38136883915"
+      },
+      "flags": {
+        "aod": false,
+        "legal": false
       },
       "listedIn": null,
       "geo": {
@@ -1183,9 +1259,46 @@
       "geo": null
     },
     {
+      "serviceName": "Adira: NSW Multicultural Centre for Women's and Family Safety",
+      "organisation": "Settlement Services International",
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/settlement-services-international.png",
+      "logoDark": false,
+      "category": "Domestic & Family Violence",
+      "categoryGroup": "Family, Children & DV",
+      "serviceType": "Domestic and family violence support",
+      "description": "Specialist support for migrant and refugee women, children and families affected by domestic, family or sexual violence. Services can get specialist advice, joint risk assessment and shared case management, and Adira works directly with complex cases in South Western Sydney. Contact by phone or email. In an emergency call 000.",
+      "contact": {
+        "phone": "02 8111 7077",
+        "email": "safetycentre@ssi.org.au",
+        "website": "https://www.ssi.org.au/our-services/domestic-family-violence/safety-centre/"
+      },
+      "social": {
+        "facebook": "https://www.facebook.com/SSIcommunity",
+        "instagram": "https://www.instagram.com/ssi_news/",
+        "linkedin": "https://www.linkedin.com/company/settlement-services-international/",
+        "x": "https://twitter.com/SSI_tweets",
+        "youtube": "https://www.youtube.com/channel/UCBCUVJj8iiS2s14kn7_8TuA"
+      },
+      "location": {
+        "suburb": null,
+        "lga": null,
+        "coverage": "Statewide"
+      },
+      "identifiers": {
+        "abn": "38 031 375 761",
+        "acncLink": "https://www.acnc.gov.au/charity?search_text=38031375761"
+      },
+      "flags": {
+        "aod": false,
+        "legal": false
+      },
+      "listedIn": null,
+      "geo": null
+    },
+    {
       "serviceName": "Adolescent Family Therapy And Mediation Service",
       "organisation": "Adolescent Family Therapy And Mediation Service",
-      "logo": null,
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/adolescent-family-therapy-and-mediation-service.png",
       "logoDark": false,
       "category": "Mental Health",
       "categoryGroup": "Family, Children & DV",
@@ -1255,6 +1368,72 @@
         "lng": 150.91175,
         "approx": false
       }
+    },
+    {
+      "serviceName": "ADRA Macquarie Fields Community Centre",
+      "organisation": "ADRA Australia",
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/adra-australia.png",
+      "logoDark": false,
+      "category": "Community Support",
+      "categoryGroup": "Other Support",
+      "serviceType": "Food relief",
+      "description": "Low-cost food, plus counselling, case management and support for people facing homelessness or domestic violence, for people doing it tough in south-west Sydney. Phone first for an assessment. Open Monday to Wednesday, 9am to 3pm, and Thursday, 9am to 4pm. Mobile 0431 595 173.",
+      "contact": {
+        "phone": "02 9829 6701",
+        "email": "macquariefieldscentre@adra.org.au",
+        "website": "https://adra.org.au/project/macquarie-fields-community-centre/"
+      },
+      "social": {},
+      "location": {
+        "suburb": "Macquarie Fields",
+        "lga": "Campbelltown",
+        "coverage": "Local"
+      },
+      "identifiers": {
+        "abn": null,
+        "acncLink": null
+      },
+      "flags": {
+        "aod": false,
+        "legal": false
+      },
+      "listedIn": null,
+      "geo": {
+        "lat": -33.99119,
+        "lng": 150.89807,
+        "approx": false
+      }
+    },
+    {
+      "serviceName": "Al-Anon Family Groups",
+      "organisation": "Al-Anon Family Groups Australia",
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/al-anon-family-groups-australia.png",
+      "logoDark": false,
+      "category": "Drug & Alcohol",
+      "categoryGroup": "Mental Health & AOD",
+      "serviceType": "Mutual help group",
+      "description": "Free support meetings for family and friends of someone whose drinking is affecting them, face to face and online, with no referral needed. The nearest local meeting is in Campbelltown on Mondays at 7.30pm, at St John's Catholic Church complex, 35 Cordeaux Street. Find other meetings on the Al-Anon website or call 1300 252 666.",
+      "contact": {
+        "phone": "1300 252 666",
+        "email": "office@al-anon-snsw.org.au",
+        "website": "https://al-anon.org.au/meetings/"
+      },
+      "social": {},
+      "location": {
+        "suburb": null,
+        "lga": null,
+        "coverage": "National"
+      },
+      "identifiers": {
+        "abn": null,
+        "acncLink": null
+      },
+      "flags": {
+        "aod": false,
+        "legal": false
+      },
+      "listedIn": null,
+      "geo": null
     },
     {
       "serviceName": "Alcohol Drug and Information Service (ADIS)",
@@ -1334,7 +1513,7 @@
     {
       "serviceName": "All Saints Liverpool Community Lunch",
       "organisation": "All Saints Catholic Parish Liverpool",
-      "logo": null,
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/all-saints-catholic-parish-liverpool.png",
       "logoDark": false,
       "category": "Community Support",
       "categoryGroup": "Other Support",
@@ -1524,7 +1703,7 @@
       "category": "Community Support",
       "categoryGroup": "Other Support",
       "serviceType": "Emergency relief",
-      "description": "Free emergency food parcels and help with bills for people in crisis. Call first for a phone assessment and to book a pickup time; no walk-ins. Monday to Friday, 9am to 4pm.",
+      "description": "Free emergency food for people in crisis, with links to financial counselling and housing services. Call first for a phone assessment and to book a pickup time; no walk-ins. Monday to Friday, 9am to 4pm. Anglicare no longer gives cash or voucher help with bills.",
       "contact": {
         "phone": "02 8624 8600",
         "email": null,
@@ -1540,6 +1719,46 @@
         "suburb": "Liverpool",
         "lga": "Liverpool",
         "coverage": "Local"
+      },
+      "identifiers": {
+        "abn": "95 834 198 262",
+        "acncLink": "https://www.acnc.gov.au/charity?search_text=95834198262"
+      },
+      "flags": {
+        "aod": false,
+        "legal": false
+      },
+      "listedIn": null,
+      "geo": {
+        "lat": -33.91634,
+        "lng": 150.92327,
+        "approx": false
+      }
+    },
+    {
+      "serviceName": "Anglicare Fairfield Liverpool Reconnect",
+      "organisation": "Anglicare",
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/anglicare.svg",
+      "logoDark": false,
+      "category": "Housing / Homelessness",
+      "categoryGroup": "Housing & Homelessness",
+      "serviceType": "Youth homelessness early intervention",
+      "description": "Free support for young people aged 12 to 18 (up to 21 if they have recently arrived in Australia) who are homeless or at risk because of problems with family, friends or school, and for their families, in the Fairfield and Liverpool areas. Includes a newly arrived youth specialist. Self-referral or referral by others, by phone.",
+      "contact": {
+        "phone": "02 9835 8040",
+        "email": null,
+        "website": "https://www.anglicare.org.au/community/family-relationship-services/youth-support/"
+      },
+      "social": {
+        "facebook": "https://www.facebook.com/ANGLICARESydney",
+        "instagram": "http://instagram.com/anglicaresydney/",
+        "linkedin": "https://www.linkedin.com/company/anglicare-sydney",
+        "youtube": "https://www.youtube.com/user/ANGLICARESydney"
+      },
+      "location": {
+        "suburb": "Liverpool",
+        "lga": "Liverpool",
+        "coverage": "Regional"
       },
       "identifiers": {
         "abn": "95 834 198 262",
@@ -1637,6 +1856,46 @@
       }
     },
     {
+      "serviceName": "Anglicare Food and Financial Help - Campbelltown",
+      "organisation": "Anglicare",
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/anglicare.svg",
+      "logoDark": false,
+      "category": "Community Support",
+      "categoryGroup": "Other Support",
+      "serviceType": "Emergency relief",
+      "description": "Low-cost food, financial counselling and links to housing services for people in financial hardship. Call 1300 111 278 first to speak to a service guide (Monday to Friday, 8am to 5.30pm). Anglicare no longer gives cash or voucher help with bills. Nearby low-cost pantries: Anglicare op shops at 16-26 Dumaresq Street, Campbelltown, and 15 Oxford Road, Ingleburn.",
+      "contact": {
+        "phone": "1300 111 278",
+        "email": null,
+        "website": "https://www.anglicare.org.au/community/financial-assistance/"
+      },
+      "social": {
+        "facebook": "https://www.facebook.com/ANGLICARESydney",
+        "instagram": "http://instagram.com/anglicaresydney/",
+        "linkedin": "https://www.linkedin.com/company/anglicare-sydney",
+        "youtube": "https://www.youtube.com/user/ANGLICARESydney"
+      },
+      "location": {
+        "suburb": "Campbelltown",
+        "lga": "Campbelltown",
+        "coverage": "Local"
+      },
+      "identifiers": {
+        "abn": "95 834 198 262",
+        "acncLink": "https://www.acnc.gov.au/charity?search_text=95834198262"
+      },
+      "flags": {
+        "aod": false,
+        "legal": false
+      },
+      "listedIn": null,
+      "geo": {
+        "lat": -34.0693,
+        "lng": 150.812,
+        "approx": true
+      }
+    },
+    {
       "serviceName": "Anglicare Sydney",
       "organisation": "Anglicare",
       "logo": "https://oakdene.hubeasy.com.au/org-logos/anglicare.svg",
@@ -1714,6 +1973,41 @@
         "lat": -33.8153,
         "lng": 151.0068,
         "approx": true
+      }
+    },
+    {
+      "serviceName": "Anglicare Youth Initiative - South West Sydney",
+      "organisation": "Anglicare NSW South, NSW West & ACT",
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/anglicare-nsw-south-nsw-west-act.svg",
+      "logoDark": false,
+      "category": "Housing / Homelessness",
+      "categoryGroup": "Housing & Homelessness",
+      "serviceType": "Leaving care support",
+      "description": "Support with housing, living skills, study and work for young people aged 16 to 21 who are in, or have left, out-of-home care, across South West Sydney. Referral only, by an agency referral form (for example from DCJ, a hospital, school, youth justice, a refuge or a care provider).",
+      "contact": {
+        "phone": "02 4623 5568",
+        "email": "pyi.team@anglicare.com.au",
+        "website": "https://www.anglicare.com.au/services/youth-family/youth-initiative/"
+      },
+      "social": {},
+      "location": {
+        "suburb": "Campbelltown",
+        "lga": "Campbelltown",
+        "coverage": "Regional"
+      },
+      "identifiers": {
+        "abn": null,
+        "acncLink": null
+      },
+      "flags": {
+        "aod": false,
+        "legal": false
+      },
+      "listedIn": null,
+      "geo": {
+        "lat": -34.06854,
+        "lng": 150.812,
+        "approx": false
       }
     },
     {
@@ -2357,7 +2651,7 @@
     {
       "serviceName": "Aylward Game Solicitors – Parramatta",
       "organisation": "Aylward Game Solicitors",
-      "logo": null,
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/aylward-game-solicitors-2.png",
       "logoDark": false,
       "category": "Legal / Justice",
       "categoryGroup": "Legal & Justice",
@@ -2666,7 +2960,7 @@
     {
       "serviceName": "Bankstown Men's Shed",
       "organisation": "Bankstown Men's Shed",
-      "logo": null,
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/bankstown-men-s-shed-amsa.svg",
       "logoDark": false,
       "category": "Community Organisation",
       "categoryGroup": "Health & Community",
@@ -3059,7 +3353,7 @@
     {
       "serviceName": "Beautiful Minds Bankstown",
       "organisation": "Beautiful Minds Bankstown",
-      "logo": null,
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/beautiful-minds-bankstown.png",
       "logoDark": false,
       "category": "Mental Disorders",
       "categoryGroup": "Mental Health & AOD",
@@ -3174,7 +3468,7 @@
     {
       "serviceName": "Bilingual Hospital to Home",
       "organisation": "One Door",
-      "logo": null,
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/one-door.png",
       "logoDark": false,
       "category": "Mental Health",
       "categoryGroup": "Mental Health & AOD",
@@ -3840,6 +4134,37 @@
       }
     },
     {
+      "serviceName": "Blue Wren House (Camden Women's Shelter)",
+      "organisation": "Camden Women's Shelter",
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/camden-women-s-shelter.png",
+      "logoDark": false,
+      "category": "Domestic & Family Violence",
+      "categoryGroup": "Family, Children & DV",
+      "serviceType": "Women's refuge",
+      "description": "Short-term crisis accommodation and support for women, and women with children, who are homeless because of domestic or family violence, in the Macarthur area. The address is confidential. To be referred, call the NSW Domestic Violence Line (1800 65 64 63) or Link2home (1800 152 152), both 24 hours. In an emergency call 000. The shelter's own number, 0450 032 584, is for general enquiries only.",
+      "contact": {
+        "phone": "1800 656 463",
+        "email": null,
+        "website": "https://camdenwomensshelter.org.au/get-help"
+      },
+      "social": {},
+      "location": {
+        "suburb": null,
+        "lga": "Camden",
+        "coverage": "Regional"
+      },
+      "identifiers": {
+        "abn": null,
+        "acncLink": null
+      },
+      "flags": {
+        "aod": false,
+        "legal": false
+      },
+      "listedIn": null,
+      "geo": null
+    },
+    {
       "serviceName": "BlueCHP",
       "organisation": "BlueCHP",
       "logo": "https://oakdene.hubeasy.com.au/org-logos/bluechp.svg",
@@ -3912,7 +4237,7 @@
     {
       "serviceName": "Bonnie Support Services",
       "organisation": "Bonnie Support Services Ltd",
-      "logo": null,
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/bonnie-support-services-ltd.svg",
       "logoDark": false,
       "category": "Homelessness and domestic violence",
       "categoryGroup": "Housing & Homelessness",
@@ -3943,7 +4268,7 @@
     {
       "serviceName": "Boronia Multicultural Services",
       "organisation": "Boronia Multicultural Services",
-      "logo": null,
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/boronia-multicultural-services.png",
       "logoDark": false,
       "category": "Community Organisation",
       "categoryGroup": "Migrant & Multicultural",
@@ -4250,6 +4575,41 @@
       "geo": null
     },
     {
+      "serviceName": "C3 Community Services (Campbelltown)",
+      "organisation": "C3 New Hope",
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/c3-new-hope.png",
+      "logoDark": false,
+      "category": "Community Support",
+      "categoryGroup": "Other Support",
+      "serviceType": "Emergency relief",
+      "description": "Help for people in financial hardship in the Macarthur region: emergency food, energy bill vouchers (EAPA), No Interest Loans and the CAP Money budgeting course. Phone to book an appointment, and call before coming for emergency food. Open Tuesday and Thursday, 9am to 2.30pm.",
+      "contact": {
+        "phone": "02 4620 7400",
+        "email": "admin@c3cs.org.au",
+        "website": "https://www.c3newhope.com.au/communityservices"
+      },
+      "social": {},
+      "location": {
+        "suburb": "Campbelltown",
+        "lga": "Campbelltown",
+        "coverage": "Local"
+      },
+      "identifiers": {
+        "abn": null,
+        "acncLink": null
+      },
+      "flags": {
+        "aod": false,
+        "legal": false
+      },
+      "listedIn": null,
+      "geo": {
+        "lat": -34.07354,
+        "lng": 150.79864,
+        "approx": false
+      }
+    },
+    {
       "serviceName": "Cabramatta Community Health Centre",
       "organisation": "South Western Sydney Local Health District",
       "logo": "https://oakdene.hubeasy.com.au/org-logos/south-western-sydney-local-health-district.png",
@@ -4486,6 +4846,45 @@
       }
     },
     {
+      "serviceName": "Campbelltown City Council Youth Services",
+      "organisation": "Campbelltown City Council",
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/campbelltown-city-council.png",
+      "logoDark": false,
+      "category": "Community Support",
+      "categoryGroup": "Health & Community",
+      "serviceType": "Youth services",
+      "description": "Council's Community Life team runs programs and events for young people aged 12 to 24 in Campbelltown, and the Youth Action Team for those aged 14 to 24 who live, work or study in the area. There is no drop-in youth centre: phone or email the team.",
+      "contact": {
+        "phone": "02 4645 4826",
+        "email": "community.life@campbelltown.nsw.gov.au",
+        "website": "https://www.campbelltown.nsw.gov.au/Services-and-Facilities/Community-Services-and-Programs/Programs-suitable-for-you/Youth"
+      },
+      "social": {
+        "facebook": "https://www.facebook.com/campbelltowncity",
+        "linkedin": "https://www.linkedin.com/company/campbelltown-city-council",
+        "tiktok": "https://www.tiktok.com/@campbelltowncity"
+      },
+      "location": {
+        "suburb": "Campbelltown",
+        "lga": "Campbelltown",
+        "coverage": "Local"
+      },
+      "identifiers": {
+        "abn": null,
+        "acncLink": null
+      },
+      "flags": {
+        "aod": false,
+        "legal": false
+      },
+      "listedIn": null,
+      "geo": {
+        "lat": -34.0693,
+        "lng": 150.812,
+        "approx": true
+      }
+    },
+    {
       "serviceName": "Campbelltown Drug Health Service",
       "organisation": "South Western Sydney Local Health District",
       "logo": "https://oakdene.hubeasy.com.au/org-logos/south-western-sydney-local-health-district.png",
@@ -4563,7 +4962,7 @@
     {
       "serviceName": "Campbelltown Mental Health Carers Support Group",
       "organisation": "One Door",
-      "logo": null,
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/one-door.png",
       "logoDark": false,
       "category": "Community Organisation, Mental Disorders",
       "categoryGroup": "Mental Health & AOD",
@@ -4751,7 +5150,7 @@
     {
       "serviceName": "Canterbury Bankstown Youth Service",
       "organisation": "Mission Australia",
-      "logo": null,
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/mission-australia.svg",
       "logoDark": false,
       "category": "Mental Disorders",
       "categoryGroup": "Housing & Homelessness",
@@ -4868,7 +5267,7 @@
     {
       "serviceName": "Canterbury-Bankstown Council",
       "organisation": "Canterbury-Bankstown Council",
-      "logo": null,
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/canterbury-bankstown-council.svg",
       "logoDark": false,
       "category": "Community Organisation",
       "categoryGroup": "Health & Community",
@@ -4949,7 +5348,7 @@
     {
       "serviceName": "Carer Gateway (The Benevolent Society)",
       "organisation": "The Benevolent Society",
-      "logo": null,
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/the-benevolent-society.png",
       "logoDark": false,
       "category": "Health / Community Service",
       "categoryGroup": "Family, Children & DV",
@@ -5474,6 +5873,46 @@
       }
     },
     {
+      "serviceName": "CatholicCare Trauma and Sexual Assault Counselling (TASAC) - Lakemba",
+      "organisation": "CatholicCare Sydney",
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/catholiccare-sydney.svg",
+      "logoDark": false,
+      "category": "Domestic & Family Violence",
+      "categoryGroup": "Family, Children & DV",
+      "serviceType": "Sexual assault counselling",
+      "description": "Free, confidential counselling for children and young people aged 5 to 24 who have experienced trauma or sexual abuse, with support for non-offending parents and carers and help with court preparation. For families living in the Canterbury-Bankstown, Burwood, Inner West, Strathfield and City of Sydney council areas. Appointments at Lakemba or Lewisham, Monday to Friday, 9am to 5pm, and bookings are essential. Young people, families or workers can refer, and parental consent is needed for those aged 14 and under.",
+      "contact": {
+        "phone": "13 18 19",
+        "email": "fsreferrals@catholiccare.org",
+        "website": "https://www.catholiccare.org/domestic-family-sexual-violence/trauma-and-sexual-assault-counselling"
+      },
+      "social": {
+        "facebook": "https://www.facebook.com/CatholicCareSydney",
+        "instagram": "https://www.instagram.com/catholiccaresydney/",
+        "linkedin": "https://www.linkedin.com/company/catholiccare-sydney",
+        "youtube": "https://www.youtube.com/user/catholiccaresydney"
+      },
+      "location": {
+        "suburb": "Lakemba",
+        "lga": "Canterbury-Bankstown",
+        "coverage": "Regional"
+      },
+      "identifiers": {
+        "abn": "38 841 427 747",
+        "acncLink": "https://www.acnc.gov.au/charity?search_text=38841427747"
+      },
+      "flags": {
+        "aod": false,
+        "legal": false
+      },
+      "listedIn": null,
+      "geo": {
+        "lat": -33.91551,
+        "lng": 151.07668,
+        "approx": false
+      }
+    },
+    {
       "serviceName": "Centre for Addiction Medicine",
       "organisation": "Centre for Addiction Medicine",
       "logo": "https://oakdene.hubeasy.com.au/org-logos/centre-for-addiction-medicine.png",
@@ -5511,7 +5950,7 @@
     {
       "serviceName": "Centre for Women's, Children's and Family Health (The Benevolent Society)",
       "organisation": "The Benevolent Society",
-      "logo": null,
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/the-benevolent-society.png",
       "logoDark": false,
       "category": "Women's health",
       "categoryGroup": "Family, Children & DV",
@@ -6044,7 +6483,7 @@
     {
       "serviceName": "Child, Youth and Family Support – Campbelltown and Liverpool",
       "organisation": "Mission Australia",
-      "logo": null,
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/mission-australia.svg",
       "logoDark": false,
       "category": "Neighbourhood Centre",
       "categoryGroup": "Family, Children & DV",
@@ -6079,6 +6518,83 @@
       "geo": {
         "lat": -34.0465,
         "lng": 150.8104,
+        "approx": true
+      }
+    },
+    {
+      "serviceName": "Children's Court Assistance Scheme - Campbelltown",
+      "organisation": "Macarthur Legal Centre",
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/macarthur-legal-centre.png",
+      "logoDark": false,
+      "category": "Legal / Justice",
+      "categoryGroup": "Legal & Justice",
+      "serviceType": "Court support",
+      "description": "Non-legal support for young people at Campbelltown Children's Court, and their families, including help with housing, alcohol and drug, and welfare referrals, and with fines. An Aboriginal Legal Assistance Worker is available. At court on Monday mornings, or phone the office (Monday to Friday, 9am to 5pm) or 0474 705 008. This service does not give legal advice.",
+      "contact": {
+        "phone": "02 4628 2042",
+        "email": "macarthur_admin@maclegal.net.au",
+        "website": "https://maclegal.net.au/our-services/children-and-young-people/"
+      },
+      "social": {
+        "facebook": "https://www.facebook.com/MacarthurLegal/"
+      },
+      "location": {
+        "suburb": "Campbelltown",
+        "lga": "Campbelltown",
+        "coverage": "Local"
+      },
+      "identifiers": {
+        "abn": "52 551 005 502",
+        "acncLink": "https://www.acnc.gov.au/charity?search_text=52551005502"
+      },
+      "flags": {
+        "aod": false,
+        "legal": true
+      },
+      "listedIn": null,
+      "geo": {
+        "lat": -34.06701,
+        "lng": 150.81377,
+        "approx": false
+      }
+    },
+    {
+      "serviceName": "Children's Legal Service - Campbelltown Children's Court",
+      "organisation": "Legal Aid NSW",
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/legal-aid-nsw.svg",
+      "logoDark": false,
+      "category": "Legal / Justice",
+      "categoryGroup": "Legal & Justice",
+      "serviceType": "Legal / Justice Support",
+      "description": "Free duty lawyers for young people under 18 with a criminal charge at Campbelltown Children's Court. At court, ask for the duty solicitor before you go into the courtroom. Young people can also call the Legal Aid Youth Hotline on 1800 10 18 10: weekdays 9am to midnight, and 24 hours from Friday 9am to Sunday midnight and on public holidays.",
+      "contact": {
+        "phone": "02 4628 2922",
+        "email": "campbelltownoffice@legalaid.nsw.gov.au",
+        "website": "https://www.legalaid.nsw.gov.au/my-problem-is-about/my-right-as-a/young-person/childrens-legal-service"
+      },
+      "social": {
+        "facebook": "https://www.facebook.com/legalaidnsw/",
+        "instagram": "https://www.instagram.com/legalaid_nsw/",
+        "linkedin": "https://au.linkedin.com/company/legalaidnsw",
+        "youtube": "https://www.youtube.com/user/legalaidnsw"
+      },
+      "location": {
+        "suburb": "Campbelltown",
+        "lga": "Campbelltown",
+        "coverage": "Local"
+      },
+      "identifiers": {
+        "abn": "81 173 463 438",
+        "acncLink": null
+      },
+      "flags": {
+        "aod": false,
+        "legal": true
+      },
+      "listedIn": null,
+      "geo": {
+        "lat": -34.0693,
+        "lng": 150.812,
         "approx": true
       }
     },
@@ -6163,9 +6679,40 @@
       }
     },
     {
+      "serviceName": "Clean Slate Clinic",
+      "organisation": "Clean Slate Clinic",
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/clean-slate-clinic.png",
+      "logoDark": false,
+      "category": "Drug & Alcohol",
+      "categoryGroup": "Mental Health & AOD",
+      "serviceType": "Home detox and telehealth",
+      "description": "Supervised detox at home for adults dependent on alcohol, stimulants or cannabis, followed by 11 months of support by telehealth. South Western Sydney PHN funds a limited number of free places for people who could not otherwise afford it or are from culturally diverse backgrounds; others pay a fee. Refer yourself, no GP referral needed: call Monday to Friday, 9am to 5pm, and ask about a funded place.",
+      "contact": {
+        "phone": "02 3813 8104",
+        "email": "support@cleanslateclinic.com",
+        "website": "https://swsphn.com.au/what-we-do/mental-health/clean-slate-clinic/"
+      },
+      "social": {},
+      "location": {
+        "suburb": null,
+        "lga": null,
+        "coverage": "Regional"
+      },
+      "identifiers": {
+        "abn": null,
+        "acncLink": null
+      },
+      "flags": {
+        "aod": false,
+        "legal": false
+      },
+      "listedIn": null,
+      "geo": null
+    },
+    {
       "serviceName": "Commonwealth Psychosocial Support program (CPS) - One Door",
       "organisation": "One Door",
-      "logo": null,
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/one-door.png",
       "logoDark": false,
       "category": "Mental Health",
       "categoryGroup": "Mental Health & AOD",
@@ -7608,7 +8155,7 @@
     {
       "serviceName": "CSS Village",
       "organisation": "Community Support Services Incorporated (CSS Village)",
-      "logo": null,
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/community-support-services-incorporated-2.png",
       "logoDark": false,
       "category": "Neighbourhood Centre",
       "categoryGroup": "Other Support",
@@ -8505,6 +9052,46 @@
       "geo": null
     },
     {
+      "serviceName": "Early Psychosis Intervention Program (EPIP) - Liverpool",
+      "organisation": "South Western Sydney Local Health District",
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/south-western-sydney-local-health-district.png",
+      "logoDark": true,
+      "category": "Mental Health",
+      "categoryGroup": "Mental Health & AOD",
+      "serviceType": "Youth mental health",
+      "description": "Specialist mental health care for young people aged 16 to 25 who have a first episode or recent start of psychosis, in the Liverpool and Fairfield areas. Phone the team, Monday to Friday, 8.30am to 5pm. At any time, call the NSW Mental Health Line on 1800 011 511.",
+      "contact": {
+        "phone": "02 9616 4355",
+        "email": null,
+        "website": "https://www.swslhd.health.nsw.gov.au/MentalHealth/chLivFF.html"
+      },
+      "social": {
+        "facebook": "https://www.facebook.com/SWSLHD",
+        "linkedin": "https://www.linkedin.com/company/1785587",
+        "x": "https://twitter.com/SWSLHD",
+        "youtube": "https://www.youtube.com/user/SWSHealth"
+      },
+      "location": {
+        "suburb": "Liverpool",
+        "lga": "Liverpool",
+        "coverage": "Regional"
+      },
+      "identifiers": {
+        "abn": "46 738 965 845",
+        "acncLink": null
+      },
+      "flags": {
+        "aod": false,
+        "legal": false
+      },
+      "listedIn": null,
+      "geo": {
+        "lat": -33.9238,
+        "lng": 150.9195,
+        "approx": true
+      }
+    },
+    {
       "serviceName": "Eating Disorder Consultation Service - Penrith",
       "organisation": "Nepean Blue Mountains Local Health District",
       "logo": "https://oakdene.hubeasy.com.au/org-logos/nepean-blue-mountains-local-health-district.png",
@@ -8700,20 +9287,20 @@
     {
       "serviceName": "Fairfield City Community Services",
       "organisation": "Fairfield City Community Services",
-      "logo": null,
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/fairfield-city-community-services.jpg",
       "logoDark": false,
       "category": "Migrant Support",
       "categoryGroup": "Migrant & Multicultural",
       "serviceType": "Community programs and assistance",
-      "description": null,
+      "description": "Fairfield City Council runs community programs and keeps a free online Community Directory of local services, including low-cost meals, food relief and support for migrants and refugees. Call the council or search the directory to find help in Fairfield City. Free interpreters are available on 131 450.",
       "contact": {
-        "phone": null,
-        "email": null,
-        "website": null
+        "phone": "(02) 9725 0222",
+        "email": "mail@fairfieldcity.nsw.gov.au",
+        "website": "https://www.fairfieldcity.nsw.gov.au/Community/Community-Services-and-Support"
       },
       "social": {},
       "location": {
-        "suburb": null,
+        "suburb": "Wakeley",
         "lga": "Western Sydney",
         "coverage": "Regional"
       },
@@ -8726,7 +9313,11 @@
         "legal": false
       },
       "listedIn": null,
-      "geo": null
+      "geo": {
+        "lat": -33.87871,
+        "lng": 150.91497,
+        "approx": false
+      }
     },
     {
       "serviceName": "Fairfield City Council",
@@ -8973,9 +9564,9 @@
         "youtube": "http://www.youtube.com/user/SWSHealth"
       },
       "location": {
-        "suburb": "Lake Macquarie",
-        "lga": "NSW",
-        "coverage": "Statewide"
+        "suburb": "Prairiewood",
+        "lga": "Fairfield",
+        "coverage": "Regional"
       },
       "identifiers": {
         "abn": "46 738 965 845",
@@ -8987,8 +9578,8 @@
       },
       "listedIn": null,
       "geo": {
-        "lat": -33.0561,
-        "lng": 151.5731,
+        "lat": -33.8625,
+        "lng": 150.9046,
         "approx": true
       }
     },
@@ -9030,7 +9621,7 @@
     {
       "serviceName": "Fairfield Women's Health Service",
       "organisation": "Fairfield Women's Health Service",
-      "logo": null,
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/fairfield-women-s-health-service.svg",
       "logoDark": false,
       "category": "Women's health",
       "categoryGroup": "Health & Community",
@@ -9220,7 +9811,7 @@
     {
       "serviceName": "Family Mental Health Support Service (FMHSS) Blacktown",
       "organisation": "Mission Australia",
-      "logo": null,
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/mission-australia.svg",
       "logoDark": false,
       "category": "Migrant Support",
       "categoryGroup": "Migrant & Multicultural",
@@ -9798,7 +10389,7 @@
     {
       "serviceName": "Frangipani House",
       "organisation": "One Door",
-      "logo": null,
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/one-door.png",
       "logoDark": false,
       "category": "Mental Health",
       "categoryGroup": "Mental Health & AOD",
@@ -10100,10 +10691,10 @@
       "category": "Community Organisation",
       "categoryGroup": "Other Support",
       "serviceType": "Community service",
-      "description": "GambleAware South West Sydney in Campbelltown provides free and confidential counselling and financial counselling for anyone affected by gambling harm.",
+      "description": "Free, confidential gambling counselling and financial counselling, run by Wesley Mission, for anyone affected by their own or someone else's gambling, including family and friends. Face to face in Fairfield and Campbelltown, or by phone and online. Call 1300 827 638 to book. The 24-hour GambleAware Helpline is 1800 858 858.",
       "contact": {
         "phone": "1300 827 638",
-        "email": "gamblingcounselling@wesleymission.org.au",
+        "email": "gambleawaresws@wesleymission.org.au",
         "website": "https://www.gambleaware.nsw.gov.au/"
       },
       "social": {
@@ -10134,7 +10725,7 @@
     {
       "serviceName": "Gamblers Anonymous",
       "organisation": "Gamblers Anonymous",
-      "logo": null,
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/gamblers-anonymous-2.jpg",
       "logoDark": false,
       "category": "Mental Disorders",
       "categoryGroup": "Other Support",
@@ -10169,7 +10760,7 @@
     {
       "serviceName": "Gambling Help Online",
       "organisation": "Turning Point",
-      "logo": null,
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/turning-point.svg",
       "logoDark": false,
       "category": "Gambling Support",
       "categoryGroup": "Other Support",
@@ -10240,7 +10831,7 @@
     {
       "serviceName": "Gandangara Local Aboriginal Land Council",
       "organisation": "Gandangara Local Aboriginal Land Council",
-      "logo": null,
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/gandangara-local-aboriginal-land-council.png",
       "logoDark": false,
       "category": "Aboriginal community services",
       "categoryGroup": "Aboriginal Services",
@@ -10269,6 +10860,47 @@
       "geo": {
         "lat": -33.92106,
         "lng": 150.91108,
+        "approx": false
+      }
+    },
+    {
+      "serviceName": "Getting It Together Scheme (GITS) - Campbelltown",
+      "organisation": "Uniting",
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/uniting.svg",
+      "logoDark": false,
+      "category": "Drug & Alcohol",
+      "categoryGroup": "Mental Health & AOD",
+      "serviceType": "Youth AOD",
+      "description": "Early support for young people aged 12 to 25 who are worried about their alcohol or other drug use, in Campbelltown, Camden, Wollondilly and Wingecarribee. Phone or email the service.",
+      "contact": {
+        "phone": "02 4629 5110",
+        "email": "ask@uniting.org",
+        "website": "https://www.uniting.org/services/youth-services/facility/uniting-getting-it-together-scheme-gits-campbelltown"
+      },
+      "social": {
+        "facebook": "https://www.facebook.com/unitingnswact/",
+        "instagram": "https://www.instagram.com/weareuniting/",
+        "linkedin": "https://www.linkedin.com/company/uniting-nsw-act/",
+        "youtube": "https://www.youtube.com/UnitingCareNSWACT",
+        "tiktok": "https://www.tiktok.com/@weareuniting"
+      },
+      "location": {
+        "suburb": "Campbelltown",
+        "lga": "Campbelltown",
+        "coverage": "Regional"
+      },
+      "identifiers": {
+        "abn": "78 722 539 923",
+        "acncLink": "https://www.acnc.gov.au/charity?search_text=78722539923"
+      },
+      "flags": {
+        "aod": false,
+        "legal": false
+      },
+      "listedIn": null,
+      "geo": {
+        "lat": -34.06236,
+        "lng": 150.81932,
         "approx": false
       }
     },
@@ -10465,7 +11097,7 @@
     {
       "serviceName": "Graceades Community Cottage",
       "organisation": "Graceades Community Cottage",
-      "logo": null,
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/graceades-community-cottage-2.png",
       "logoDark": false,
       "category": "Community Organisation",
       "categoryGroup": "Health & Community",
@@ -10541,7 +11173,7 @@
     {
       "serviceName": "Greater Sydney Aboriginal Tenants Service (GSATS)",
       "organisation": "Aboriginal Legal Service (NSW/ACT)",
-      "logo": null,
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/aboriginal-legal-service-nsw-act.png",
       "logoDark": false,
       "category": "Aboriginal Health",
       "categoryGroup": "Aboriginal Services",
@@ -10840,6 +11472,46 @@
       }
     },
     {
+      "serviceName": "Harmony House (One Door) - Bradbury",
+      "organisation": "One Door",
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/one-door.png",
+      "logoDark": false,
+      "category": "Mental Health",
+      "categoryGroup": "Mental Health & AOD",
+      "serviceType": "Community Support",
+      "description": "A centre in Bradbury where people living with mental illness can meet others with lived experience, make friends and take part in activities that build social, practical and work skills, or just drop in for a coffee and a chat. Open Monday to Friday, 9am to 5pm. Harmony House is an NDIS service, so ask about funding and referral when you call.",
+      "contact": {
+        "phone": "(02) 4620 8888",
+        "email": null,
+        "website": "https://www.onedoor.org.au/our-services/ndis-services/harmony-house"
+      },
+      "social": {
+        "facebook": "https://www.facebook.com/OneDoorMentalHealth/",
+        "instagram": "https://www.instagram.com/onedoormh",
+        "linkedin": "https://www.linkedin.com/company/one-door-mental-health/",
+        "youtube": "https://www.youtube.com/channel/UCoRNp1WZYzeTgO7BQsepCYw"
+      },
+      "location": {
+        "suburb": "Bradbury",
+        "lga": "Campbelltown",
+        "coverage": "Local"
+      },
+      "identifiers": {
+        "abn": "58 903 786 913",
+        "acncLink": null
+      },
+      "flags": {
+        "aod": false,
+        "legal": false
+      },
+      "listedIn": null,
+      "geo": {
+        "lat": -34.07909,
+        "lng": 150.81571,
+        "approx": false
+      }
+    },
+    {
       "serviceName": "Harris Park Community Centre Inc",
       "organisation": "Harris Park Community Centre Inc",
       "logo": "https://oakdene.hubeasy.com.au/org-logos/harris-park-community-centre-inc.png",
@@ -10877,7 +11549,7 @@
     {
       "serviceName": "Haven Church of Christ Community Lunch",
       "organisation": "Haven Church of Christ",
-      "logo": null,
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/haven-church-of-christ.png",
       "logoDark": false,
       "category": "Community Support",
       "categoryGroup": "Other Support",
@@ -10947,6 +11619,46 @@
       }
     },
     {
+      "serviceName": "headfyrst Campbelltown",
+      "organisation": "Salvation Army",
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/salvation-army.svg",
+      "logoDark": false,
+      "category": "Drug & Alcohol",
+      "categoryGroup": "Mental Health & AOD",
+      "serviceType": "Youth AOD and mental health",
+      "description": "Free support at headspace Campbelltown for young people aged 12 to 25 dealing with both alcohol or other drug use and mental health concerns. Call headspace Campbelltown to refer yourself; GPs and health workers refer the same way.",
+      "contact": {
+        "phone": "02 4627 9089",
+        "email": "headfyrstsouth@aue.salvationarmy.org",
+        "website": "https://www.salvationarmy.org.au/youth-services/youthlink/headfyrst/"
+      },
+      "social": {
+        "facebook": "https://www.facebook.com/SalvosAustralia/",
+        "instagram": "https://www.instagram.com/salvosaustralia/",
+        "linkedin": "https://www.linkedin.com/company/the-salvation-army-australia",
+        "youtube": "https://www.youtube.com/user/SalvArmyAUS"
+      },
+      "location": {
+        "suburb": "Campbelltown",
+        "lga": "Campbelltown",
+        "coverage": "Local"
+      },
+      "identifiers": {
+        "abn": null,
+        "acncLink": null
+      },
+      "flags": {
+        "aod": false,
+        "legal": false
+      },
+      "listedIn": null,
+      "geo": {
+        "lat": -34.06701,
+        "lng": 150.81377,
+        "approx": false
+      }
+    },
+    {
       "serviceName": "headfyrst Castle Hill",
       "organisation": "Salvation Army",
       "logo": "https://oakdene.hubeasy.com.au/org-logos/salvation-army.svg",
@@ -10980,6 +11692,46 @@
       "geo": {
         "lat": -33.74479,
         "lng": 150.99656,
+        "approx": false
+      }
+    },
+    {
+      "serviceName": "headfyrst Liverpool",
+      "organisation": "Salvation Army",
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/salvation-army.svg",
+      "logoDark": false,
+      "category": "Drug & Alcohol",
+      "categoryGroup": "Mental Health & AOD",
+      "serviceType": "Youth AOD and mental health",
+      "description": "Free support at headspace Liverpool for young people aged 12 to 25 dealing with both alcohol or other drug use and mental health concerns. Call headspace Liverpool to refer yourself; GPs and health workers refer the same way.",
+      "contact": {
+        "phone": "02 8107 6100",
+        "email": "headfyrstsouth@aue.salvationarmy.org",
+        "website": "https://www.salvationarmy.org.au/youth-services/youthlink/headfyrst/"
+      },
+      "social": {
+        "facebook": "https://www.facebook.com/SalvosAustralia/",
+        "instagram": "https://www.instagram.com/salvosaustralia/",
+        "linkedin": "https://www.linkedin.com/company/the-salvation-army-australia",
+        "youtube": "https://www.youtube.com/user/SalvArmyAUS"
+      },
+      "location": {
+        "suburb": "Liverpool",
+        "lga": "Liverpool",
+        "coverage": "Local"
+      },
+      "identifiers": {
+        "abn": null,
+        "acncLink": null
+      },
+      "flags": {
+        "aod": false,
+        "legal": false
+      },
+      "listedIn": null,
+      "geo": {
+        "lat": -33.91642,
+        "lng": 150.92512,
         "approx": false
       }
     },
@@ -11063,7 +11815,7 @@
     {
       "serviceName": "headspace Campbelltown",
       "organisation": "One Door",
-      "logo": null,
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/one-door.png",
       "logoDark": false,
       "category": "Mental Disorders",
       "categoryGroup": "Mental Health & AOD",
@@ -11617,7 +12369,7 @@
     {
       "serviceName": "Heaven on Earth Free Meals (Liverpool)",
       "organisation": "Heaven on Earth",
-      "logo": null,
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/heaven-on-earth-maronite.png",
       "logoDark": false,
       "category": "Community Support",
       "categoryGroup": "Other Support",
@@ -11755,41 +12507,6 @@
       "geo": {
         "lat": -33.8221,
         "lng": 151.0107,
-        "approx": true
-      }
-    },
-    {
-      "serviceName": "Higher Ground",
-      "organisation": "Higher Ground",
-      "logo": null,
-      "logoDark": false,
-      "category": "Drug & Alcohol",
-      "categoryGroup": "Mental Health & AOD",
-      "serviceType": "Residential Rehabilitation",
-      "description": null,
-      "contact": {
-        "phone": null,
-        "email": null,
-        "website": null
-      },
-      "social": {},
-      "location": {
-        "suburb": "Hunter Region",
-        "lga": "NSW",
-        "coverage": "Statewide"
-      },
-      "identifiers": {
-        "abn": null,
-        "acncLink": null
-      },
-      "flags": {
-        "aod": false,
-        "legal": false
-      },
-      "listedIn": "Run by The Salvation Army Australia",
-      "geo": {
-        "lat": -32.5941,
-        "lng": 151.8862,
         "approx": true
       }
     },
@@ -12077,6 +12794,37 @@
       }
     },
     {
+      "serviceName": "Homes NSW Private Rental Assistance",
+      "organisation": "Homes NSW",
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/homes-nsw.svg",
+      "logoDark": false,
+      "category": "Housing / Homelessness",
+      "categoryGroup": "Housing & Homelessness",
+      "serviceType": "Private rental assistance",
+      "description": "Help for people on low incomes to get into or keep a private rental, including Rentstart bond loans, advance rent, Rentstart Move, Tenancy Assistance with rent arrears, temporary accommodation and a private rental brokerage service. Apply online or at a local housing office, or call the Housing Contact Centre on 1800 422 322.",
+      "contact": {
+        "phone": "1800 422 322",
+        "email": null,
+        "website": "https://www.nsw.gov.au/departments-and-agencies/homes-nsw/social-housing-resources/private-rental-assistance"
+      },
+      "social": {},
+      "location": {
+        "suburb": null,
+        "lga": null,
+        "coverage": "Statewide"
+      },
+      "identifiers": {
+        "abn": null,
+        "acncLink": null
+      },
+      "flags": {
+        "aod": false,
+        "legal": false
+      },
+      "listedIn": null,
+      "geo": null
+    },
+    {
       "serviceName": "Homicide Victims Support Group",
       "organisation": "Homicide Victims Support Group",
       "logo": "https://oakdene.hubeasy.com.au/org-logos/homicide-victims-support-group.png",
@@ -12191,7 +12939,7 @@
     {
       "serviceName": "House of Welcome",
       "organisation": "St Francis Social Services",
-      "logo": null,
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/st-francis-social-services.png",
       "logoDark": false,
       "category": "Migrant Support",
       "categoryGroup": "Migrant & Multicultural",
@@ -12199,8 +12947,8 @@
       "description": "A project of St Francis Social Services in Granville for refugees and people seeking asylum. It provides housing, support from a case worker, help with work and money, household items, English lessons and community meals. It also runs a catering business that offers paid work experience.",
       "contact": {
         "phone": "(02) 9727 9290",
-        "email": "info@houseofwelcome.com.au",
-        "website": "https://houseofwelcome.com.au/"
+        "email": "office@houseofwelcome.org.au",
+        "website": "https://www.houseofwelcome.org.au/"
       },
       "social": {
         "facebook": "https://www.facebook.com/houseofwelcomeau/",
@@ -12800,7 +13548,7 @@
     {
       "serviceName": "Junaya",
       "organisation": "Junaya Aboriginal Corporation",
-      "logo": null,
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/junaya-aboriginal-corporation-2.png",
       "logoDark": false,
       "category": "Health / Community Service",
       "categoryGroup": "Health & Community",
@@ -13599,6 +14347,42 @@
       }
     },
     {
+      "serviceName": "LawAccess NSW",
+      "organisation": "Legal Aid NSW",
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/legal-aid-nsw.svg",
+      "logoDark": false,
+      "category": "Legal / Justice",
+      "categoryGroup": "Legal & Justice",
+      "serviceType": "Legal information line",
+      "description": "Free phone line for anyone in NSW with a legal problem. Staff give legal information and referrals and can book an appointment with a Legal Aid lawyer if you are eligible. Monday to Friday, 9am to 5pm. Need an interpreter? Call TIS on 131 450 and ask for LawAccess NSW.",
+      "contact": {
+        "phone": "1300 888 529",
+        "email": null,
+        "website": "https://www.legalaid.nsw.gov.au/getting-a-lawyer/how-can-lawaccess-nsw-help-me"
+      },
+      "social": {
+        "facebook": "https://www.facebook.com/legalaidnsw/",
+        "instagram": "https://www.instagram.com/legalaid_nsw/",
+        "linkedin": "https://au.linkedin.com/company/legalaidnsw",
+        "youtube": "https://www.youtube.com/user/legalaidnsw"
+      },
+      "location": {
+        "suburb": null,
+        "lga": null,
+        "coverage": "Statewide"
+      },
+      "identifiers": {
+        "abn": "81 173 463 438",
+        "acncLink": null
+      },
+      "flags": {
+        "aod": false,
+        "legal": true
+      },
+      "listedIn": null,
+      "geo": null
+    },
+    {
       "serviceName": "Learning Links Bella Vista",
       "organisation": "Learning Links",
       "logo": "https://oakdene.hubeasy.com.au/org-logos/learning-links.svg",
@@ -13753,6 +14537,86 @@
       }
     },
     {
+      "serviceName": "Legal Aid NSW – Campbelltown Office",
+      "organisation": "Legal Aid NSW",
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/legal-aid-nsw.svg",
+      "logoDark": false,
+      "category": "Legal / Justice",
+      "categoryGroup": "Legal & Justice",
+      "serviceType": "Legal / Justice Support",
+      "description": "Free legal advice for anyone, on criminal, family and civil law problems. Ongoing representation depends on a means and merit test. Phone the office, or LawAccess NSW on 1300 888 529.",
+      "contact": {
+        "phone": "02 4628 2922",
+        "email": "campbelltownoffice@legalaid.nsw.gov.au",
+        "website": "https://www.legalaid.nsw.gov.au/contact-us/our-offices"
+      },
+      "social": {
+        "facebook": "https://www.facebook.com/legalaidnsw/",
+        "instagram": "https://www.instagram.com/legalaid_nsw/",
+        "linkedin": "https://au.linkedin.com/company/legalaidnsw",
+        "youtube": "https://www.youtube.com/user/legalaidnsw"
+      },
+      "location": {
+        "suburb": "Campbelltown",
+        "lga": "Campbelltown",
+        "coverage": "Local"
+      },
+      "identifiers": {
+        "abn": "81 173 463 438",
+        "acncLink": null
+      },
+      "flags": {
+        "aod": false,
+        "legal": true
+      },
+      "listedIn": null,
+      "geo": {
+        "lat": -34.06192,
+        "lng": 150.81777,
+        "approx": false
+      }
+    },
+    {
+      "serviceName": "Legal Aid NSW – Fairfield Office",
+      "organisation": "Legal Aid NSW",
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/legal-aid-nsw.svg",
+      "logoDark": false,
+      "category": "Legal / Justice",
+      "categoryGroup": "Legal & Justice",
+      "serviceType": "Legal / Justice Support",
+      "description": "Free legal advice for anyone, on criminal, family and civil law problems. Ongoing representation depends on a means and merit test. Phone the office, or LawAccess NSW on 1300 888 529.",
+      "contact": {
+        "phone": "02 9727 3777",
+        "email": "fairfield@legalaid.nsw.gov.au",
+        "website": "https://www.legalaid.nsw.gov.au/contact-us/our-offices"
+      },
+      "social": {
+        "facebook": "https://www.facebook.com/legalaidnsw/",
+        "instagram": "https://www.instagram.com/legalaid_nsw/",
+        "linkedin": "https://au.linkedin.com/company/legalaidnsw",
+        "youtube": "https://www.youtube.com/user/legalaidnsw"
+      },
+      "location": {
+        "suburb": "Fairfield",
+        "lga": "Fairfield",
+        "coverage": "Local"
+      },
+      "identifiers": {
+        "abn": "81 173 463 438",
+        "acncLink": null
+      },
+      "flags": {
+        "aod": false,
+        "legal": true
+      },
+      "listedIn": null,
+      "geo": {
+        "lat": -33.86465,
+        "lng": 150.95048,
+        "approx": false
+      }
+    },
+    {
       "serviceName": "Legal Aid NSW – Liverpool Office",
       "organisation": "Legal Aid NSW",
       "logo": "https://oakdene.hubeasy.com.au/org-logos/legal-aid-nsw.svg",
@@ -13831,6 +14695,42 @@
         "lng": 151.00101,
         "approx": false
       }
+    },
+    {
+      "serviceName": "Legal Aid NSW Youth Hotline",
+      "organisation": "Legal Aid NSW",
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/legal-aid-nsw.svg",
+      "logoDark": false,
+      "category": "Legal / Justice",
+      "categoryGroup": "Legal & Justice",
+      "serviceType": "Youth legal service",
+      "description": "Free legal advice by phone for young people under 18 in NSW, especially about police and criminal matters, including before accepting a caution or youth justice conference. Weekdays 9am to midnight, and 24 hours from Friday 9am to Sunday midnight and on public holidays.",
+      "contact": {
+        "phone": "1800 101 810",
+        "email": null,
+        "website": "https://www.legalaid.nsw.gov.au/my-problem-is-about/my-right-as-a/young-person/youth-hotline"
+      },
+      "social": {
+        "facebook": "https://www.facebook.com/legalaidnsw/",
+        "instagram": "https://www.instagram.com/legalaid_nsw/",
+        "linkedin": "https://au.linkedin.com/company/legalaidnsw",
+        "youtube": "https://www.youtube.com/user/legalaidnsw"
+      },
+      "location": {
+        "suburb": null,
+        "lga": null,
+        "coverage": "Statewide"
+      },
+      "identifiers": {
+        "abn": "81 173 463 438",
+        "acncLink": null
+      },
+      "flags": {
+        "aod": false,
+        "legal": true
+      },
+      "listedIn": null,
+      "geo": null
     },
     {
       "serviceName": "Lemongrove Community Health Centre",
@@ -14092,7 +14992,7 @@
     {
       "serviceName": "Lisa Harnum Foundation",
       "organisation": "Lisa Harnum Foundation",
-      "logo": null,
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/lisa-harnum-foundation-2.png",
       "logoDark": false,
       "category": "Health / Community Service",
       "categoryGroup": "Health & Community",
@@ -14235,7 +15135,7 @@
     {
       "serviceName": "Liverpool City Council",
       "organisation": "Liverpool City Council",
-      "logo": null,
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/liverpool-city-council.png",
       "logoDark": false,
       "category": "Community Services",
       "categoryGroup": "Health & Community",
@@ -14467,11 +15367,11 @@
       "category": "Mental Health",
       "categoryGroup": "Mental Health & AOD",
       "serviceType": "Adult mental health service",
-      "description": "This Neami mental health service in Liverpool is for people living in Liverpool who may be experiencing distress or mental ill health, and for their families, carers and support networks. People can phone or go to the centre.",
+      "description": "Free mental health support from Neami for adults in distress or with mental ill health, and for their families and carers. Walk in with no appointment or referral: Monday and Wednesday to Sunday, including public holidays, 12.30pm to 8.30pm; Tuesday 12.30pm to 6pm. Phone 1800 595 212, weekdays 8.30am to 5pm. Out of hours, call the NSW Mental Health Line on 1800 011 511 or Lifeline on 13 11 14.",
       "contact": {
         "phone": "1800 595 212",
-        "email": "enquiries@swsphn.com.au",
-        "website": "https://swsphn.com.au/what-we-do/mental-health/head-to-health/"
+        "email": "medicaremhc.liverpool@neaminational.org.au",
+        "website": "https://www.neaminational.org.au/services/liverpool-medicare-mental-health-centre/"
       },
       "social": {
         "facebook": "https://www.facebook.com/NeamiNational",
@@ -14481,7 +15381,7 @@
       },
       "location": {
         "suburb": "Liverpool",
-        "lga": "Liverpool City",
+        "lga": "Liverpool",
         "coverage": "Local"
       },
       "identifiers": {
@@ -14726,7 +15626,7 @@
     {
       "serviceName": "Liverpool Women's Health Centre",
       "organisation": "Liverpool Women's Health Centre",
-      "logo": null,
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/liverpool-women-s-health-centre.svg",
       "logoDark": false,
       "category": "Women's health",
       "categoryGroup": "Health & Community",
@@ -14765,7 +15665,7 @@
     {
       "serviceName": "Liverpool Women's Shelter (Ellara House)",
       "organisation": "Liverpool Women's Shelter",
-      "logo": null,
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/liverpool-women-s-shelter.png",
       "logoDark": false,
       "category": "Domestic & Family Violence",
       "categoryGroup": "Family, Children & DV",
@@ -14836,7 +15736,7 @@
     {
       "serviceName": "Lives Lived Well",
       "organisation": "Lives Lived Well",
-      "logo": null,
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/lives-lived-well.svg",
       "logoDark": false,
       "category": "Drug & Alcohol",
       "categoryGroup": "Mental Health & AOD",
@@ -14875,7 +15775,7 @@
     {
       "serviceName": "Loaves and Fishes (Campbelltown Uniting Church)",
       "organisation": "Campbelltown Uniting Church",
-      "logo": null,
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/campbelltown-uniting-church.png",
       "logoDark": false,
       "category": "Community Support",
       "categoryGroup": "Other Support",
@@ -14986,6 +15886,47 @@
         "lat": -34.06701,
         "lng": 150.81377,
         "approx": false
+      }
+    },
+    {
+      "serviceName": "Macarthur Adolescent AOD Support Service (MAASS)",
+      "organisation": "Mission Australia",
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/mission-australia.svg",
+      "logoDark": false,
+      "category": "Drug & Alcohol",
+      "categoryGroup": "Mental Health & AOD",
+      "serviceType": "Youth AOD",
+      "description": "Free alcohol and other drug support for young people aged 12 to 24 living in the Macarthur region. Refer yourself, or be referred by a service, then have an assessment. Monday to Friday, 8.30am to 4.30pm.",
+      "contact": {
+        "phone": "02 4621 7422",
+        "email": "southwestyouthservices@missionaustralia.com.au",
+        "website": "https://www.missionaustralia.com.au/find-support/alcohol-and-other-drugs/alcohol-and-other-drug-support/adolescent-alcohol-and-other-drugs-support-service-macarthur/"
+      },
+      "social": {
+        "facebook": "https://www.facebook.com/MissionAust/",
+        "instagram": "https://www.instagram.com/mission_aust/",
+        "linkedin": "https://www.linkedin.com/company/mission-australia/",
+        "x": "https://twitter.com/MissionAust",
+        "youtube": "https://www.youtube.com/MissionAust"
+      },
+      "location": {
+        "suburb": "Campbelltown",
+        "lga": "Campbelltown",
+        "coverage": "Regional"
+      },
+      "identifiers": {
+        "abn": "15 000 002 522",
+        "acncLink": "https://www.acnc.gov.au/charity?search_text=15000002522"
+      },
+      "flags": {
+        "aod": false,
+        "legal": false
+      },
+      "listedIn": null,
+      "geo": {
+        "lat": -34.0693,
+        "lng": 150.812,
+        "approx": true
       }
     },
     {
@@ -15141,7 +16082,7 @@
     {
       "serviceName": "Macarthur Gateway Resource Services",
       "organisation": "Marcia Women's Refuge Inc",
-      "logo": null,
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/marcia-women-s-refuge-inc.png",
       "logoDark": false,
       "category": "Housing / Homelessness",
       "categoryGroup": "Housing & Homelessness",
@@ -15289,6 +16230,46 @@
       }
     },
     {
+      "serviceName": "Macarthur Mental Health Youth Team (MMHYT)",
+      "organisation": "South Western Sydney Local Health District",
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/south-western-sydney-local-health-district.png",
+      "logoDark": true,
+      "category": "Mental Health",
+      "categoryGroup": "Mental Health & AOD",
+      "serviceType": "Youth mental health",
+      "description": "Specialist mental health care for young people aged 14 to 24 with serious mental health problems in the Macarthur area, including early treatment for up to three years and support for families. Phone the team, Monday to Friday, 8.30am to 5pm. At any time, call the NSW Mental Health Line on 1800 011 511.",
+      "contact": {
+        "phone": "02 4621 5000",
+        "email": null,
+        "website": "https://www.swslhd.health.nsw.gov.au/MentalHealth/chccw.html"
+      },
+      "social": {
+        "facebook": "https://www.facebook.com/SWSLHD",
+        "linkedin": "https://www.linkedin.com/company/1785587",
+        "x": "https://twitter.com/SWSLHD",
+        "youtube": "https://www.youtube.com/user/SWSHealth"
+      },
+      "location": {
+        "suburb": "Campbelltown",
+        "lga": "Campbelltown",
+        "coverage": "Regional"
+      },
+      "identifiers": {
+        "abn": "46 738 965 845",
+        "acncLink": null
+      },
+      "flags": {
+        "aod": false,
+        "legal": false
+      },
+      "listedIn": null,
+      "geo": {
+        "lat": -34.05854,
+        "lng": 150.82145,
+        "approx": false
+      }
+    },
+    {
       "serviceName": "Macarthur Women with Children Service (Eden House and Vinchez Family Refuge)",
       "organisation": "St Vincent de Paul Society",
       "logo": "https://oakdene.hubeasy.com.au/org-logos/st-vincent-de-paul-society.jpg",
@@ -15432,7 +16413,7 @@
     {
       "serviceName": "Marist180 - Blacktown",
       "organisation": "Marist180",
-      "logo": null,
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/marist180.svg",
       "logoDark": false,
       "category": "Health / Community Service",
       "categoryGroup": "Health & Community",
@@ -15473,7 +16454,7 @@
     {
       "serviceName": "Marist180 - Daramu (Blacktown)",
       "organisation": "Marist180",
-      "logo": null,
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/marist180.svg",
       "logoDark": false,
       "category": "Health / Community Service",
       "categoryGroup": "Health & Community",
@@ -15510,7 +16491,7 @@
     {
       "serviceName": "Marist180 - Mudjin Byala (Blacktown)",
       "organisation": "Marist180",
-      "logo": null,
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/marist180.svg",
       "logoDark": false,
       "category": "Health / Community Service",
       "categoryGroup": "Health & Community",
@@ -15655,7 +16636,7 @@
     {
       "serviceName": "MECA - Multicultural Centre of Excellence (Mount Druitt Ethnic Communities Agency)",
       "organisation": "Mount Druitt Ethnic Communities Agency (MECA)",
-      "logo": null,
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/mount-druitt-ethnic-communities-agency.jpg",
       "logoDark": false,
       "category": "Migrant Support",
       "categoryGroup": "Migrant & Multicultural",
@@ -15694,7 +16675,7 @@
     {
       "serviceName": "Medicare",
       "organisation": "Services Australia",
-      "logo": null,
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/services-australia.svg",
       "logoDark": false,
       "category": "General",
       "categoryGroup": "Health & Community",
@@ -15808,7 +16789,7 @@
     {
       "serviceName": "Medicare Mental Health Centre (Canterbury)",
       "organisation": "One Door",
-      "logo": null,
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/one-door.png",
       "logoDark": false,
       "category": "Community Organisation, Mental Disorders",
       "categoryGroup": "Mental Health & AOD",
@@ -16033,7 +17014,7 @@
     {
       "serviceName": "Mental Health Service Navigation South Western Sydney",
       "organisation": "One Door",
-      "logo": null,
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/one-door.png",
       "logoDark": false,
       "category": "Mental Disorders",
       "categoryGroup": "Mental Health & AOD",
@@ -16331,7 +17312,7 @@
     {
       "serviceName": "Mission Australia - Macarthur",
       "organisation": "Mission Australia",
-      "logo": null,
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/mission-australia.svg",
       "logoDark": false,
       "category": "Community Support",
       "categoryGroup": "Health & Community",
@@ -16370,9 +17351,50 @@
       }
     },
     {
+      "serviceName": "Mission Australia Emergency Relief - South West Sydney",
+      "organisation": "Mission Australia",
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/mission-australia.svg",
+      "logoDark": false,
+      "category": "Community Support",
+      "categoryGroup": "Other Support",
+      "serviceType": "Emergency relief",
+      "description": "Emergency help, such as vouchers, food parcels and clothing, for singles and families who cannot pay their bills, in parts of Fairfield and Liverpool and in Oran Park, Catherine Field, Gregory Hills and Leppington. Phone for an assessment: Monday to Thursday, 10am to 12pm and 1.30pm to 4pm; Friday, 1pm to 4pm. Services can refer through Mission Australia's online form.",
+      "contact": {
+        "phone": "02 8784 5400",
+        "email": "heisws@missionaustralia.com.au",
+        "website": "https://www.missionaustralia.com.au/find-support/financial-and-legal-support/emergency-relief/emergency-relief-south-west-sydney/"
+      },
+      "social": {
+        "facebook": "https://www.facebook.com/MissionAust/",
+        "instagram": "https://www.instagram.com/mission_aust/",
+        "linkedin": "https://www.linkedin.com/company/mission-australia/",
+        "x": "https://twitter.com/MissionAust",
+        "youtube": "https://www.youtube.com/MissionAust"
+      },
+      "location": {
+        "suburb": "Miller",
+        "lga": "Liverpool",
+        "coverage": "Regional"
+      },
+      "identifiers": {
+        "abn": "15 000 002 522",
+        "acncLink": "https://www.acnc.gov.au/charity?search_text=15000002522"
+      },
+      "flags": {
+        "aod": false,
+        "legal": false
+      },
+      "listedIn": null,
+      "geo": {
+        "lat": -33.92135,
+        "lng": 150.87903,
+        "approx": false
+      }
+    },
+    {
       "serviceName": "Mission Australia Homelessness Services",
       "organisation": "Mission Australia",
-      "logo": null,
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/mission-australia.svg",
       "logoDark": false,
       "category": "Housing / Homelessness",
       "categoryGroup": "Housing & Homelessness",
@@ -16407,6 +17429,47 @@
       "geo": {
         "lat": -33.7459,
         "lng": 150.81134615384613,
+        "approx": true
+      }
+    },
+    {
+      "serviceName": "Mission Australia Reset4Youth",
+      "organisation": "Mission Australia",
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/mission-australia.svg",
+      "logoDark": false,
+      "category": "Housing / Homelessness",
+      "categoryGroup": "Housing & Homelessness",
+      "serviceType": "Youth homelessness service",
+      "description": "Helps young people aged 18 to 25 who are sleeping rough, couch surfing, or living in a boarding house or crisis accommodation to move quickly into a private rental and keep it, with case management. Covers Fairfield, Liverpool, Campbelltown and Canterbury-Bankstown. Self-referral or referral by a service: call Mission Australia on 1800 951 123 and ask for Reset4Youth.",
+      "contact": {
+        "phone": "1800 951 123",
+        "email": null,
+        "website": "https://www.missionaustralia.com.au/"
+      },
+      "social": {
+        "facebook": "https://www.facebook.com/MissionAust/",
+        "instagram": "https://www.instagram.com/mission_aust/",
+        "linkedin": "https://www.linkedin.com/company/mission-australia/",
+        "x": "https://twitter.com/MissionAust",
+        "youtube": "https://www.youtube.com/MissionAust"
+      },
+      "location": {
+        "suburb": "Miller",
+        "lga": "Liverpool",
+        "coverage": "Regional"
+      },
+      "identifiers": {
+        "abn": "15 000 002 522",
+        "acncLink": "https://www.acnc.gov.au/charity?search_text=15000002522"
+      },
+      "flags": {
+        "aod": false,
+        "legal": false
+      },
+      "listedIn": null,
+      "geo": {
+        "lat": -33.9203,
+        "lng": 150.8781,
         "approx": true
       }
     },
@@ -16495,7 +17558,7 @@
       "category": "Information & Counselling / Financial & Gambling Management & Budgeting",
       "categoryGroup": "Other Support",
       "serviceType": "Community service",
-      "description": "Moneycare Financial Counselling in Fairfield West is a free and confidential service for anyone in financial difficulty, including debt, bills, budgeting and bankruptcy. It also provides emergency relief through the Fairfield Salvos. People can book by phone or chat online.",
+      "description": "Moneycare Financial Counselling in Fairfield West is a free and confidential service for anyone in financial difficulty, including debt, bills, budgeting and bankruptcy. Book on 1800 722 363 or chat online. The Fairfield Salvos at the same address also offer emergency relief, energy bill vouchers (EAPA) and a low-cost grocery pantry for Fairfield residents: call (02) 9725 3908 and bring ID showing your address.",
       "contact": {
         "phone": "1800 722 363",
         "email": "ss.fairfieldnsw@salvationarmy.org.au",
@@ -16517,7 +17580,7 @@
         "acncLink": null
       },
       "flags": {
-        "aod": true,
+        "aod": false,
         "legal": false
       },
       "listedIn": null,
@@ -16955,7 +18018,7 @@
     {
       "serviceName": "Mudgin-Gal",
       "organisation": "Mudgin-Gal",
-      "logo": null,
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/mudgin-gal.svg",
       "logoDark": false,
       "category": "Health / Community Service",
       "categoryGroup": "Mental Health & AOD",
@@ -17146,7 +18209,7 @@
     {
       "serviceName": "Muslim Women Australia",
       "organisation": "Muslim Women Australia",
-      "logo": null,
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/muslim-women-australia.svg",
       "logoDark": false,
       "category": "Multicultural / CALD",
       "categoryGroup": "Migrant & Multicultural",
@@ -17258,6 +18321,68 @@
         "lng": 150.81924,
         "approx": false
       }
+    },
+    {
+      "serviceName": "Nar-Anon Family Groups",
+      "organisation": "Nar-Anon Family Groups Australia",
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/nar-anon-family-groups-australia.png",
+      "logoDark": false,
+      "category": "Drug & Alcohol",
+      "categoryGroup": "Mental Health & AOD",
+      "serviceType": "Mutual help group",
+      "description": "Free support meetings for family and friends affected by someone else's drug use. There is no group in South Western Sydney: join the online meeting on Wednesdays, 7.30pm to 9pm, or see the website for face-to-face meetings.",
+      "contact": {
+        "phone": null,
+        "email": null,
+        "website": "https://naranon.com.au/find-a-meeting/"
+      },
+      "social": {},
+      "location": {
+        "suburb": null,
+        "lga": null,
+        "coverage": "National"
+      },
+      "identifiers": {
+        "abn": null,
+        "acncLink": null
+      },
+      "flags": {
+        "aod": false,
+        "legal": false
+      },
+      "listedIn": null,
+      "geo": null
+    },
+    {
+      "serviceName": "Narcotics Anonymous (NA)",
+      "organisation": "Narcotics Anonymous Australia",
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/narcotics-anonymous-australia.png",
+      "logoDark": false,
+      "category": "Drug & Alcohol",
+      "categoryGroup": "Mental Health & AOD",
+      "serviceType": "Mutual help group",
+      "description": "Free peer support meetings for anyone who thinks they have a drug problem and wants to stop using. No referral needed. Call 1300 652 820 to talk to a member. To find nearby meetings, text your suburb and state (for example, Liverpool NSW) to 0488 811 247.",
+      "contact": {
+        "phone": "1300 652 820",
+        "email": null,
+        "website": "https://www.na.org.au/multi/"
+      },
+      "social": {},
+      "location": {
+        "suburb": null,
+        "lga": null,
+        "coverage": "National"
+      },
+      "identifiers": {
+        "abn": null,
+        "acncLink": null
+      },
+      "flags": {
+        "aod": false,
+        "legal": false
+      },
+      "listedIn": null,
+      "geo": null
     },
     {
       "serviceName": "Narellan Community Health Centre",
@@ -17941,7 +19066,7 @@
     {
       "serviceName": "No to Violence - Men's Referral Service",
       "organisation": "No to Violence",
-      "logo": null,
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/no-to-violence.png",
       "logoDark": false,
       "category": "Health / Community Service",
       "categoryGroup": "Health & Community",
@@ -18084,41 +19209,6 @@
       "geo": {
         "lat": -33.80605,
         "lng": 151.00883,
-        "approx": false
-      }
-    },
-    {
-      "serviceName": "Northmead Adolescent And Family Counselling Project",
-      "organisation": "Northmead Adolescent And Family Counselling Project",
-      "logo": null,
-      "logoDark": false,
-      "category": "Mental Health",
-      "categoryGroup": "Family, Children & DV",
-      "serviceType": "Family counselling service",
-      "description": "Northmead Adolescent and Family Counselling Project is a family counselling service in Northmead for young people and their families. Contact the service to find out who it supports and how to get help.",
-      "contact": {
-        "phone": "(02) 9630 7977",
-        "email": null,
-        "website": null
-      },
-      "social": {},
-      "location": {
-        "suburb": "Northmead",
-        "lga": "Parramatta",
-        "coverage": "Local"
-      },
-      "identifiers": {
-        "abn": null,
-        "acncLink": null
-      },
-      "flags": {
-        "aod": false,
-        "legal": false
-      },
-      "listedIn": null,
-      "geo": {
-        "lat": -33.78979,
-        "lng": 150.99183,
         "approx": false
       }
     },
@@ -18413,6 +19503,37 @@
       }
     },
     {
+      "serviceName": "NUAA PeerLine",
+      "organisation": "NSW Users and AIDS Association",
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/nsw-users-and-aids-association.png",
+      "logoDark": false,
+      "category": "Drug & Alcohol",
+      "categoryGroup": "Mental Health & AOD",
+      "serviceType": "Peer support line",
+      "description": "Free, confidential phone line run by people with lived experience, for people in NSW who use drugs, are on the opioid treatment program or want treatment. Information, referrals and advocacy, including help with opioid treatment problems, harm reduction and where to get naloxone. Monday to Friday, 9am to 5pm.",
+      "contact": {
+        "phone": "1800 644 413",
+        "email": "peerline@nuaa.org.au",
+        "website": "https://nuaa.org.au/peerline"
+      },
+      "social": {},
+      "location": {
+        "suburb": null,
+        "lga": null,
+        "coverage": "Statewide"
+      },
+      "identifiers": {
+        "abn": null,
+        "acncLink": null
+      },
+      "flags": {
+        "aod": false,
+        "legal": false
+      },
+      "listedIn": null,
+      "geo": null
+    },
+    {
       "serviceName": "Oakdene House Foundation",
       "organisation": "Oakdene House Foundation",
       "logo": "https://oakdene.hubeasy.com.au/org-logos/oakdene-house-foundation.png",
@@ -18455,7 +19576,7 @@
     {
       "serviceName": "OCD and Anxiety Helpline",
       "organisation": "Anxiety Recovery Centre",
-      "logo": null,
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/anxiety-recovery-centre.png",
       "logoDark": false,
       "category": "Health / Community Service",
       "categoryGroup": "Mental Health & AOD",
@@ -18526,6 +19647,46 @@
       }
     },
     {
+      "serviceName": "OCTEC Campbelltown - Transition to Work",
+      "organisation": "OCTEC Limited",
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/octec-limited.png",
+      "logoDark": true,
+      "category": "Employment & Training",
+      "categoryGroup": "Health & Community",
+      "serviceType": "Youth Employment & Training Services",
+      "description": "Free help for young people aged 15 to 24 who are not working or studying to get into a job, training or study, including help with job skills, work experience and career planning. Phone, email or visit, or ask Workforce Australia to refer you. Monday to Friday, 9am to 5pm. OCTEC also has a Minto office at Minto Marketplace (02 8107 4879).",
+      "contact": {
+        "phone": "02 4606 4983",
+        "email": "ttw@octec.org.au",
+        "website": "https://www.octec.org.au/contact/octec-campbelltown-ttw/"
+      },
+      "social": {
+        "facebook": "https://www.facebook.com/octecaustralia/",
+        "instagram": "https://www.instagram.com/octeclimited/",
+        "linkedin": "https://www.linkedin.com/company/octec-limited-australia/",
+        "youtube": "https://www.youtube.com/@octeclimited/featured"
+      },
+      "location": {
+        "suburb": "Campbelltown",
+        "lga": "Campbelltown",
+        "coverage": "Local"
+      },
+      "identifiers": {
+        "abn": null,
+        "acncLink": null
+      },
+      "flags": {
+        "aod": false,
+        "legal": false
+      },
+      "listedIn": null,
+      "geo": {
+        "lat": -34.06627,
+        "lng": 150.81514,
+        "approx": false
+      }
+    },
+    {
       "serviceName": "OCTEC Fairfield - Transition to Work",
       "organisation": "OCTEC Limited",
       "logo": "https://oakdene.hubeasy.com.au/org-logos/octec-limited.png",
@@ -18562,6 +19723,46 @@
       "geo": {
         "lat": -33.87168,
         "lng": 150.95725,
+        "approx": false
+      }
+    },
+    {
+      "serviceName": "OCTEC Liverpool - Transition to Work",
+      "organisation": "OCTEC Limited",
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/octec-limited.png",
+      "logoDark": true,
+      "category": "Employment & Training",
+      "categoryGroup": "Health & Community",
+      "serviceType": "Youth Employment & Training Services",
+      "description": "Free help for young people aged 15 to 24 who are not working or studying to get into a job, training or study, including help with job skills, work experience and career planning. Phone or walk in, or ask Workforce Australia to refer you. Monday to Friday, 9am to 5pm.",
+      "contact": {
+        "phone": "02 8107 4869",
+        "email": "ttw@octec.org.au",
+        "website": "https://www.octec.org.au/contact/octec-liverpool-ttw/"
+      },
+      "social": {
+        "facebook": "https://www.facebook.com/octecaustralia/",
+        "instagram": "https://www.instagram.com/octeclimited/",
+        "linkedin": "https://www.linkedin.com/company/octec-limited-australia/",
+        "youtube": "https://www.youtube.com/@octeclimited/featured"
+      },
+      "location": {
+        "suburb": "Liverpool",
+        "lga": "Liverpool",
+        "coverage": "Local"
+      },
+      "identifiers": {
+        "abn": null,
+        "acncLink": null
+      },
+      "flags": {
+        "aod": false,
+        "legal": false
+      },
+      "listedIn": null,
+      "geo": {
+        "lat": -33.92414,
+        "lng": 150.91897,
         "approx": false
       }
     },
@@ -19061,7 +20262,7 @@
     {
       "serviceName": "One Door Mental Health",
       "organisation": "One Door",
-      "logo": null,
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/one-door.png",
       "logoDark": false,
       "category": "Mental Health",
       "categoryGroup": "Mental Health & AOD",
@@ -19099,7 +20300,7 @@
     {
       "serviceName": "One Door Mental Health - Health Care",
       "organisation": "One Door",
-      "logo": null,
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/one-door.png",
       "logoDark": false,
       "category": "Mental Disorders",
       "categoryGroup": "Mental Health & AOD",
@@ -19137,7 +20338,7 @@
     {
       "serviceName": "One Door Mental Health Campbelltown",
       "organisation": "One Door",
-      "logo": null,
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/one-door.png",
       "logoDark": false,
       "category": "Community Organisation, Mental Disorders",
       "categoryGroup": "Mental Health & AOD",
@@ -19175,7 +20376,7 @@
     {
       "serviceName": "One Door Mental Health Carer Services Bankstown",
       "organisation": "One Door",
-      "logo": null,
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/one-door.png",
       "logoDark": false,
       "category": "Mental Disorders",
       "categoryGroup": "Mental Health & AOD",
@@ -19213,7 +20414,7 @@
     {
       "serviceName": "One Door Mental Health Support Groups",
       "organisation": "One Door",
-      "logo": null,
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/one-door.png",
       "logoDark": false,
       "category": "Mental Disorders",
       "categoryGroup": "Mental Health & AOD",
@@ -19408,7 +20609,7 @@
     {
       "serviceName": "OzHarvest (Sydney)",
       "organisation": "OzHarvest",
-      "logo": null,
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/ozharvest.svg",
       "logoDark": false,
       "category": "Community Support",
       "categoryGroup": "Health & Community",
@@ -20386,7 +21587,7 @@
     {
       "serviceName": "Phoebe House",
       "organisation": "Phoebe House Inc",
-      "logo": null,
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/phoebe-house-inc-2.png",
       "logoDark": false,
       "category": "Alcohol & Other Drugs",
       "categoryGroup": "Mental Health & AOD",
@@ -20603,7 +21804,7 @@
     {
       "serviceName": "Power Care Link Free Takeaway Meals",
       "organisation": "Power Care Link",
-      "logo": null,
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/power-care-link.png",
       "logoDark": false,
       "category": "Community Support",
       "categoryGroup": "Other Support",
@@ -21048,7 +22249,7 @@
     {
       "serviceName": "Redfern Legal Centre",
       "organisation": "Redfern Legal Centre",
-      "logo": null,
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/redfern-legal-centre.svg",
       "logoDark": false,
       "category": "Legal / Justice",
       "categoryGroup": "Legal & Justice",
@@ -21163,7 +22364,7 @@
     {
       "serviceName": "Relationships Australia NSW - Blacktown",
       "organisation": "Relationships Australia",
-      "logo": null,
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/relationships-australia.png",
       "logoDark": false,
       "category": "Health / Community Service",
       "categoryGroup": "Health & Community",
@@ -21201,7 +22402,7 @@
     {
       "serviceName": "Relationships Australia NSW - Parramatta",
       "organisation": "Relationships Australia",
-      "logo": null,
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/relationships-australia.png",
       "logoDark": false,
       "category": "Health / Community Service",
       "categoryGroup": "Health & Community",
@@ -21237,9 +22438,47 @@
       }
     },
     {
+      "serviceName": "Relationships Australia NSW - Penrith",
+      "organisation": "Relationships Australia",
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/relationships-australia.png",
+      "logoDark": false,
+      "category": "Family Support",
+      "categoryGroup": "Family, Children & DV",
+      "serviceType": "Family Relationship Centre",
+      "description": "Family Relationship Centre offering couple and family counselling, family dispute resolution (mediation), group workshops for parents and families, and a Children's Contact Service on (02) 4728 4802. Open Monday and Tuesday 9am to 7pm, and Wednesday to Friday 9am to 5pm. Interpreters are available. Call the centre or 1300 364 277.",
+      "contact": {
+        "phone": "(02) 4728 4800",
+        "email": null,
+        "website": "https://www.relationshipsnsw.org.au/locations/penrith/"
+      },
+      "social": {
+        "facebook": "https://www.facebook.com/RelationshipsNSW/",
+        "linkedin": "https://www.linkedin.com/company/relationships-australia-nsw/"
+      },
+      "location": {
+        "suburb": "Penrith",
+        "lga": "Penrith",
+        "coverage": "Local"
+      },
+      "identifiers": {
+        "abn": null,
+        "acncLink": null
+      },
+      "flags": {
+        "aod": false,
+        "legal": false
+      },
+      "listedIn": null,
+      "geo": {
+        "lat": -33.75646,
+        "lng": 150.71052,
+        "approx": false
+      }
+    },
+    {
       "serviceName": "Relationships Australia Penrith",
       "organisation": "Relationships Australia",
-      "logo": null,
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/relationships-australia.png",
       "logoDark": false,
       "category": "Mental Disorders",
       "categoryGroup": "Family, Children & DV",
@@ -21315,6 +22554,37 @@
         "lng": 150.81377,
         "approx": false
       }
+    },
+    {
+      "serviceName": "Rent Choice",
+      "organisation": "Homes NSW",
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/homes-nsw.svg",
+      "logoDark": false,
+      "category": "Housing / Homelessness",
+      "categoryGroup": "Housing & Homelessness",
+      "serviceType": "Private rental assistance",
+      "description": "Help with private rent for up to three years for people on low to moderate incomes, with five options: Start Safely for people escaping domestic or family violence, Youth (16 to 24), Veterans, Assist and Transition. Apply online or at a local housing office, or call 1800 422 322. Rent Choice Youth is through a youth support agency.",
+      "contact": {
+        "phone": "1800 422 322",
+        "email": null,
+        "website": "https://www.nsw.gov.au/departments-and-agencies/homes-nsw/social-housing-resources/rent-choice-policy"
+      },
+      "social": {},
+      "location": {
+        "suburb": null,
+        "lga": null,
+        "coverage": "Statewide"
+      },
+      "identifiers": {
+        "abn": null,
+        "acncLink": null
+      },
+      "flags": {
+        "aod": false,
+        "legal": false
+      },
+      "listedIn": null,
+      "geo": null
     },
     {
       "serviceName": "Rent Choice Youth",
@@ -21945,7 +23215,7 @@
     {
       "serviceName": "Services Australia - Centrelink",
       "organisation": "Services Australia",
-      "logo": null,
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/services-australia.svg",
       "logoDark": false,
       "category": "Migrant Support",
       "categoryGroup": "Migrant & Multicultural",
@@ -22410,7 +23680,7 @@
     {
       "serviceName": "South West Sydney Family Connect and Support Service (FCS)",
       "organisation": "South West Sydney Family Connect and Support Service (FCS)",
-      "logo": null,
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/south-west-sydney-family-connect-and-support-service.svg",
       "logoDark": false,
       "category": "Mental Disorders",
       "categoryGroup": "Family, Children & DV",
@@ -22585,7 +23855,7 @@
     {
       "serviceName": "South Western Sydney Early Intervention and Tenancy Support Service",
       "organisation": "Mission Australia",
-      "logo": null,
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/mission-australia.svg",
       "logoDark": false,
       "category": "Homelessness",
       "categoryGroup": "Housing & Homelessness",
@@ -22962,7 +24232,7 @@
     {
       "serviceName": "St John of God - Raphael Services Blacktown",
       "organisation": "St John of God Health Care",
-      "logo": null,
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/st-john-of-god-health-care.svg",
       "logoDark": false,
       "category": "Health / Community Service",
       "categoryGroup": "Health & Community",
@@ -22999,7 +24269,7 @@
     {
       "serviceName": "St John of God Richmond Hospital – Addiction Services",
       "organisation": "St John of God Health Care",
-      "logo": null,
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/st-john-of-god-health-care.svg",
       "logoDark": false,
       "category": "Drug & Alcohol",
       "categoryGroup": "Mental Health & AOD",
@@ -23036,7 +24306,7 @@
     {
       "serviceName": "St John of God Richmond Hospital Detox Unit",
       "organisation": "St John of God Health Care",
-      "logo": null,
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/st-john-of-god-health-care.svg",
       "logoDark": false,
       "category": "Drug & Alcohol",
       "categoryGroup": "Mental Health & AOD",
@@ -24763,7 +26033,7 @@
     {
       "serviceName": "Tamil Safe Space Toongabbie",
       "organisation": "Tamil Safe Space (with Anglicare Sydney)",
-      "logo": null,
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/tamil-safe-space-2.png",
       "logoDark": false,
       "category": "Mental Health",
       "categoryGroup": "Mental Health & AOD",
@@ -24798,7 +26068,7 @@
     {
       "serviceName": "Tamil Safe Space Wentworthville",
       "organisation": "Tamil Safe Space (with Anglicare Sydney)",
-      "logo": null,
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/tamil-safe-space-2.png",
       "logoDark": false,
       "category": "Mental Health",
       "categoryGroup": "Mental Health & AOD",
@@ -24908,7 +26178,7 @@
     {
       "serviceName": "Tharawal Housing Aboriginal Corporation",
       "organisation": "Tharawal Housing Aboriginal Corporation",
-      "logo": null,
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/tharawal-housing-aboriginal-corporation.png",
       "logoDark": false,
       "category": "Housing / Homelessness",
       "categoryGroup": "Housing & Homelessness",
@@ -24984,7 +26254,7 @@
     {
       "serviceName": "The Benevolent Society",
       "organisation": "The Benevolent Society",
-      "logo": null,
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/the-benevolent-society.png",
       "logoDark": false,
       "category": "Health / Community Service",
       "categoryGroup": "Family, Children & DV",
@@ -25285,7 +26555,7 @@
     {
       "serviceName": "The Grove Youth Outreach & Support Service",
       "organisation": "Mission Australia",
-      "logo": null,
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/mission-australia.svg",
       "logoDark": false,
       "category": "Migrant Support",
       "categoryGroup": "Migrant & Multicultural",
@@ -25584,8 +26854,8 @@
     {
       "serviceName": "The Rehabilitation Project",
       "organisation": "The Rehabilitation Project",
-      "logo": null,
-      "logoDark": false,
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/the-rehabilitation-project.png",
+      "logoDark": true,
       "category": "Community Organisation",
       "categoryGroup": "Mental Health & AOD",
       "serviceType": "Community service",
@@ -26544,7 +27814,7 @@
     {
       "serviceName": "Triple Care Farm",
       "organisation": "Mission Australia",
-      "logo": null,
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/mission-australia.svg",
       "logoDark": false,
       "category": "Drug & Alcohol",
       "categoryGroup": "Mental Health & AOD",
@@ -26657,7 +27927,7 @@
     {
       "serviceName": "Turning Point (Counselling Online)",
       "organisation": "Turning Point",
-      "logo": null,
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/turning-point.svg",
       "logoDark": false,
       "category": "Drug & Alcohol",
       "categoryGroup": "Mental Health & AOD",
@@ -27004,6 +28274,47 @@
         "lat": -33.8178,
         "lng": 151.0035,
         "approx": true
+      }
+    },
+    {
+      "serviceName": "Uniting Reconnect Macarthur",
+      "organisation": "Uniting",
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/uniting.svg",
+      "logoDark": false,
+      "category": "Housing / Homelessness",
+      "categoryGroup": "Housing & Homelessness",
+      "serviceType": "Youth homelessness early intervention",
+      "description": "Free, confidential support for young people aged 12 to 18 who are homeless or at risk because of family conflict, and for their families, in Campbelltown, Camden and Wollondilly. Counselling, mediation, practical help and help to find somewhere to live. Refer yourself by phone or through the Uniting contact form.",
+      "contact": {
+        "phone": "02 4629 5161",
+        "email": "ask@uniting.org",
+        "website": "https://www.uniting.org/services/housing-and-homelessness/facility/uniting-reconnect-macarthur"
+      },
+      "social": {
+        "facebook": "https://www.facebook.com/unitingnswact/",
+        "instagram": "https://www.instagram.com/weareuniting/",
+        "linkedin": "https://www.linkedin.com/company/uniting-nsw-act/",
+        "youtube": "https://www.youtube.com/UnitingCareNSWACT",
+        "tiktok": "https://www.tiktok.com/@weareuniting"
+      },
+      "location": {
+        "suburb": "Campbelltown",
+        "lga": "Campbelltown",
+        "coverage": "Regional"
+      },
+      "identifiers": {
+        "abn": "78 722 539 923",
+        "acncLink": "https://www.acnc.gov.au/charity?search_text=78722539923"
+      },
+      "flags": {
+        "aod": false,
+        "legal": false
+      },
+      "listedIn": null,
+      "geo": {
+        "lat": -34.06236,
+        "lng": 150.81932,
+        "approx": false
       }
     },
     {
@@ -27431,6 +28742,88 @@
       }
     },
     {
+      "serviceName": "Vinnies Continuing Coordinated Care Program - South Western Sydney",
+      "organisation": "St Vincent de Paul Society",
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/st-vincent-de-paul-society.jpg",
+      "logoDark": false,
+      "category": "Drug & Alcohol",
+      "categoryGroup": "Mental Health & AOD",
+      "serviceType": "AOD case management",
+      "description": "Case management for up to six months for adults with current or recent alcohol or other drug use and complex needs, across South Western Sydney including Fairfield and Liverpool. The team works with people where they are and links them to treatment, housing and other support; it does not provide counselling. Refer through the online form on the Vinnies page (self, carer or service). Monday to Friday, 9am to 5pm.",
+      "contact": {
+        "phone": "02 4032 3507",
+        "email": null,
+        "website": "https://www.vinnies.org.au/nsw/find-help/cccp/continuing-coordinated-care-program-south-western-sydney"
+      },
+      "social": {
+        "facebook": "https://www.facebook.com/VinniesNSW",
+        "instagram": "https://www.instagram.com/vinniesnsw/",
+        "linkedin": "https://www.linkedin.com/company/vinniesnsw/",
+        "x": "https://twitter.com/VinniesNSW",
+        "youtube": "https://www.youtube.com/channel/UCmtFWDjJb_L9P9h9xx3Uerg"
+      },
+      "location": {
+        "suburb": "Campbelltown",
+        "lga": "Campbelltown",
+        "coverage": "Regional"
+      },
+      "identifiers": {
+        "abn": "91 161 127 340",
+        "acncLink": "https://www.acnc.gov.au/charity?search_text=91161127340"
+      },
+      "flags": {
+        "aod": false,
+        "legal": false
+      },
+      "listedIn": null,
+      "geo": {
+        "lat": -34.06701,
+        "lng": 150.81377,
+        "approx": false
+      }
+    },
+    {
+      "serviceName": "Vinnies Support Centre Mount Pritchard",
+      "organisation": "St Vincent de Paul Society",
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/st-vincent-de-paul-society.jpg",
+      "logoDark": false,
+      "category": "Community Support",
+      "categoryGroup": "Other Support",
+      "serviceType": "Emergency relief",
+      "description": "Help with food, bills and other essentials for people doing it tough in the Fairfield and Liverpool areas. Phone or visit, Monday to Friday, 9.30am to 4pm (not public holidays). For general help, call Vinnies Assist on 13 18 12.",
+      "contact": {
+        "phone": "02 9823 1222",
+        "email": "mountpritchardvsc@vinnies.org.au",
+        "website": "https://www.vinnies.org.au/nsw/find-help/vinnies-support-centres"
+      },
+      "social": {
+        "facebook": "https://www.facebook.com/VinniesNSW",
+        "instagram": "https://www.instagram.com/vinniesnsw/",
+        "linkedin": "https://www.linkedin.com/company/vinniesnsw/",
+        "x": "https://twitter.com/VinniesNSW",
+        "youtube": "https://www.youtube.com/channel/UCmtFWDjJb_L9P9h9xx3Uerg"
+      },
+      "location": {
+        "suburb": "Bonnyrigg",
+        "lga": "Fairfield",
+        "coverage": "Local"
+      },
+      "identifiers": {
+        "abn": "91 161 127 340",
+        "acncLink": "https://www.acnc.gov.au/charity?search_text=91161127340"
+      },
+      "flags": {
+        "aod": false,
+        "legal": false
+      },
+      "listedIn": null,
+      "geo": {
+        "lat": -33.89087,
+        "lng": 150.90044,
+        "approx": false
+      }
+    },
+    {
       "serviceName": "Vinnies Vans Campbelltown",
       "organisation": "St Vincent de Paul Society",
       "logo": "https://oakdene.hubeasy.com.au/org-logos/st-vincent-de-paul-society.jpg",
@@ -27544,6 +28937,86 @@
       "geo": {
         "lat": -33.77104,
         "lng": 150.81202,
+        "approx": false
+      }
+    },
+    {
+      "serviceName": "WayAhead Anxiety Support Group - Camden",
+      "organisation": "Mental Health Association NSW Inc (trading as WayAhead)",
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/mental-health-association-nsw-inc.svg",
+      "logoDark": false,
+      "category": "Mental Health",
+      "categoryGroup": "Mental Health & AOD",
+      "serviceType": "Support group",
+      "description": "A free peer support group for people living with anxiety, including phobias, OCD, social anxiety and generalised anxiety. Carers, family and friends are welcome. Meets on the first Monday of the month, 6pm to 8pm, with no booking needed. There are no groups in December or January. It is run by trained volunteers, so it is not a treatment group and is not suited to people in high distress.",
+      "contact": {
+        "phone": "02 9339 6013",
+        "email": "supportgroups@wayahead.org.au",
+        "website": "https://wayahead.org.au/anxiety-programs/support-group-locations/camden-anxiety-support-group/"
+      },
+      "social": {
+        "facebook": "https://www.facebook.com/mentalhealthnsw",
+        "instagram": "https://www.instagram.com/wayaheadmentalhealth",
+        "x": "https://twitter.com/mentalhealthnsw",
+        "youtube": "https://www.youtube.com/user/mentalhealthnsw"
+      },
+      "location": {
+        "suburb": "Camden",
+        "lga": "Camden",
+        "coverage": "Local"
+      },
+      "identifiers": {
+        "abn": "11 326 005 224",
+        "acncLink": "https://www.acnc.gov.au/charity?search_text=11326005224"
+      },
+      "flags": {
+        "aod": false,
+        "legal": false
+      },
+      "listedIn": null,
+      "geo": {
+        "lat": -34.05379,
+        "lng": 150.69534,
+        "approx": false
+      }
+    },
+    {
+      "serviceName": "WayAhead Anxiety Support Group - Liverpool",
+      "organisation": "Mental Health Association NSW Inc (trading as WayAhead)",
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/mental-health-association-nsw-inc.svg",
+      "logoDark": false,
+      "category": "Mental Health",
+      "categoryGroup": "Mental Health & AOD",
+      "serviceType": "Support group",
+      "description": "A free peer support group for people living with anxiety, including phobias, OCD, social anxiety and generalised anxiety. Carers, family and friends are welcome. Meets on the second Friday of the month, 11am to 1pm, with no booking needed. It is run by trained volunteers, so it is not a treatment group and is not suited to people in high distress. Check the website for changes before you go.",
+      "contact": {
+        "phone": "02 9339 6013",
+        "email": "supportgroups@wayahead.org.au",
+        "website": "https://wayahead.org.au/anxiety-programs/support-group-locations/liverpool-anxiety-support-group/"
+      },
+      "social": {
+        "facebook": "https://www.facebook.com/mentalhealthnsw",
+        "instagram": "https://www.instagram.com/wayaheadmentalhealth",
+        "x": "https://twitter.com/mentalhealthnsw",
+        "youtube": "https://www.youtube.com/user/mentalhealthnsw"
+      },
+      "location": {
+        "suburb": "Liverpool",
+        "lga": "Liverpool",
+        "coverage": "Local"
+      },
+      "identifiers": {
+        "abn": "11 326 005 224",
+        "acncLink": "https://www.acnc.gov.au/charity?search_text=11326005224"
+      },
+      "flags": {
+        "aod": false,
+        "legal": false
+      },
+      "listedIn": null,
+      "geo": {
+        "lat": -33.92961,
+        "lng": 150.92254,
         "approx": false
       }
     },
@@ -27783,9 +29256,45 @@
       }
     },
     {
+      "serviceName": "WDVCAS Statewide Line",
+      "organisation": "Legal Aid NSW",
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/legal-aid-nsw.svg",
+      "logoDark": false,
+      "category": "Domestic & Family Violence",
+      "categoryGroup": "Family, Children & DV",
+      "serviceType": "Court advocacy",
+      "description": "Free line that connects women experiencing domestic and family violence with their nearest Women's Domestic Violence Court Advocacy Service, for help with AVOs, support and a safe room at court, legal advice and referrals for housing, income and counselling. Call 1800 WDVCAS (1800 938 227).",
+      "contact": {
+        "phone": "1800 938 227",
+        "email": null,
+        "website": "https://www.legalaid.nsw.gov.au/ways-to-get-help/publications-and-resources/womens-domestic-violence-court-advocacy-services"
+      },
+      "social": {
+        "facebook": "https://www.facebook.com/legalaidnsw/",
+        "instagram": "https://www.instagram.com/legalaid_nsw/",
+        "linkedin": "https://au.linkedin.com/company/legalaidnsw",
+        "youtube": "https://www.youtube.com/user/legalaidnsw"
+      },
+      "location": {
+        "suburb": null,
+        "lga": null,
+        "coverage": "Statewide"
+      },
+      "identifiers": {
+        "abn": "81 173 463 438",
+        "acncLink": null
+      },
+      "flags": {
+        "aod": false,
+        "legal": true
+      },
+      "listedIn": null,
+      "geo": null
+    },
+    {
       "serviceName": "We are Community (Airds)",
       "organisation": "We are Community Inc.",
-      "logo": null,
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/we-are-community-inc.png",
       "logoDark": false,
       "category": "Community Support",
       "categoryGroup": "Other Support",
@@ -27815,41 +29324,6 @@
         "lat": -34.08432,
         "lng": 150.82865,
         "approx": false
-      }
-    },
-    {
-      "serviceName": "We Help Ourselves – Blacktown",
-      "organisation": "We Help Ourselves (WHOS)",
-      "logo": "https://oakdene.hubeasy.com.au/org-logos/we-help-ourselves.png",
-      "logoDark": false,
-      "category": "Drug & Alcohol",
-      "categoryGroup": "Mental Health & AOD",
-      "serviceType": "Outpatient support",
-      "description": null,
-      "contact": {
-        "phone": null,
-        "email": null,
-        "website": null
-      },
-      "social": {},
-      "location": {
-        "suburb": "Blacktown",
-        "lga": "Western Sydney",
-        "coverage": "Regional"
-      },
-      "identifiers": {
-        "abn": "29 001 711 771",
-        "acncLink": "https://www.acnc.gov.au/charity?search_text=29001711771"
-      },
-      "flags": {
-        "aod": false,
-        "legal": false
-      },
-      "listedIn": null,
-      "geo": {
-        "lat": -33.7732,
-        "lng": 150.904,
-        "approx": true
       }
     },
     {
@@ -27925,7 +29399,7 @@
     {
       "serviceName": "Wellbeing Connector",
       "organisation": "The Benevolent Society",
-      "logo": null,
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/the-benevolent-society.png",
       "logoDark": false,
       "category": "Community Organisation",
       "categoryGroup": "Health & Community",
@@ -28547,7 +30021,7 @@
     {
       "serviceName": "Western Sydney Homelessness Outreach Prevention and Rapid Rehousing Support Service (HOPARRS)",
       "organisation": "Mission Australia",
-      "logo": null,
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/mission-australia.svg",
       "logoDark": false,
       "category": "Housing / Homelessness",
       "categoryGroup": "Housing & Homelessness",
@@ -28662,7 +30136,7 @@
     {
       "serviceName": "Western Sydney Recovery College - One Door Mental Health",
       "organisation": "One Door",
-      "logo": null,
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/one-door.png",
       "logoDark": false,
       "category": "Mental Disorders",
       "categoryGroup": "Mental Health & AOD",
@@ -28915,41 +30389,6 @@
         "lat": -33.75646,
         "lng": 150.71052,
         "approx": false
-      }
-    },
-    {
-      "serviceName": "WHOS – Sydney Detox",
-      "organisation": "We Help Ourselves (WHOS)",
-      "logo": "https://oakdene.hubeasy.com.au/org-logos/we-help-ourselves.png",
-      "logoDark": false,
-      "category": "Drug & Alcohol",
-      "categoryGroup": "Mental Health & AOD",
-      "serviceType": "Detox Unit",
-      "description": null,
-      "contact": {
-        "phone": null,
-        "email": null,
-        "website": null
-      },
-      "social": {},
-      "location": {
-        "suburb": "Sydney",
-        "lga": "NSW",
-        "coverage": "Statewide"
-      },
-      "identifiers": {
-        "abn": "29 001 711 771",
-        "acncLink": "https://www.acnc.gov.au/charity?search_text=29001711771"
-      },
-      "flags": {
-        "aod": false,
-        "legal": false
-      },
-      "listedIn": null,
-      "geo": {
-        "lat": -33.8703,
-        "lng": 151.2073,
-        "approx": true
       }
     },
     {
@@ -29428,7 +30867,7 @@
     {
       "serviceName": "Woodbine Neighbourhood Centre",
       "organisation": "Woodbine Neighbourhood Centre Inc",
-      "logo": null,
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/woodbine-neighbourhood-centre-inc.png",
       "logoDark": false,
       "category": "Neighbourhood Centre",
       "categoryGroup": "Health & Community",
@@ -29497,6 +30936,46 @@
         "lat": -33.88253,
         "lng": 150.97608,
         "approx": false
+      }
+    },
+    {
+      "serviceName": "Work-Pad",
+      "organisation": "Fairfield City Council",
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/fairfield-city-council.png",
+      "logoDark": false,
+      "category": "Employment & Training",
+      "categoryGroup": "Health & Community",
+      "serviceType": "Youth Employment & Training Services",
+      "description": "A free website made with young people for 15 to 24 year olds in Fairfield City looking for their first job, with tips on getting job ready, writing a resume and preparing for interviews, short videos and where to go for help.",
+      "contact": {
+        "phone": "02 9725 0222",
+        "email": "mail@fairfieldcity.nsw.gov.au",
+        "website": "https://www.fairfieldcity.nsw.gov.au/Community/Our-People/Youth/Work-Pad"
+      },
+      "social": {
+        "facebook": "https://www.facebook.com/fairfieldcity/",
+        "instagram": "https://www.instagram.com/discoverfairfield/",
+        "linkedin": "https://www.linkedin.com/company/fairfield-city-council",
+        "youtube": "https://www.youtube.com/user/CityFairfield"
+      },
+      "location": {
+        "suburb": "Fairfield",
+        "lga": "Fairfield",
+        "coverage": "Local"
+      },
+      "identifiers": {
+        "abn": "83 140 439 239",
+        "acncLink": null
+      },
+      "flags": {
+        "aod": false,
+        "legal": false
+      },
+      "listedIn": null,
+      "geo": {
+        "lat": -33.8709,
+        "lng": 150.952,
+        "approx": true
       }
     },
     {
@@ -29613,9 +31092,44 @@
       }
     },
     {
+      "serviceName": "WSMRC Youth Services",
+      "organisation": "Western Sydney Migrant Resource Centre Ltd",
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/western-sydney-migrant-resource-centre-ltd.png",
+      "logoDark": false,
+      "category": "Multicultural / CALD",
+      "categoryGroup": "Migrant & Multicultural",
+      "serviceType": "Multicultural youth support",
+      "description": "Support for young people from migrant and refugee backgrounds in the Liverpool and Campbelltown areas, with youth casework, programs and school holiday activities. Casework is by appointment on Wednesdays at Moore Street; call to book. Services can refer through referrals@wsmrc.org.au. There is also a Campbelltown office at Level 2, 178 Queen Street.",
+      "contact": {
+        "phone": "02 8778 1200",
+        "email": "info@wsmrc.org.au",
+        "website": "https://www.wsmrc.org.au/services/community-youth"
+      },
+      "social": {},
+      "location": {
+        "suburb": "Liverpool",
+        "lga": "Liverpool",
+        "coverage": "Regional"
+      },
+      "identifiers": {
+        "abn": "24 881 173 229",
+        "acncLink": "https://www.acnc.gov.au/charity?search_text=24881173229"
+      },
+      "flags": {
+        "aod": false,
+        "legal": false
+      },
+      "listedIn": null,
+      "geo": {
+        "lat": -33.92248,
+        "lng": 150.92187,
+        "approx": false
+      }
+    },
+    {
       "serviceName": "Young Families Homelessness & Housing Support - Blacktown & Hills",
       "organisation": "Mission Australia",
-      "logo": null,
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/mission-australia.svg",
       "logoDark": false,
       "category": "Housing / Homelessness",
       "categoryGroup": "Housing & Homelessness",
@@ -29694,6 +31208,41 @@
       }
     },
     {
+      "serviceName": "Youth Legal Service NSW",
+      "organisation": "Marrickville Legal Centre",
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/marrickville-legal-centre.svg",
+      "logoDark": false,
+      "category": "Legal / Justice",
+      "categoryGroup": "Legal & Justice",
+      "serviceType": "Youth legal service",
+      "description": "Free legal advice for young people aged 25 and under anywhere in NSW, on fines and debts, work, criminal charges, police complaints, victims support, consumer problems and problems at home. Phone Monday to Thursday, 9.30am to 5pm (Tuesday and Wednesday also 5.30pm to 8pm), and Friday morning for urgent matters.",
+      "contact": {
+        "phone": "02 9559 2899",
+        "email": "yls@mlc.org.au",
+        "website": "https://www.mlc.org.au/services/youth-legal-service-nsw/"
+      },
+      "social": {},
+      "location": {
+        "suburb": "Marrickville",
+        "lga": "Inner West",
+        "coverage": "Statewide"
+      },
+      "identifiers": {
+        "abn": null,
+        "acncLink": null
+      },
+      "flags": {
+        "aod": false,
+        "legal": true
+      },
+      "listedIn": null,
+      "geo": {
+        "lat": -33.9156,
+        "lng": 151.15012,
+        "approx": false
+      }
+    },
+    {
       "serviceName": "Youth Off The Streets",
       "organisation": "Youth Off The Streets",
       "logo": "https://oakdene.hubeasy.com.au/org-logos/youth-off-the-streets.svg",
@@ -29734,6 +31283,46 @@
       }
     },
     {
+      "serviceName": "Youth Off The Streets - Macquarie Fields",
+      "organisation": "Youth Off The Streets",
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/youth-off-the-streets.svg",
+      "logoDark": false,
+      "category": "Community Support",
+      "categoryGroup": "Health & Community",
+      "serviceType": "Youth outreach",
+      "description": "Youth workers for young people aged 12 to 24 in Macquarie Fields, with drop-in, outreach, free activities and sport, and help with wellbeing, education and finding work. Contact the youth workers on 02 9622 5885, 9am to 5pm.",
+      "contact": {
+        "phone": "02 9622 5885",
+        "email": "sydneyes@youthoffthestreets.com.au",
+        "website": "https://youthoffthestreets.com.au/get-support/make-connections/"
+      },
+      "social": {
+        "facebook": "https://www.facebook.com/youthoffthestreetsaustralia/",
+        "instagram": "https://www.instagram.com/youthoffthestreets/",
+        "linkedin": "https://au.linkedin.com/company/youth-off-the-streets/",
+        "youtube": "https://www.youtube.com/youthoffthestreetsyoutube"
+      },
+      "location": {
+        "suburb": "Macquarie Fields",
+        "lga": "Campbelltown",
+        "coverage": "Local"
+      },
+      "identifiers": {
+        "abn": "29 100 388 412",
+        "acncLink": "https://www.acnc.gov.au/charity?search_text=29100388412"
+      },
+      "flags": {
+        "aod": false,
+        "legal": false
+      },
+      "listedIn": null,
+      "geo": {
+        "lat": -33.9918,
+        "lng": 150.8909,
+        "approx": true
+      }
+    },
+    {
       "serviceName": "Youth Off the Streets (YOTS): Dunlea Alcohol and Other Drugs Youth Service",
       "organisation": "Youth Off The Streets",
       "logo": "https://oakdene.hubeasy.com.au/org-logos/youth-off-the-streets.svg",
@@ -29771,6 +31360,80 @@
         "lat": -33.7732,
         "lng": 150.904,
         "approx": true
+      }
+    },
+    {
+      "serviceName": "Youth Solutions",
+      "organisation": "Youth Solutions",
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/youth-solutions.svg",
+      "logoDark": false,
+      "category": "Drug & Alcohol",
+      "categoryGroup": "Mental Health & AOD",
+      "serviceType": "Youth AOD prevention",
+      "description": "Alcohol and other drug prevention, education and information for young people aged 12 to 25, parents and carers, and schools in Macarthur and Wingecarribee, with referral to other services. Not a counselling service. Phone or email, Monday to Friday, 8.30am to 4pm.",
+      "contact": {
+        "phone": "02 4628 2319",
+        "email": "info@youthsolutions.com.au",
+        "website": "https://youthsolutions.com.au/"
+      },
+      "social": {},
+      "location": {
+        "suburb": "Campbelltown",
+        "lga": "Campbelltown",
+        "coverage": "Regional"
+      },
+      "identifiers": {
+        "abn": null,
+        "acncLink": null
+      },
+      "flags": {
+        "aod": false,
+        "legal": false
+      },
+      "listedIn": null,
+      "geo": {
+        "lat": -34.06369,
+        "lng": 150.82062,
+        "approx": false
+      }
+    },
+    {
+      "serviceName": "Youth Transition Support - Fairfield and Liverpool",
+      "organisation": "Lebanese Muslim Association",
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/lebanese-muslim-association.png",
+      "logoDark": true,
+      "category": "Multicultural / CALD",
+      "categoryGroup": "Migrant & Multicultural",
+      "serviceType": "Youth settlement support",
+      "description": "Help for young refugees and eligible migrants aged 15 to 25 in Fairfield, Liverpool and Canterbury-Bankstown to get into work and study, including job readiness, short courses and tickets, school programs and sport. Funded by the Department of Home Affairs. Phone or email the Lebanese Muslim Association.",
+      "contact": {
+        "phone": "02 9750 6833",
+        "email": "info@lma.org.au",
+        "website": "https://www.lma.org.au/community-programs"
+      },
+      "social": {
+        "facebook": "https://www.facebook.com/Lebanese.Muslim.Association",
+        "instagram": "https://www.instagram.com/lma_au/",
+        "youtube": "https://www.youtube.com/@lebanese.muslim.association"
+      },
+      "location": {
+        "suburb": "Lakemba",
+        "lga": "Canterbury-Bankstown",
+        "coverage": "Regional"
+      },
+      "identifiers": {
+        "abn": null,
+        "acncLink": null
+      },
+      "flags": {
+        "aod": false,
+        "legal": false
+      },
+      "listedIn": null,
+      "geo": {
+        "lat": -33.91212,
+        "lng": 151.07366,
+        "approx": false
       }
     }
   ]
