@@ -59,8 +59,16 @@ function fillPlaceholders(answer: string, hours: FaqHours, fail: (message: strin
       const known = Object.keys(hours).map((k) => `{${k}}`).join(', ') || 'none';
       return fail(`unknown placeholder {${name}} (known: ${known})`);
     }
-    return hours[name];
+    return escapeProse(hours[name]);
   });
+}
+
+// Every character the prose renderer treats as markup. Hours phrases are plain text typed in Opening hours, so a
+// bracket or asterisk there shows as itself instead of breaking the build or turning text bold.
+const PROSE_MARKUP = /[\\`*_{}[\]()#+\-.!<>|~]/g;
+
+function escapeProse(text: string): string {
+  return text.replace(PROSE_MARKUP, (c) => `\\${c}`);
 }
 
 function isObject(v: unknown): v is Record<string, unknown> {

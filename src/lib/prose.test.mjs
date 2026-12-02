@@ -137,10 +137,10 @@ test('FAQ hour placeholders are filled from opening-hours.json, word for word as
     'Tuesday, Wednesday, and Thursday, 12pm–2pm. Free nutritious meals are available to eligible community members.',
   );
   assert.equal(
-    byQuestion.get('When is the Laundrette open?').answer,
+    byQuestion.get('When is the Laundrette open?').answerHtml,
     'Tuesday to Thursday, 12pm–2:30pm (last entry 1pm). Washing, drying, and detergent are provided free of charge.',
   );
-  assert.equal(byQuestion.get('Can I get food to take home?').answer, 'Yes. Staple Food Packs are available every Friday, 12pm–1pm.');
+  assert.equal(byQuestion.get('Can I get food to take home?').answerHtml, 'Yes. Staple Food Packs are available every Friday, 12pm–1pm.');
   for (const f of byQuestion.values()) assert.doesNotMatch(`${f.answer} ${f.answerHtml}`, /\{[a-z-]+-hours\}/, f.question);
   // The source file holds no hours of its own for these three services.
   assert.doesNotMatch(FAQS_YAML, /12pm–2pm|12pm–2:30pm|12pm–1pm/);
@@ -160,4 +160,15 @@ test('loadFaqs fills placeholders, accepts editor-escaped braces and rejects unk
   assert.throws(() => loadFaqs(one('Open {kitchen-hours}.')), /unknown placeholder \{kitchen-hours\} \(known: none\)/);
   assert.equal(loadFaqs(one('[Terms](/terms-of-use/){new}'), hours).faqs[0].answerHtml, '<a href="/terms-of-use/" target="_blank" rel="noopener noreferrer">Terms</a>');
   assert.deepEqual(Object.keys(faqHours(HOURS)), ['kitchen-hours', 'laundrette-hours', 'staple-packs-hours']);
+});
+
+// protects: an Opening hours phrase is plain text. fails_when: a bracket, asterisk, brace or leading list or
+// heading mark in the phrase breaks the build, turns text bold, or is read as another placeholder.
+test('hours phrases with markup characters show as typed', () => {
+  const one = 'sections:\n  - id: a\n    heading: A\nfaqs:\n  - question: Q\n    answer: "{kitchen-hours}. Free."\n    section: a\n    showOnFaqPage: true\n    showOnHome: false\n    order: 1\n';
+  const html = (phrase) => loadFaqs(one, { 'kitchen-hours': phrase }).faqs[0].answerHtml;
+  assert.equal(html('Tues [not public holidays]'), 'Tues [not public holidays]. Free.');
+  assert.equal(html('*12pm*–2pm_'), '*12pm*–2pm_. Free.');
+  assert.equal(html('# Tues {laundrette-hours} <b>'), '# Tues {laundrette-hours} &lt;b&gt;. Free.');
+  assert.equal(html('- Tuesday'), '- Tuesday. Free.');
 });

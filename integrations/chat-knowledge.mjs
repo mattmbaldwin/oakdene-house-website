@@ -3,7 +3,7 @@
 // HubEasy's live feeds, so it updates whenever a change is published through the website editor.
 //
 // Only the page's <main> is read, so the header, menu and footer are left out. Scripts, styles, icons, forms,
-// buttons, breadcrumbs and anything hidden are skipped. Links stay as [text](address) so the chat can point people to pages.
+// breadcrumbs and anything hidden are skipped. Button text is kept: the FAQ page's questions are buttons. Links stay as [text](address) so the chat can point people to pages.
 // Pages left out of the sitemap (error, thank-you and noindex pages, and /admin/) are left out here too.
 // Service Directory pages keep only their title and description: their listings (about 1,300 services, repeated
 // across every category and area page) would make the file over 1 MB, and the chat searches HubEasy's directory
@@ -16,14 +16,14 @@ import { createHash } from 'node:crypto';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { parse } from 'parse5';
+import { parse, parseFragment } from 'parse5';
 import { loadFaqs, faqHours } from '../src/lib/faqs.ts';
 
 export const KNOWLEDGE_FILE = 'chat-knowledge.json';
 export const TENANT = 'oakdene';
 const SITE = 'https://oakdenehouse.org.au';
 
-const SKIP = new Set(['script', 'style', 'noscript', 'svg', 'template', 'iframe', 'form', 'button', 'select', 'video', 'audio', 'canvas', 'dialog', 'nav']);
+const SKIP = new Set(['script', 'style', 'noscript', 'svg', 'template', 'iframe', 'form', 'select', 'video', 'audio', 'canvas', 'dialog', 'nav']);
 const BLOCK = new Set([
   'p', 'div', 'section', 'article', 'aside', 'header', 'footer', 'ul', 'ol', 'dl', 'dt', 'dd', 'table', 'thead',
   'tbody', 'tfoot', 'tr', 'details', 'summary', 'figure', 'figcaption', 'blockquote', 'address', 'hr',
@@ -116,25 +116,28 @@ export function urlFor(relativeFile) {
   return `/${p.slice(0, -'.html'.length)}/`;
 }
 
-/** Turn an FAQ answer (editor prose) into the same light Markdown the pages use. */
-export function faqAnswerText(answer) {
-  return answer
-    .replace(/\{new\}/g, '')
-    .replace(/\*{1,3}([^*]+)\*{1,3}/g, '$1')
-    .replace(/\\(.)/g, '$1')
-    .replace(/[ \t]*\n[ \t]*/g, '\n')
-    .trim();
+/**
+ * Turn an FAQ answer into the same light Markdown as the pages. It reads the HTML the prose renderer made for the
+ * page (`answerHtml`), so escapes, line breaks and links come out exactly as visitors see them.
+ */
+export function faqAnswerText(answerHtml) {
+  const out = [];
+  render(parseFragment(answerHtml), out);
+  return tidy(out.join(''));
 }
+
+/** Order by code unit, not locale, so every machine sorts (and hashes) the same way. */
+const byUrl = (a, b) => (a.url < b.url ? -1 : a.url > b.url ? 1 : 0);
 
 /** The whole knowledge file, from pages already read and the FAQ and hours source files. */
 export function buildKnowledge({ pages, faqsYaml, hours }) {
   const data = loadFaqs(faqsYaml, faqHours(hours));
   const headings = new Map(data.sections.map((s) => [s.id, s.heading]));
   const content = {
-    pages: [...pages].sort((a, b) => a.url.localeCompare(b.url)),
+    pages: [...pages].sort(byUrl),
     faqs: [...data.faqs]
       .sort((a, b) => a.order - b.order)
-      .map((f) => ({ question: f.question, answer: faqAnswerText(f.answer), section: headings.get(f.section) ?? '', url: '/faq/' })),
+      .map((f) => ({ question: f.question, answer: faqAnswerText(f.answerHtml), section: headings.get(f.section) ?? '', url: '/faq/' })),
     openingHours: hours,
   };
   const version = createHash('sha256').update(JSON.stringify(content)).digest('hex').slice(0, 16);
