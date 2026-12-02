@@ -27,9 +27,9 @@ jobs:
         run: node scripts/sync-service-directory.mjs
       - name: Commit and push if it changed
         run: |
-          if git diff --quiet -- src/content/oakdene-service-directory.json; then echo "No change."; exit 0; fi
+          if git diff --quiet -- src/content/oakdene-service-directory.json scripts/directory-geocode-cache.json; then echo "No change."; exit 0; fi
           git config user.name "Oakdene directory sync"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add src/content/oakdene-service-directory.json
+          git add src/content/oakdene-service-directory.json scripts/directory-geocode-cache.json
           git commit -m "Service directory: sync from HubEasy"
           git push

@@ -6836,6 +6836,77 @@ collections:
               - name: allLocations
                 label: "\"All locations\" choice"
                 widget: string
+          - name: near
+            label: Near search and map
+            widget: object
+            fields:
+              - name: label
+                label: "\"Near\" label"
+                widget: string
+              - name: placeholder
+                label: "\"Near\" placeholder"
+                widget: string
+              - name: distanceLabel
+                label: Distance label
+                widget: string
+              - name: anyDistance
+                label: "\"Any distance\" choice"
+                widget: string
+              - name: useLocation
+                label: "\"Use my location\" button"
+                widget: string
+              - name: locating
+                label: Message while finding the location
+                widget: string
+              - name: privacy
+                label: Privacy note
+                hint: "Shown under the search. Keep it true: the location never leaves the device."
+                widget: string
+              - name: notFound
+                label: Message when a place is not found
+                hint: "Keep {place}: it is replaced by what the visitor typed."
+                widget: string
+              - name: locationFailed
+                label: Message when the location is not available
+                widget: string
+              - name: showingNear
+                label: Line above the results
+                hint: "Keep {place}: it is replaced by the suburb or \"your location\"."
+                widget: string
+              - name: yourLocation
+                label: Words for the visitor's own location
+                widget: string
+              - name: away
+                label: Distance on each card
+                hint: "Keep {distance}: it is replaced by the distance, such as \"4.2 km\"."
+                widget: string
+              - name: anywhereHeading
+                label: Heading above services available anywhere
+                widget: string
+              - name: anywhereLead
+                label: Line under that heading
+                widget: string
+              - name: showMap
+                label: "\"Show map\" button"
+                widget: string
+              - name: hideMap
+                label: "\"Hide map\" button"
+                widget: string
+              - name: mapApprox
+                label: Map note for a suburb-centre position
+                widget: string
+              - name: mapCard
+                label: Map link to the service card
+                widget: string
+              - name: credit
+                label: Data credit
+                hint: Credit for the suburb list and map data, required by their licences.
+                widget: markdown
+                buttons:
+                  - bold
+                  - italic
+                  - link
+                editor_components: []
           - name: cards
             label: Service cards
             widget: object

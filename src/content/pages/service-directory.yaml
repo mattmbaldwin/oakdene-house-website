@@ -17,6 +17,26 @@ filter:
   allCategories: All categories ({total})
   locationLabel: Location
   allLocations: All locations
+near:
+  label: Near
+  placeholder: Suburb or postcode
+  distanceLabel: Within
+  anyDistance: Any distance
+  useLocation: Use my location
+  locating: Finding your location…
+  privacy: Your location stays on this device. It isn't sent to Oakdene or anyone else.
+  notFound: We couldn't find "{place}" in NSW. Try a suburb name or a postcode.
+  locationFailed: We couldn't get your location. Type a suburb or postcode instead.
+  showingNear: Nearest to {place} first
+  yourLocation: your location
+  away: '{distance} away'
+  anywhereHeading: Services that cover a wider area
+  anywhereLead: Phone, online, statewide and regional services with no single address. Check that each one covers where you live.
+  showMap: Show map
+  hideMap: Hide map
+  mapApprox: Shown at the middle of the suburb
+  mapCard: See details
+  credit: Suburb locations from [GeoNames](https://www.geonames.org/) (CC BY 4.0). Map data © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors.
 cards:
   srHeading: Service listings
   byPrefix: by
