@@ -1,5 +1,5 @@
 ---
-// The service directory page and its category pages (/service-directory/<slug>/) share this component, so the
+// The service directory page, its category pages and its area pages (/service-directory/<slug>/) share this component, so the
 // cards, filters and styles stay the same everywhere. Words: src/content/pages/service-directory.yaml (edited in
 // /admin). The listing and the wider directories come from oakdene-service-directory.json, written by the directory
 // sync. Category pages: src/pages/service-directory/[category].astro.
@@ -8,27 +8,35 @@ import CTABand from './CTABand.astro';
 import Prose from './Prose.astro';
 import directoryData from '../content/oakdene-service-directory.json';
 import { pageContent, fieldSource } from '../lib/pages';
-import { groupCounts, categoryPagesToBuild, fill, directoryJsonLd, jsonLdScript } from '../lib/directory.mjs';
+import { groupCounts, categoryPagesToBuild, areaPagesToBuild, fill, directoryJsonLd, jsonLdScript } from '../lib/directory.mjs';
 
 interface Props {
   /** A category page's slug; leave out for the full directory. */
   category?: string;
+  /** An area page's slug, e.g. fairfield; leave out for the full directory. */
+  area?: string;
 }
 
 const ID = 'service-directory';
 const page = await pageContent(ID, 'service-directory');
-const { seo, hero, filter, near, cards, disclaimer, cta, oakdeneBand, categoryNav } = page;
+const { seo, hero, filter, near, cards, disclaimer, cta, oakdeneBand, categoryNav, areaNav } = page;
 const src = (path: string) => fieldSource(ID, path);
 
 const { meta } = directoryData;
 const allServices = directoryData.services;
 const categoryPages = categoryPagesToBuild(page.categoryPages, allServices);
-const current = Astro.props.category ? categoryPages.find((p) => p.slug === Astro.props.category) : undefined;
-if (Astro.props.category && !current) throw new Error(`${src('categoryPages')}: no category page "${Astro.props.category}"`);
+const areaPages = areaPagesToBuild(page.areaPages, allServices);
+const currentCategory = Astro.props.category ? categoryPages.find((p) => p.slug === Astro.props.category) : undefined;
+if (Astro.props.category && !currentCategory) throw new Error(`${src('categoryPages')}: no category page "${Astro.props.category}"`);
+const currentArea = Astro.props.area ? areaPages.find((p) => p.slug === Astro.props.area) : undefined;
+if (Astro.props.area && !currentArea) throw new Error(`${src('areaPages')}: no area page "${Astro.props.area}"`);
+// The category or area page being built; undefined on the full directory.
+const current = currentCategory ?? currentArea;
 
 const services = current ? current.services : allServices;
 const total = services.length;
-const counts = groupCounts(allServices);
+// The category menu counts what this page lists, so an area page shows its own numbers.
+const counts = groupCounts(services);
 
 const title = current ? current.seo.title : seo.title;
 const description = current ? fill(current.seo.description, { count: total }) : seo.description;
@@ -116,12 +124,26 @@ const otherDirs = directoryData.otherDirectories.filter((d: any) => d.name !== '
         </li>
         {categoryPages.map((p) => (
           <li>
-            <a href={`/service-directory/${p.slug}/`} class="dir-cats__link" aria-current={current?.slug === p.slug ? 'page' : undefined}>
+            <a href={`/service-directory/${p.slug}/`} class="dir-cats__link" aria-current={currentCategory?.slug === p.slug ? 'page' : undefined}>
               {p.linkText} <span class="dir-cats__count">({p.count})</span>
             </a>
           </li>
         ))}
       </ul>
+      {areaPages.length > 0 && (
+        <>
+          <h2 class="dir-cats__label dir-cats__label--area">{areaNav.label}</h2>
+          <ul class="dir-cats__list">
+            {areaPages.map((p) => (
+              <li>
+                <a href={`/service-directory/${p.slug}/`} class="dir-cats__link" aria-current={currentArea?.slug === p.slug ? 'page' : undefined}>
+                  {p.linkText} <span class="dir-cats__count">({p.count})</span>
+                </a>
+              </li>
+            ))}
+          </ul>
+        </>
+      )}
     </div>
   </nav>
 
@@ -152,7 +174,7 @@ const otherDirs = directoryData.otherDirectories.filter((d: any) => d.name !== '
           />
         </div>
       </div>
-      {!current && (
+      {!currentCategory && (
         <div class="filter-bar__field filter-bar__field--select">
           <label for="group-select" class="filter-bar__label">{filter.categoryLabel}</label>
           <select id="group-select" class="filter-bar__select">
@@ -682,6 +704,10 @@ const otherDirs = directoryData.otherDirectories.filter((d: any) => d.name !== '
     margin-bottom: 10px;
     text-transform: uppercase;
     letter-spacing: 0.04em;
+  }
+
+  .dir-cats__label--area {
+    margin-top: 16px;
   }
 
   .dir-cats__list {

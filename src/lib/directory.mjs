@@ -1,4 +1,5 @@
-// Service directory helpers shared by /service-directory/ and its category pages (/service-directory/<slug>/).
+// Service directory helpers shared by /service-directory/, its category pages and its area pages
+// (/service-directory/<slug>/).
 // Plain JavaScript so `npm test` can check them under plain Node.
 
 /** Number of listed services in each category group, counted from the services themselves. */
@@ -28,6 +29,31 @@ export function categoryPagesToBuild(categoryPages, services) {
 export function groupsWithoutPage(categoryPages, services) {
   const covered = new Set(categoryPages.map((p) => p.group));
   return [...groupCounts(services).keys()].filter((g) => !covered.has(g));
+}
+
+const norm = (s) => (s ?? '').trim().toLowerCase().replace(/^mt\.? /, 'mount ').replace(/\s+/g, ' ');
+
+/**
+ * Whether a service has an office in an area page's council area: its suburb is one of the area's suburbs, or it has
+ * no usable suburb and its LGA is the area's. National and phone or online services are left out: they are on every
+ * page's "wider area" list already and say nothing about the place.
+ */
+export function inArea(location, area) {
+  const { suburb, lga, coverage } = location ?? {};
+  if (coverage === 'National' || coverage === 'Telehealth') return false;
+  const town = norm(suburb);
+  if (town && !/n\/a|anywhere|australia|unknown|varies/.test(town)) return area.suburbs.some((s) => norm(s) === town);
+  return norm(lga).replace(/ city$/, '') === norm(area.lga);
+}
+
+/** Area pages to build: each with its services and count, only when it has at least `min` services (no thin pages). */
+export function areaPagesToBuild(areaPages, services, min = 10) {
+  return (areaPages ?? [])
+    .map((p) => {
+      const listed = services.filter((s) => inArea(s.location, p));
+      return { ...p, services: listed, count: listed.length };
+    })
+    .filter((p) => p.count >= min);
 }
 
 /** Replaces {name} placeholders, e.g. fill('Browse {count} services', { count: 24 }). Unknown names are left alone. */

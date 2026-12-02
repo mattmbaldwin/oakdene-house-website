@@ -2,7 +2,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 import yaml from 'js-yaml';
-import { groupCounts, categoryPagesToBuild, groupsWithoutPage, fill, areaServed, directoryJsonLd, jsonLdScript } from './directory.mjs';
+import { groupCounts, categoryPagesToBuild, groupsWithoutPage, fill, areaServed, directoryJsonLd, jsonLdScript, inArea, areaPagesToBuild } from './directory.mjs';
 
 const services = [
   { serviceName: 'A', categoryGroup: 'Housing & Homelessness' },
@@ -73,4 +73,30 @@ test('directoryJsonLd lists each service once, in order, without empty fields', 
 
 test('jsonLdScript escapes < so a description cannot close the script tag', () => {
   assert.equal(jsonLdScript({ x: '</script>' }), '{"x":"\\u003c/script>"}');
+});
+
+test('inArea matches by suburb, falls back to LGA, and skips national and phone services', () => {
+  const area = { lga: 'Fairfield', suburbs: ['Fairfield', 'Carramar', 'Mount Pritchard'] };
+  assert.equal(inArea({ suburb: 'Carramar', lga: 'NSW', coverage: 'Statewide' }, area), true);
+  assert.equal(inArea({ suburb: 'Mt Pritchard', lga: 'Liverpool City', coverage: 'Local' }, area), true);
+  // A wrong LGA on a suburb outside the area does not pull it in.
+  assert.equal(inArea({ suburb: 'Granville', lga: 'Fairfield', coverage: 'Local' }, area), false);
+  assert.equal(inArea({ suburb: null, lga: 'Fairfield City', coverage: 'Local' }, area), true);
+  assert.equal(inArea({ suburb: 'Fairfield', lga: 'Australia', coverage: 'National' }, area), false);
+  assert.equal(inArea({ suburb: null, lga: null, coverage: 'Telehealth' }, area), false);
+});
+
+test('areaPagesToBuild keeps only areas with enough services', () => {
+  const svc = (suburb) => ({ location: { suburb, lga: null, coverage: 'Local' } });
+  const pages = [{ slug: 'fairfield', lga: 'Fairfield', suburbs: ['Fairfield'] }, { slug: 'penrith', lga: 'Penrith', suburbs: ['Penrith'] }];
+  const built = areaPagesToBuild(pages, [svc('Fairfield'), svc('Fairfield'), svc('Penrith')], 2);
+  assert.deepEqual(built.map((p) => [p.slug, p.count]), [['fairfield', 2]]);
+});
+
+test('area page slugs are unique and never a category slug', async () => {
+  const page = yaml.load(await readFile(new URL('../content/pages/service-directory.yaml', import.meta.url), 'utf8'));
+  const areaSlugs = page.areaPages.map((p) => p.slug);
+  assert.equal(new Set(areaSlugs).size, areaSlugs.length);
+  const categorySlugs = new Set(page.categoryPages.map((p) => p.slug));
+  assert.deepEqual(areaSlugs.filter((s) => categorySlugs.has(s)), []);
 });

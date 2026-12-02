@@ -272,7 +272,7 @@ All in src/pages/. URLs use trailing slashes.
 - /community-programs/ with subpages: oakdene-kitchen, staple-food-packs, oakdene-laundrette, used-clothing-store, ladies-boutique
 - /community-programs/volunteering/ (Jotform) with subpages community-volunteers, corporate-volunteering and thank-you
 - /resources/ with subpages flyers-and-brochures and information-sheets
-- /service-directory/, plus one page per category group at /service-directory/<slug>/ (src/pages/service-directory/[category].astro). Both use src/components/ServiceDirectoryPage.astro. The category pages and their words are `categoryPages` in src/content/pages/service-directory.yaml; a new group from the HubEasy sync stays on /service-directory/ and the build warns until it has an entry there
+- /service-directory/, plus one page per category group at /service-directory/<slug>/ (src/pages/service-directory/[category].astro). Both use src/components/ServiceDirectoryPage.astro. The category pages and their words are `categoryPages` in src/content/pages/service-directory.yaml; a new group from the HubEasy sync stays on /service-directory/ and the build warns until it has an entry there. Area pages use the same route and component: `areaPages` in the same file lists each council area's suburbs, and a page is built only when it has at least 10 services with an office there (/service-directory/fairfield/ since December 2026). Area and category slugs must not clash
 - /need-help-now/
 - /contact/ (form posts to /api/contact)
 - /faq/
