@@ -17,7 +17,7 @@ interface Props {
 
 const ID = 'service-directory';
 const page = await pageContent(ID, 'service-directory');
-const { seo, hero, filter, cards, disclaimer, cta, oakdeneBand, categoryNav } = page;
+const { seo, hero, filter, near, cards, disclaimer, cta, oakdeneBand, categoryNav } = page;
 const src = (path: string) => fieldSource(ID, path);
 
 const { meta } = directoryData;
@@ -167,6 +167,39 @@ const otherDirs = directoryData.otherDirectories.filter((d: any) => d.name !== '
         </select>
       </div>
     </div>
+    <!-- NEAR: distance from a suburb, postcode or the visitor's own location, worked out on this device -->
+    <div class="container filter-bar__inner filter-bar__inner--near" id="near-bar" data-words={JSON.stringify(near)}>
+      <div class="filter-bar__field">
+        <label for="near-input" class="filter-bar__label">{near.label}</label>
+        <div class="filter-bar__input-wrap">
+          <svg class="filter-bar__search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          <input type="search" id="near-input" class="filter-bar__search" placeholder={near.placeholder} autocomplete="postal-code" enterkeyhint="search" aria-describedby="near-status" />
+        </div>
+      </div>
+      <div class="filter-bar__field filter-bar__field--select">
+        <label for="distance-select" class="filter-bar__label">{near.distanceLabel}</label>
+        <select id="distance-select" class="filter-bar__select">
+          <option value="5">5 km</option>
+          <option value="10" selected>10 km</option>
+          <option value="20">20 km</option>
+          <option value="50">50 km</option>
+          <option value="0">{near.anyDistance}</option>
+        </select>
+      </div>
+      <div class="filter-bar__actions">
+        <button type="button" class="btn btn--secondary filter-bar__btn" id="locate-btn">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/><circle cx="12" cy="12" r="8"/></svg>
+          {near.useLocation}
+        </button>
+        <button type="button" class="btn btn--secondary filter-bar__btn" id="map-btn" aria-expanded="false" aria-controls="dir-map">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="1 6 1 22 8 18 16 22 23 18 23 2 16 6 8 2 1 6"/><line x1="8" y1="2" x2="8" y2="18"/><line x1="16" y1="6" x2="16" y2="22"/></svg>
+          <span id="map-btn-text">{near.showMap}</span>
+        </button>
+      </div>
+    </div>
+    <div class="container">
+      <p class="filter-bar__status" id="near-status" aria-live="polite">{near.privacy}</p>
+    </div>
   </div>
 
   <!-- RESULT COUNT -->
@@ -180,8 +213,9 @@ const otherDirs = directoryData.otherDirectories.filter((d: any) => d.name !== '
   <section class="section section--tint section--cards" aria-labelledby="listings-heading">
     <div class="container">
       <h2 id="listings-heading" class="sr-only">{cards.srHeading}</h2>
+      <div class="dir-map" id="dir-map" hidden></div>
       <div class="cards-grid" id="cards-grid">
-        {services.map((s) => {
+        {services.map((s, i) => {
           const phone    = s.contact?.phone   ?? null;
           const email    = s.contact?.email   ?? null;
           const website  = s.contact?.website ?? null;
@@ -201,11 +235,18 @@ const otherDirs = directoryData.otherDirectories.filter((d: any) => d.name !== '
           const socialEntries = Object.entries(social).filter(([, url]) => !!url) as [string, string][];
           const hasSocial  = socialEntries.length > 0;
           const acncLink   = s.identifiers?.acncLink ?? null;
+          // Map position from the directory sync; approx means the middle of the suburb. Older files have none.
+          const geo = (s as { geo?: { lat: number; lng: number; approx?: boolean } | null }).geo ?? null;
           const hasFooter  = hasSocial || !!acncLink;
 
           return (
             <article
               class="svc-card"
+              id={`svc-${i + 1}`}
+              data-lat={geo ? String(geo.lat) : undefined}
+              data-lng={geo ? String(geo.lng) : undefined}
+              data-approx={geo?.approx ? '1' : undefined}
+              data-suburb={s.location?.suburb ?? undefined}
               data-name={s.serviceName.toLowerCase()}
               data-org={(s.organisation ?? '').toLowerCase()}
               data-type={(s.serviceType ?? '').toLowerCase()}
@@ -271,6 +312,9 @@ const otherDirs = directoryData.otherDirectories.filter((d: any) => d.name !== '
                 )}
               </div>
 
+              {/* ── Distance, filled in by the near search ── */}
+              <p class="svc-card__distance" hidden></p>
+
               {/* ── Location ── */}
               {locText && (
                 <p class="svc-card__location" aria-label={`Location: ${locText}`}>
@@ -324,6 +368,10 @@ const otherDirs = directoryData.otherDirectories.filter((d: any) => d.name !== '
             </article>
           );
         })}
+        <div class="cards-divider" id="anywhere-divider" hidden>
+          <h3 class="cards-divider__heading">{near.anywhereHeading}</h3>
+          <p class="cards-divider__lead">{near.anywhereLead}</p>
+        </div>
       </div>
 
       <!-- Empty state — shown by filter JS -->
@@ -338,7 +386,7 @@ const otherDirs = directoryData.otherDirectories.filter((d: any) => d.name !== '
     <div class="container">
       <div class="disclaimer">
         <svg class="disclaimer__icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
-        <p>{disclaimer.text.replace('{date}', verifiedFormatted)}</p>
+        <p>{disclaimer.text.replace('{date}', verifiedFormatted)} <span class="disclaimer__credit"><Prose md={near.credit} source={src('near.credit')} /></span></p>
       </div>
     </div>
   </section>
@@ -392,6 +440,8 @@ const otherDirs = directoryData.otherDirectories.filter((d: any) => d.name !== '
   />
 
 <script>
+  import { distanceKm, findPlace, formatKm } from '../lib/geo.mjs';
+
   (function () {
     // On phones the category links are one sideways row; start it at the page's own category.
     const currentCat = document.querySelector<HTMLElement>('.dir-cats__link[aria-current="page"]');
@@ -419,12 +469,44 @@ const otherDirs = directoryData.otherDirectories.filter((d: any) => d.name !== '
       else img.addEventListener('error', drop, { once: true });
     });
 
+    // ── Near search ──────────────────────────────────────────────────────────────────────────────────────────────
+    // A suburb, postcode or the visitor's own location becomes a point here, in the browser; nothing about it is sent
+    // anywhere. Services with a position are listed nearest first; phone, online and statewide services follow under
+    // their own heading, because they are open to everyone wherever they live.
+    const nearBar        = document.getElementById('near-bar')        as HTMLElement;
+    const nearInput      = document.getElementById('near-input')      as HTMLInputElement;
+    const distanceSelect = document.getElementById('distance-select') as HTMLSelectElement;
+    const locateBtn      = document.getElementById('locate-btn')      as HTMLButtonElement;
+    const mapBtn         = document.getElementById('map-btn')         as HTMLButtonElement;
+    const mapBtnText     = document.getElementById('map-btn-text')    as HTMLElement;
+    const mapBox         = document.getElementById('dir-map')         as HTMLElement;
+    const nearStatus     = document.getElementById('near-status')     as HTMLElement;
+    const divider        = document.getElementById('anywhere-divider') as HTMLElement;
+    const words = JSON.parse(nearBar.dataset.words ?? '{}') as Record<string, string>;
+    const ANYWHERE = new Set(['Statewide', 'National', 'Telehealth']);
+    const order = new Map(cards.map((c, i) => [c, i]));
+    type Origin = { lat: number; lng: number; label: string };
+    let origin: Origin | null = null;
+    let places: [string, string, number, number][] | null = null;
+    let map: { update: (shown: HTMLElement[], origin: Origin | null, radiusKm: number) => void } | null = null;
+
+    const geoOf = (c: HTMLElement) =>
+      c.dataset.lat ? { lat: Number(c.dataset.lat), lng: Number(c.dataset.lng) } : null;
+
+    function setStatus(text: string, isError = false) {
+      nearStatus.textContent = text;
+      nearStatus.classList.toggle('filter-bar__status--error', isError);
+    }
+
     function applyFilters() {
       const query    = searchInput.value.toLowerCase().trim();
       const group    = groupSelect?.value ?? '';
       const coverage = coverageSelect.value;
+      const radius   = Number(distanceSelect.value);
 
-      let visible = 0;
+      const near: { card: HTMLElement; km: number }[] = [];
+      const anywhere: HTMLElement[] = [];
+      const shown: HTMLElement[] = [];
 
       cards.forEach(card => {
         const matchSearch =
@@ -436,15 +518,99 @@ const otherDirs = directoryData.otherDirectories.filter((d: any) => d.name !== '
 
         const matchGroup    = !group    || card.dataset.group    === group;
         const matchCoverage = !coverage || card.dataset.coverage === coverage;
+        let show = matchSearch && matchGroup && matchCoverage;
 
-        const show = matchSearch && matchGroup && matchCoverage;
+        const distEl = card.querySelector<HTMLElement>('.svc-card__distance')!;
+        distEl.hidden = true;
+        if (show && origin) {
+          const g = geoOf(card);
+          if (ANYWHERE.has(card.dataset.coverage ?? '')) anywhere.push(card);
+          else if (g) {
+            const km = distanceKm(origin, g);
+            if (radius && km > radius) show = false;
+            else {
+              near.push({ card, km });
+              distEl.textContent = words.away.replace('{distance}', formatKm(km));
+              distEl.hidden = false;
+            }
+          } else anywhere.push(card); // covers an area with no single address, so no distance
+        }
         card.style.display = show ? '' : 'none';
-        if (show) visible++;
+        if (show) shown.push(card);
       });
 
-      resultCount.textContent = `Showing ${visible} of ${cards.length} services`;
-      emptyState.style.display = visible === 0 ? '' : 'none';
+      // Order: nearest first, then the services open to everyone or covering an area; without a place, the usual A to Z.
+      if (origin) {
+        near.sort((a, b) => a.km - b.km);
+        near.forEach(n => cardsGrid.appendChild(n.card));
+        cardsGrid.appendChild(divider);
+        anywhere.forEach(c => cardsGrid.appendChild(c));
+        divider.hidden = anywhere.length === 0 || near.length === 0;
+      } else {
+        divider.hidden = true;
+        [...cards].sort((a, b) => order.get(a)! - order.get(b)!).forEach(c => cardsGrid.appendChild(c));
+        cardsGrid.appendChild(divider);
+      }
+
+      resultCount.textContent = `Showing ${shown.length} of ${cards.length} services`;
+      emptyState.style.display = shown.length === 0 ? '' : 'none';
+      map?.update(shown, origin, radius);
     }
+
+    async function loadPlaces() {
+      if (!places) places = (await (await fetch('/data/nsw-places.json')).json()).places;
+      return places!;
+    }
+
+    async function useTypedPlace() {
+      const text = nearInput.value.trim();
+      if (!text) { origin = null; setStatus(words.privacy); applyFilters(); return; }
+      try {
+        const p = findPlace(text, await loadPlaces());
+        if (!p) { origin = null; setStatus(words.notFound.replace('{place}', text), true); applyFilters(); return; }
+        const label = p.name === p.postcode ? p.postcode : `${p.name} ${p.postcode}`;
+        origin = { lat: p.lat, lng: p.lng, label };
+        setStatus(words.showingNear.replace('{place}', label));
+      } catch {
+        origin = null;
+        setStatus(words.locationFailed, true);
+      }
+      applyFilters();
+    }
+
+    let typing: number | undefined;
+    nearInput.addEventListener('input', () => { clearTimeout(typing); typing = window.setTimeout(useTypedPlace, 500); });
+    nearInput.addEventListener('keydown', e => { if (e.key === 'Enter') { e.preventDefault(); clearTimeout(typing); useTypedPlace(); } });
+    distanceSelect.addEventListener('change', applyFilters);
+
+    locateBtn.addEventListener('click', () => {
+      if (!('geolocation' in navigator)) { setStatus(words.locationFailed, true); return; }
+      setStatus(words.locating);
+      navigator.geolocation.getCurrentPosition(
+        pos => {
+          nearInput.value = '';
+          origin = { lat: pos.coords.latitude, lng: pos.coords.longitude, label: words.yourLocation };
+          setStatus(words.showingNear.replace('{place}', words.yourLocation));
+          applyFilters();
+        },
+        () => setStatus(words.locationFailed, true),
+        { enableHighAccuracy: false, timeout: 10000, maximumAge: 300000 }
+      );
+    });
+
+    // ── Map ─────────────────────────────────────────────────────────────────────────────────────────────────────
+    // Loaded only when asked for, so the page itself fetches nothing from a map provider.
+    mapBtn.addEventListener('click', async () => {
+      const open = mapBox.hidden;
+      mapBox.hidden = !open;
+      mapBtn.setAttribute('aria-expanded', String(open));
+      mapBtnText.textContent = open ? words.hideMap : words.showMap;
+      if (open && !map) {
+        const { createDirectoryMap } = await import('../scripts/directory-map');
+        map = createDirectoryMap(mapBox, { approx: words.mapApprox, card: words.mapCard });
+      }
+      if (open) applyFilters();
+    });
 
     searchInput.addEventListener('input', applyFilters);
     groupSelect?.addEventListener('change', applyFilters);
@@ -1109,6 +1275,90 @@ const otherDirs = directoryData.otherDirectories.filter((d: any) => d.name !== '
     box-shadow: 0 0 0 3px rgba(0, 62, 81, 0.12);
   }
 
+  /* ── Near search ────────────────────────────────────────── */
+  .filter-bar__inner--near {
+    margin-top: 12px;
+  }
+
+  .filter-bar__actions {
+    display: flex;
+    gap: 8px;
+    flex: 2;
+  }
+
+  .filter-bar__btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    flex: 1;
+    padding: 8px 12px;
+    font-size: 0.875rem;
+    white-space: nowrap;
+  }
+
+  .filter-bar__status {
+    margin: 8px 0 0;
+    font-size: 0.8125rem;
+    color: var(--color-muted);
+  }
+
+  .filter-bar__status--error {
+    color: #a32d2d;
+  }
+
+  .svc-card__distance {
+    margin: 0;
+    font-size: 0.8125rem;
+    font-weight: 600;
+    color: var(--color-primary);
+  }
+
+  .cards-divider {
+    grid-column: 1 / -1;
+    padding: 16px 0 4px;
+    border-top: 1px solid var(--color-secondary);
+  }
+
+  .cards-divider__heading {
+    font-size: 1.25rem;
+    margin: 0 0 4px;
+    color: var(--color-primary);
+  }
+
+  .cards-divider__lead {
+    margin: 0;
+    color: var(--color-muted);
+    font-size: 0.9375rem;
+  }
+
+  .svc-card--flash {
+    box-shadow: 0 0 0 3px var(--color-primary);
+    transition: box-shadow 0.2s ease;
+  }
+
+  .svc-card {
+    scroll-margin-top: 200px; /* clears the sticky search bar when a map popup jumps to a card */
+  }
+
+  /* Map: its own stacking context, so Leaflet's layers stay under the sticky search bar */
+  .dir-map {
+    position: relative;
+    z-index: 0;
+    isolation: isolate;
+    height: 440px;
+    margin-bottom: 24px;
+    border-radius: var(--radius-card, 10px);
+    border: 1px solid var(--color-secondary);
+    overflow: hidden;
+  }
+
+  .disclaimer__credit {
+    display: block;
+    margin-top: 6px;
+    font-size: 0.8125rem;
+  }
+
   /* ── Responsive ──────────────────────────────────────────── */
   @media (max-width: 1024px) {
     .cards-grid      { grid-template-columns: repeat(2, 1fr); }
@@ -1122,13 +1372,14 @@ const otherDirs = directoryData.otherDirectories.filter((d: any) => d.name !== '
       gap: 10px;
     }
     .filter-bar__field,
-    .filter-bar__field--select { flex: unset; }
+    .filter-bar__field--select,
+    .filter-bar__actions { flex: unset; }
+    .dir-map { height: 360px; }
     /* 1-col grids match the filter-bar collapse breakpoint */
     .cards-grid     { grid-template-columns: 1fr; }
     .other-dir-grid { grid-template-columns: 1fr; }
-  }
-
-  @media (max-width: 600px) {
-    .filter-bar { position: static; top: auto; } /* no sticky on mobile */
+    /* Stacked, the bar is too tall to stay on screen: it would cover the map and most of the cards */
+    .filter-bar { position: static; top: auto; }
+    .svc-card { scroll-margin-top: 88px; }
   }
 </style>

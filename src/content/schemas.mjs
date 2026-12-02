@@ -1472,6 +1472,29 @@ export const serviceDirectoryLayout = z
         allLocations: text('"All locations" choice'),
       })
       .meta({ title: 'Search and filters' }),
+    near: z
+      .strictObject({
+        label: text('"Near" label'),
+        placeholder: text('"Near" placeholder'),
+        distanceLabel: text('Distance label'),
+        anyDistance: text('"Any distance" choice'),
+        useLocation: text('"Use my location" button'),
+        locating: text('Message while finding the location'),
+        privacy: text('Privacy note', 'Shown under the search. Keep it true: the location never leaves the device.'),
+        notFound: text('Message when a place is not found', 'Keep {place}: it is replaced by what the visitor typed.'),
+        locationFailed: text('Message when the location is not available'),
+        showingNear: text('Line above the results', 'Keep {place}: it is replaced by the suburb or "your location".'),
+        yourLocation: text('Words for the visitor\'s own location'),
+        away: text('Distance on each card', 'Keep {distance}: it is replaced by the distance, such as "4.2 km".'),
+        anywhereHeading: text('Heading above services available anywhere'),
+        anywhereLead: text('Line under that heading'),
+        showMap: text('"Show map" button'),
+        hideMap: text('"Hide map" button'),
+        mapApprox: text('Map note for a suburb-centre position'),
+        mapCard: text('Map link to the service card'),
+        credit: prose('Data credit', 'Credit for the suburb list and map data, required by their licences.'),
+      })
+      .meta({ title: 'Near search and map' }),
     cards: z
       .strictObject({
         srHeading: text('Hidden heading for screen readers'),
