@@ -134,3 +134,15 @@ categoryPages:
       description: '{count} community health centres, hospitals, neighbourhood centres and general support services across Western Sydney.'
     heading: Health and community services
     lead: '{count} community health centres, hospitals, neighbourhood centres and general support services.'
+areaNav:
+  label: Browse by area
+areaPages:
+  - slug: fairfield
+    lga: Fairfield
+    suburbs: [Abbotsbury, Bonnyrigg, Bonnyrigg Heights, Bossley Park, Cabramatta, Cabramatta West, Canley Heights, Canley Vale, Carramar, Cecil Park, Edensor Park, Fairfield, Fairfield East, Fairfield Heights, Fairfield West, Greenfield Park, Horsley Park, Lansvale, Mount Pritchard, Old Guildford, Prairiewood, Smithfield, St Johns Park, Villawood, Wakeley, Wetherill Park, Yennora]
+    linkText: Fairfield
+    seo:
+      title: Free Community Services in Fairfield NSW | Oakdene
+      description: '{count} community services with an office in Fairfield City: counselling, family and child health, housing, legal, migrant and multicultural support.'
+    heading: Community services in Fairfield
+    lead: '{count} support services with an office in Fairfield City, from Cabramatta and Carramar to Wetherill Park and Bonnyrigg. Phone and online services that cover everyone are in the full directory.'

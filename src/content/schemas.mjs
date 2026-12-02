@@ -1553,6 +1553,42 @@ export const serviceDirectoryLayout = z
       )
       .min(1)
       .meta({ title: 'Category pages', cms: { summary: '{{fields.heading}}' } }),
+    // Directory area pages (/service-directory/<slug>/), one per council area with at least 10 services.
+    areaNav: z
+      .strictObject({
+        label: text('Heading above the area links'),
+      })
+      .meta({ title: 'Area links' }),
+    areaPages: z
+      .array(
+        z
+          .strictObject({
+            slug: z
+              .string()
+              .regex(/^[a-z][a-z0-9-]*$/)
+              .meta({ title: 'Address', description: 'The page is /service-directory/<slug>/.', cms: { hidden: true } }),
+            lga: z
+              .string()
+              .min(1)
+              .meta({ title: 'Council area', description: 'As the directory sync names it.', cms: { hidden: true } }),
+            suburbs: z
+              .array(z.string().min(1))
+              .min(1)
+              .meta({ title: 'Suburbs', description: 'Every suburb in the council area.', cms: { hidden: true } }),
+            linkText: text('Link text', 'Shown in the area links.'),
+            seo: z
+              .strictObject({
+                title: text('Page title', 'Shown in the browser tab and as the search result heading.'),
+                description: longText('Search description', 'Keep {count}: it is replaced by the number of services.'),
+              })
+              .meta({ title: 'Search and sharing' }),
+            heading: heading('Page heading'),
+            lead: longText('Line under the heading', 'Keep {count}: it is replaced by the number of services.'),
+          })
+          .meta({ title: 'Area page' }),
+      )
+      .min(1)
+      .meta({ title: 'Area pages', cms: { summary: '{{fields.heading}}' } }),
   })
   .meta({ title: 'Service Directory page' });
 

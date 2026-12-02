@@ -7083,6 +7083,57 @@ collections:
             allow_add: false
             allow_remove: false
             allow_reorder: false
+          - name: areaNav
+            label: Area links
+            widget: object
+            fields:
+              - name: label
+                label: Heading above the area links
+                widget: string
+          - name: areaPages
+            label: Area pages
+            widget: list
+            summary: "{{fields.heading}}"
+            label_singular: Area page
+            fields:
+              - name: slug
+                label: Address
+                hint: The page is /service-directory/<slug>/.
+                widget: hidden
+              - name: lga
+                label: Council area
+                hint: As the directory sync names it.
+                widget: hidden
+              - name: suburbs
+                label: Suburbs
+                hint: Every suburb in the council area.
+                widget: hidden
+              - name: linkText
+                label: Link text
+                hint: Shown in the area links.
+                widget: string
+              - name: seo
+                label: Search and sharing
+                widget: object
+                fields:
+                  - name: title
+                    label: Page title
+                    hint: Shown in the browser tab and as the search result heading.
+                    widget: string
+                  - name: description
+                    label: Search description
+                    hint: "Keep {count}: it is replaced by the number of services."
+                    widget: text
+              - name: heading
+                label: Page heading
+                widget: string
+              - name: lead
+                label: Line under the heading
+                hint: "Keep {count}: it is replaced by the number of services."
+                widget: text
+            allow_add: false
+            allow_remove: false
+            allow_reorder: false
       - name: about
         label: About
         file: src/content/pages/about.yaml
