@@ -3,7 +3,7 @@
     "version": "v6",
     "lastVerified": "2026-12-02",
     "generatedAt": "2026-12-02",
-    "totalServices": 748,
+    "totalServices": 767,
     "source": "HubEasy service directory, synced automatically",
     "description": "ABN + ACNC links + complete socials",
     "notes": [
@@ -54,7 +54,7 @@
         "Multicultural",
         "Community hub"
       ],
-      "count": 244
+      "count": 245
     },
     {
       "name": "Mental Health & AOD",
@@ -98,7 +98,7 @@
         "Child development",
         "Community Services"
       ],
-      "count": 114
+      "count": 115
     },
     {
       "name": "Legal & Justice",
@@ -125,7 +125,7 @@
         "Social housing",
         "Youth homelessness"
       ],
-      "count": 41
+      "count": 44
     },
     {
       "name": "Migrant & Multicultural",
@@ -158,7 +158,7 @@
         "Mental Health",
         "Aboriginal community services"
       ],
-      "count": 17
+      "count": 18
     },
     {
       "name": "Other Support",
@@ -177,19 +177,19 @@
         "Food",
         "Food and emergency relief"
       ],
-      "count": 29
+      "count": 42
     }
   ],
   "coverageTiers": [
     {
       "name": "Local",
       "definition": "Single LGA in/near Western Sydney",
-      "count": 421
+      "count": 438
     },
     {
       "name": "Regional",
       "definition": "Multi-LGA region (e.g. Western Sydney, SW Sydney)",
-      "count": 107
+      "count": 109
     },
     {
       "name": "Statewide",
@@ -305,7 +305,7 @@
     {
       "name": "Fairfield",
       "description": "South-Western Sydney",
-      "count": 47
+      "count": 49
     },
     {
       "name": "Multi-LGA (Blacktown + Cumberland)",
@@ -330,7 +330,7 @@
     {
       "name": "Campbelltown",
       "description": "Macarthur region",
-      "count": 61
+      "count": 69
     },
     {
       "name": "Multi-LGA (Parramatta + Cumberland)",
@@ -359,7 +359,7 @@
     },
     {
       "name": "Liverpool",
-      "count": 54
+      "count": 63
     },
     {
       "name": "South Western Sydney",
@@ -1332,6 +1332,41 @@
       }
     },
     {
+      "serviceName": "All Saints Liverpool Community Lunch",
+      "organisation": "All Saints Catholic Parish Liverpool",
+      "logo": null,
+      "logoDark": false,
+      "category": "Community Support",
+      "categoryGroup": "Other Support",
+      "serviceType": "Free meals",
+      "description": "Free sit-down lunch every Tuesday and Friday, 11.30am to 1pm. No referral needed. Call the parish office to check hours over the Christmas holidays.",
+      "contact": {
+        "phone": "02 9753 6500",
+        "email": null,
+        "website": null
+      },
+      "social": {},
+      "location": {
+        "suburb": "Liverpool",
+        "lga": "Liverpool",
+        "coverage": "Local"
+      },
+      "identifiers": {
+        "abn": null,
+        "acncLink": null
+      },
+      "flags": {
+        "aod": false,
+        "legal": false
+      },
+      "listedIn": null,
+      "geo": {
+        "lat": -33.91891,
+        "lng": 150.92562,
+        "approx": false
+      }
+    },
+    {
       "serviceName": "AMES Australia - Blacktown",
       "organisation": "AMES Australia",
       "logo": "https://oakdene.hubeasy.com.au/org-logos/ames-australia.svg",
@@ -1438,6 +1473,166 @@
       "geo": {
         "lat": -33.76598,
         "lng": 150.81492,
+        "approx": false
+      }
+    },
+    {
+      "serviceName": "Anglicare Community Pantry - Liverpool",
+      "organisation": "Anglicare",
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/anglicare.svg",
+      "logoDark": false,
+      "category": "Community Support",
+      "categoryGroup": "Other Support",
+      "serviceType": "Low-cost food",
+      "description": "Low-cost groceries. The Liverpool op shop pantry, 60 Moore Street, is open Monday to Friday 9.30am to 5pm and Saturday 10am to 4pm, with no appointment ($15 a bag of pantry staples, limit two). Mobile pantries with fresh food from $5 visit Liverpool South Anglican Church, 152 Graham Avenue, Lurnea (fortnightly, 1pm to 2pm; call 02 9601 5526 for the week), and Moorebank Hammondville Anglican Church, 79 Nuwarra Road, Moorebank (fortnightly Tuesday morning; call 02 9602 8836). Bring a Pension, Health Care or Immigration card to the mobile pantries.",
+      "contact": {
+        "phone": "0456 956 993",
+        "email": null,
+        "website": "https://www.anglicare.org.au/"
+      },
+      "social": {
+        "facebook": "https://www.facebook.com/ANGLICARESydney",
+        "instagram": "http://instagram.com/anglicaresydney/",
+        "linkedin": "https://www.linkedin.com/company/anglicare-sydney",
+        "youtube": "https://www.youtube.com/user/ANGLICARESydney"
+      },
+      "location": {
+        "suburb": "Liverpool",
+        "lga": "Liverpool",
+        "coverage": "Local"
+      },
+      "identifiers": {
+        "abn": "95 834 198 262",
+        "acncLink": "https://www.acnc.gov.au/charity?search_text=95834198262"
+      },
+      "flags": {
+        "aod": false,
+        "legal": false
+      },
+      "listedIn": null,
+      "geo": {
+        "lat": -33.92106,
+        "lng": 150.91108,
+        "approx": false
+      }
+    },
+    {
+      "serviceName": "Anglicare Emergency Relief - Liverpool",
+      "organisation": "Anglicare",
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/anglicare.svg",
+      "logoDark": false,
+      "category": "Community Support",
+      "categoryGroup": "Other Support",
+      "serviceType": "Emergency relief",
+      "description": "Free emergency food parcels and help with bills for people in crisis. Call first for a phone assessment and to book a pickup time; no walk-ins. Monday to Friday, 9am to 4pm.",
+      "contact": {
+        "phone": "02 8624 8600",
+        "email": null,
+        "website": "https://www.anglicare.org.au/"
+      },
+      "social": {
+        "facebook": "https://www.facebook.com/ANGLICARESydney",
+        "instagram": "http://instagram.com/anglicaresydney/",
+        "linkedin": "https://www.linkedin.com/company/anglicare-sydney",
+        "youtube": "https://www.youtube.com/user/ANGLICARESydney"
+      },
+      "location": {
+        "suburb": "Liverpool",
+        "lga": "Liverpool",
+        "coverage": "Local"
+      },
+      "identifiers": {
+        "abn": "95 834 198 262",
+        "acncLink": "https://www.acnc.gov.au/charity?search_text=95834198262"
+      },
+      "flags": {
+        "aod": false,
+        "legal": false
+      },
+      "listedIn": null,
+      "geo": {
+        "lat": -33.91634,
+        "lng": 150.92327,
+        "approx": false
+      }
+    },
+    {
+      "serviceName": "Anglicare Financial Counselling - Campbelltown",
+      "organisation": "Anglicare",
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/anglicare.svg",
+      "logoDark": false,
+      "category": "Information & Counselling / Financial & Gambling Management & Budgeting",
+      "categoryGroup": "Other Support",
+      "serviceType": "Community service",
+      "description": "Free, confidential financial counselling: help with debts, bills, budgeting and talking to creditors. Face to face by appointment, Monday to Friday. Book on 1300 111 278.",
+      "contact": {
+        "phone": "1300 111 278",
+        "email": null,
+        "website": "https://www.anglicare.org.au/"
+      },
+      "social": {
+        "facebook": "https://www.facebook.com/ANGLICARESydney",
+        "instagram": "http://instagram.com/anglicaresydney/",
+        "linkedin": "https://www.linkedin.com/company/anglicare-sydney",
+        "youtube": "https://www.youtube.com/user/ANGLICARESydney"
+      },
+      "location": {
+        "suburb": "Campbelltown",
+        "lga": "Campbelltown",
+        "coverage": "Local"
+      },
+      "identifiers": {
+        "abn": "95 834 198 262",
+        "acncLink": "https://www.acnc.gov.au/charity?search_text=95834198262"
+      },
+      "flags": {
+        "aod": false,
+        "legal": false
+      },
+      "listedIn": null,
+      "geo": {
+        "lat": -34.0693,
+        "lng": 150.812,
+        "approx": true
+      }
+    },
+    {
+      "serviceName": "Anglicare Financial Counselling - Liverpool",
+      "organisation": "Anglicare",
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/anglicare.svg",
+      "logoDark": false,
+      "category": "Information & Counselling / Financial & Gambling Management & Budgeting",
+      "categoryGroup": "Other Support",
+      "serviceType": "Community service",
+      "description": "Free, confidential financial counselling: help with debts, bills, budgeting and talking to creditors. Face to face by appointment, Monday to Friday. Book on 1300 111 278.",
+      "contact": {
+        "phone": "1300 111 278",
+        "email": null,
+        "website": "https://www.anglicare.org.au/"
+      },
+      "social": {
+        "facebook": "https://www.facebook.com/ANGLICARESydney",
+        "instagram": "http://instagram.com/anglicaresydney/",
+        "linkedin": "https://www.linkedin.com/company/anglicare-sydney",
+        "youtube": "https://www.youtube.com/user/ANGLICARESydney"
+      },
+      "location": {
+        "suburb": "Liverpool",
+        "lga": "Liverpool",
+        "coverage": "Local"
+      },
+      "identifiers": {
+        "abn": "95 834 198 262",
+        "acncLink": "https://www.acnc.gov.au/charity?search_text=95834198262"
+      },
+      "flags": {
+        "aod": false,
+        "legal": false
+      },
+      "listedIn": null,
+      "geo": {
+        "lat": -33.91634,
+        "lng": 150.92327,
         "approx": false
       }
     },
@@ -5159,6 +5354,86 @@
       }
     },
     {
+      "serviceName": "CatholicCare Financial Counselling - Fairfield",
+      "organisation": "CatholicCare Sydney",
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/catholiccare-sydney.svg",
+      "logoDark": false,
+      "category": "Information & Counselling / Financial & Gambling Management & Budgeting",
+      "categoryGroup": "Other Support",
+      "serviceType": "Community service",
+      "description": "Free, confidential financial counselling from CatholicCare: help with debts, bills, budgeting and talking to creditors. Face to face in Fairfield by appointment. Book on 13 18 19.",
+      "contact": {
+        "phone": "13 18 19",
+        "email": null,
+        "website": "https://www.catholiccare.org/"
+      },
+      "social": {
+        "facebook": "https://www.facebook.com/CatholicCareSydney",
+        "instagram": "https://www.instagram.com/catholiccaresydney/",
+        "linkedin": "https://www.linkedin.com/company/catholiccare-sydney",
+        "youtube": "https://www.youtube.com/user/catholiccaresydney"
+      },
+      "location": {
+        "suburb": "Fairfield",
+        "lga": "Fairfield",
+        "coverage": "Local"
+      },
+      "identifiers": {
+        "abn": "38 841 427 747",
+        "acncLink": "https://www.acnc.gov.au/charity?search_text=38841427747"
+      },
+      "flags": {
+        "aod": false,
+        "legal": false
+      },
+      "listedIn": null,
+      "geo": {
+        "lat": -33.8709,
+        "lng": 150.952,
+        "approx": true
+      }
+    },
+    {
+      "serviceName": "CatholicCare Financial Counselling - Liverpool",
+      "organisation": "CatholicCare Sydney",
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/catholiccare-sydney.svg",
+      "logoDark": false,
+      "category": "Information & Counselling / Financial & Gambling Management & Budgeting",
+      "categoryGroup": "Other Support",
+      "serviceType": "Community service",
+      "description": "Free, confidential financial counselling from CatholicCare: help with debts, bills, budgeting and talking to creditors. Face to face in Liverpool by appointment. Book on 13 18 19.",
+      "contact": {
+        "phone": "13 18 19",
+        "email": null,
+        "website": "https://www.catholiccare.org/"
+      },
+      "social": {
+        "facebook": "https://www.facebook.com/CatholicCareSydney",
+        "instagram": "https://www.instagram.com/catholiccaresydney/",
+        "linkedin": "https://www.linkedin.com/company/catholiccare-sydney",
+        "youtube": "https://www.youtube.com/user/catholiccaresydney"
+      },
+      "location": {
+        "suburb": "Liverpool",
+        "lga": "Liverpool",
+        "coverage": "Local"
+      },
+      "identifiers": {
+        "abn": "38 841 427 747",
+        "acncLink": "https://www.acnc.gov.au/charity?search_text=38841427747"
+      },
+      "flags": {
+        "aod": false,
+        "legal": false
+      },
+      "listedIn": null,
+      "geo": {
+        "lat": -33.9238,
+        "lng": 150.9195,
+        "approx": true
+      }
+    },
+    {
       "serviceName": "CatholicCare Sydney - Family Recovery (Alcohol & Other Drugs)",
       "organisation": "CatholicCare Sydney",
       "logo": "https://oakdene.hubeasy.com.au/org-logos/catholiccare-sydney.svg",
@@ -7180,6 +7455,42 @@
         "lng": 150.8842,
         "approx": false
       }
+    },
+    {
+      "serviceName": "CORE Domestic Violence Project - Fairfield",
+      "organisation": "CORE Community Services Limited",
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/core-community-services-limited.svg",
+      "logoDark": false,
+      "category": "Domestic & Family Violence",
+      "categoryGroup": "Family, Children & DV",
+      "serviceType": "Domestic and family violence support",
+      "description": "Case management and support for people experiencing domestic and family violence in the Fairfield area, including people from culturally diverse communities, plus community education about domestic violence. Self-referral is accepted. In an emergency call 000, or the NSW Domestic Violence Line on 1800 65 64 63 (24 hours).",
+      "contact": {
+        "phone": "02 8582 4200",
+        "email": null,
+        "website": "https://www.core.org.au/"
+      },
+      "social": {
+        "facebook": "https://www.facebook.com/corecsorgau",
+        "instagram": "https://www.instagram.com/corecsorgau",
+        "linkedin": "https://www.linkedin.com/company/core-community-services/",
+        "youtube": "https://www.youtube.com/channel/UCCIurcPnxvrmi5qCd6bCxuw"
+      },
+      "location": {
+        "suburb": null,
+        "lga": "Fairfield",
+        "coverage": "Local"
+      },
+      "identifiers": {
+        "abn": "14 381 178 268",
+        "acncLink": "https://www.acnc.gov.au/charity?search_text=14381178268"
+      },
+      "flags": {
+        "aod": false,
+        "legal": false
+      },
+      "listedIn": null,
+      "geo": null
     },
     {
       "serviceName": "CORE Youth Services and Youth Refuge",
@@ -10564,6 +10875,41 @@
       }
     },
     {
+      "serviceName": "Haven Church of Christ Community Lunch",
+      "organisation": "Haven Church of Christ",
+      "logo": null,
+      "logoDark": false,
+      "category": "Community Support",
+      "categoryGroup": "Other Support",
+      "serviceType": "Free meals",
+      "description": "Free community lunch every Tuesday, 11.30am to 12.30pm. A low-cost community pantry and op shop are open Tuesday and Thursday, 9am to 1pm (pantry bags about $20 to $35, EFTPOS available). Hours may change in school holidays.",
+      "contact": {
+        "phone": "02 4625 7981",
+        "email": null,
+        "website": null
+      },
+      "social": {},
+      "location": {
+        "suburb": "Ambarvale",
+        "lga": "Campbelltown",
+        "coverage": "Local"
+      },
+      "identifiers": {
+        "abn": null,
+        "acncLink": null
+      },
+      "flags": {
+        "aod": false,
+        "legal": false
+      },
+      "listedIn": null,
+      "geo": {
+        "lat": -34.08703,
+        "lng": 150.79992,
+        "approx": false
+      }
+    },
+    {
       "serviceName": "Hayat Line",
       "organisation": "Mission of Hope",
       "logo": "https://oakdene.hubeasy.com.au/org-logos/mission-of-hope.png",
@@ -11267,6 +11613,41 @@
       },
       "listedIn": null,
       "geo": null
+    },
+    {
+      "serviceName": "Heaven on Earth Free Meals (Liverpool)",
+      "organisation": "Heaven on Earth",
+      "logo": null,
+      "logoDark": false,
+      "category": "Community Support",
+      "categoryGroup": "Other Support",
+      "serviceType": "Free meals",
+      "description": "Free takeaway evening meal every Monday, 6pm to 7pm, at Pioneers Memorial Park on Macquarie Street, opposite Westfield Liverpool. An Orange Sky laundry and shower van sometimes attends; call ahead to check. No referral needed.",
+      "contact": {
+        "phone": "0414 447 883",
+        "email": null,
+        "website": null
+      },
+      "social": {},
+      "location": {
+        "suburb": "Liverpool",
+        "lga": "Liverpool",
+        "coverage": "Local"
+      },
+      "identifiers": {
+        "abn": null,
+        "acncLink": null
+      },
+      "flags": {
+        "aod": false,
+        "legal": false
+      },
+      "listedIn": null,
+      "geo": {
+        "lat": -33.9238,
+        "lng": 150.9195,
+        "approx": true
+      }
     },
     {
       "serviceName": "Hello Sunday Morning - Daybreak",
@@ -13102,6 +13483,43 @@
       }
     },
     {
+      "serviceName": "Koori Community Kitchen",
+      "organisation": "Tharawal Aboriginal Corporation",
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/tharawal-aboriginal-corporation.jpg",
+      "logoDark": false,
+      "category": "Aboriginal & Torres Strait Islander",
+      "categoryGroup": "Aboriginal Services",
+      "serviceType": "Free meals",
+      "description": "A free cook-and-share community lunch for Aboriginal and Torres Strait Islander people and their families, often using produce from the Koori Community Garden, with leftovers to take home. Mondays, 10.30am to 1.30pm, during school terms only.",
+      "contact": {
+        "phone": "02 4624 9430",
+        "email": null,
+        "website": "https://tacams.com.au/"
+      },
+      "social": {
+        "facebook": "https://www.facebook.com/TharawalAMS/"
+      },
+      "location": {
+        "suburb": "Airds",
+        "lga": "Campbelltown",
+        "coverage": "Local"
+      },
+      "identifiers": {
+        "abn": "34 539 456 306",
+        "acncLink": "https://www.acnc.gov.au/charity?search_text=34539456306"
+      },
+      "flags": {
+        "aod": false,
+        "legal": false
+      },
+      "listedIn": null,
+      "geo": {
+        "lat": -34.08617,
+        "lng": 150.82892,
+        "approx": false
+      }
+    },
+    {
       "serviceName": "KYDS Youth Counselling",
       "organisation": "KYDS Youth Development Service Limited",
       "logo": "https://oakdene.hubeasy.com.au/org-logos/kyds-youth-development-service-limited.png",
@@ -14117,6 +14535,43 @@
       }
     },
     {
+      "serviceName": "Liverpool Men's Centre",
+      "organisation": "St Vincent de Paul Society",
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/st-vincent-de-paul-society.jpg",
+      "logoDark": false,
+      "category": "Housing / Homelessness",
+      "categoryGroup": "Housing & Homelessness",
+      "serviceType": "Crisis accommodation",
+      "description": "Crisis accommodation and support for men who are homeless in the Liverpool area, with help to move into longer-term housing. Call to check for a bed, or call Link2home on 1800 152 152 (24 hours).",
+      "contact": {
+        "phone": "02 9822 4903",
+        "email": null,
+        "website": "https://www.vinnies.org.au/"
+      },
+      "social": {
+        "facebook": "https://www.facebook.com/VinniesNSW",
+        "instagram": "https://www.instagram.com/vinniesnsw/",
+        "linkedin": "https://www.linkedin.com/company/vinniesnsw/",
+        "x": "https://twitter.com/VinniesNSW",
+        "youtube": "https://www.youtube.com/channel/UCmtFWDjJb_L9P9h9xx3Uerg"
+      },
+      "location": {
+        "suburb": null,
+        "lga": "Liverpool",
+        "coverage": "Local"
+      },
+      "identifiers": {
+        "abn": "91 161 127 340",
+        "acncLink": "https://www.acnc.gov.au/charity?search_text=91161127340"
+      },
+      "flags": {
+        "aod": false,
+        "legal": false
+      },
+      "listedIn": null,
+      "geo": null
+    },
+    {
       "serviceName": "Liverpool Neighbourhood Connections",
       "organisation": "Liverpool Neighbourhood Connections",
       "logo": "https://oakdene.hubeasy.com.au/org-logos/liverpool-neighbourhood-connections.png",
@@ -14418,6 +14873,41 @@
       }
     },
     {
+      "serviceName": "Loaves and Fishes (Campbelltown Uniting Church)",
+      "organisation": "Campbelltown Uniting Church",
+      "logo": null,
+      "logoDark": false,
+      "category": "Community Support",
+      "categoryGroup": "Other Support",
+      "serviceType": "Free meals",
+      "description": "Free lunch every Wednesday, 11am to about 12.30pm, with tea and coffee from 9am, laundry from 9am to 12.30pm, and a chilled meal to take home for the next day. No referral needed.",
+      "contact": {
+        "phone": "02 4625 0783",
+        "email": null,
+        "website": null
+      },
+      "social": {},
+      "location": {
+        "suburb": "Campbelltown",
+        "lga": "Campbelltown",
+        "coverage": "Local"
+      },
+      "identifiers": {
+        "abn": null,
+        "acncLink": null
+      },
+      "flags": {
+        "aod": false,
+        "legal": false
+      },
+      "listedIn": null,
+      "geo": {
+        "lat": -34.0693,
+        "lng": 150.812,
+        "approx": true
+      }
+    },
+    {
       "serviceName": "Local Area Coordination (LAC) - Campbelltown",
       "organisation": "Settlement Services International",
       "logo": "https://oakdene.hubeasy.com.au/org-logos/settlement-services-international.png",
@@ -14455,6 +14945,46 @@
       "geo": {
         "lat": -34.06627,
         "lng": 150.81514,
+        "approx": false
+      }
+    },
+    {
+      "serviceName": "Macarthur Accommodation and Access Program (MAAP)",
+      "organisation": "NEAMI",
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/neami.png",
+      "logoDark": false,
+      "category": "Housing / Homelessness",
+      "categoryGroup": "Housing & Homelessness",
+      "serviceType": "Housing / Homelessness Support",
+      "description": "Free housing support for single men and couples without children, aged 18 and over, in the Macarthur region who are homeless or at risk of losing their home. Help with short-term housing, finding stable housing and keeping a tenancy, with links to health, mental health, alcohol and other drug, and Aboriginal services. Self-referral or referral by another service, by phone, email or in person. Monday to Friday, 8.30am to 5pm. After hours, call Link2home on 1800 152 152.",
+      "contact": {
+        "phone": "02 4625 2966",
+        "email": "referrals.maap@neaminational.org.au",
+        "website": "https://www.neaminational.org.au/"
+      },
+      "social": {
+        "facebook": "https://www.facebook.com/NeamiNational",
+        "instagram": "https://www.instagram.com/neami_national/",
+        "linkedin": "https://www.linkedin.com/company/neami",
+        "youtube": "https://www.youtube.com/user/neaminational"
+      },
+      "location": {
+        "suburb": "Campbelltown",
+        "lga": "Campbelltown",
+        "coverage": "Regional"
+      },
+      "identifiers": {
+        "abn": "52 105 082 460",
+        "acncLink": "https://www.acnc.gov.au/charity?search_text=52105082460"
+      },
+      "flags": {
+        "aod": false,
+        "legal": false
+      },
+      "listedIn": null,
+      "geo": {
+        "lat": -34.06701,
+        "lng": 150.81377,
         "approx": false
       }
     },
@@ -15994,6 +16524,46 @@
       "geo": {
         "lat": -33.86791,
         "lng": 150.91457,
+        "approx": false
+      }
+    },
+    {
+      "serviceName": "Moneycare Financial Counselling - Liverpool",
+      "organisation": "Salvation Army",
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/salvation-army.svg",
+      "logoDark": false,
+      "category": "Information & Counselling / Financial & Gambling Management & Budgeting",
+      "categoryGroup": "Other Support",
+      "serviceType": "Community service",
+      "description": "Free, confidential financial counselling: help with debts, bills, budgeting and dealing with creditors. Face to face in Liverpool by appointment, or by phone or online chat. Book on 1800 722 363, Monday to Friday, 9am to 5pm. For urgent food or bill help, the Salvation Army welfare centre at the same address is on 02 9601 2813.",
+      "contact": {
+        "phone": "1800 722 363",
+        "email": null,
+        "website": "https://www.salvationarmy.org.au/moneycare/"
+      },
+      "social": {
+        "facebook": "https://www.facebook.com/SalvosAustralia/",
+        "instagram": "https://www.instagram.com/salvosaustralia/",
+        "linkedin": "https://www.linkedin.com/company/the-salvation-army-australia",
+        "youtube": "https://www.youtube.com/user/SalvArmyAUS"
+      },
+      "location": {
+        "suburb": "Liverpool",
+        "lga": "Liverpool",
+        "coverage": "Local"
+      },
+      "identifiers": {
+        "abn": null,
+        "acncLink": null
+      },
+      "flags": {
+        "aod": false,
+        "legal": false
+      },
+      "listedIn": null,
+      "geo": {
+        "lat": -33.92324,
+        "lng": 150.90349,
         "approx": false
       }
     },
@@ -22199,6 +22769,47 @@
       }
     },
     {
+      "serviceName": "SSI Health Support Navigation Service",
+      "organisation": "Settlement Services International",
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/settlement-services-international.png",
+      "logoDark": false,
+      "category": "Community Support",
+      "categoryGroup": "Health & Community",
+      "serviceType": "Health navigation",
+      "description": "Short-term help, for up to three months, to get health care for people in South Western Sydney who are homeless or at risk, and for refugees, people seeking asylum and other culturally diverse communities. Help to find a GP or specialist, apply for Medicare, and arrange interpreters and transport, plus help with gap fees and approved treatment costs. Liverpool office by appointment; also at 7 William Street, Fairfield, on Thursdays, 9am to 4.30pm.",
+      "contact": {
+        "phone": "1800 298 474",
+        "email": "clientservices@ssi.org.au",
+        "website": "https://www.ssi.org.au/"
+      },
+      "social": {
+        "facebook": "https://www.facebook.com/SSIcommunity",
+        "instagram": "https://www.instagram.com/ssi_news/",
+        "linkedin": "https://www.linkedin.com/company/settlement-services-international/",
+        "x": "https://twitter.com/SSI_tweets",
+        "youtube": "https://www.youtube.com/channel/UCBCUVJj8iiS2s14kn7_8TuA"
+      },
+      "location": {
+        "suburb": "Liverpool",
+        "lga": "Liverpool",
+        "coverage": "Regional"
+      },
+      "identifiers": {
+        "abn": "38 031 375 761",
+        "acncLink": "https://www.acnc.gov.au/charity?search_text=38031375761"
+      },
+      "flags": {
+        "aod": false,
+        "legal": false
+      },
+      "listedIn": null,
+      "geo": {
+        "lat": -33.92522,
+        "lng": 150.92583,
+        "approx": false
+      }
+    },
+    {
       "serviceName": "SSI Parramatta",
       "organisation": "Settlement Services International Limited",
       "logo": "https://oakdene.hubeasy.com.au/org-logos/settlement-services-international-limited.png",
@@ -24291,6 +24902,41 @@
       "geo": {
         "lat": -34.08731,
         "lng": 150.83253,
+        "approx": false
+      }
+    },
+    {
+      "serviceName": "Tharawal Housing Aboriginal Corporation",
+      "organisation": "Tharawal Housing Aboriginal Corporation",
+      "logo": null,
+      "logoDark": false,
+      "category": "Housing / Homelessness",
+      "categoryGroup": "Housing & Homelessness",
+      "serviceType": "Aboriginal community housing",
+      "description": "Social housing for Aboriginal and Torres Strait Islander people and families in the Campbelltown area, with support to keep a tenancy. Housing enquiries on 02 4624 9480, or through Tharawal's main line, 02 4628 4837, option 1.",
+      "contact": {
+        "phone": "02 4624 9480",
+        "email": "housing@tacams.com.au",
+        "website": "https://tacams.com.au/"
+      },
+      "social": {},
+      "location": {
+        "suburb": "Airds",
+        "lga": "Campbelltown",
+        "coverage": "Local"
+      },
+      "identifiers": {
+        "abn": null,
+        "acncLink": null
+      },
+      "flags": {
+        "aod": false,
+        "legal": false
+      },
+      "listedIn": null,
+      "geo": {
+        "lat": -34.08093,
+        "lng": 150.83362,
         "approx": false
       }
     },
@@ -26785,6 +27431,47 @@
       }
     },
     {
+      "serviceName": "Vinnies Vans Campbelltown",
+      "organisation": "St Vincent de Paul Society",
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/st-vincent-de-paul-society.jpg",
+      "logoDark": false,
+      "category": "Community Support",
+      "categoryGroup": "Other Support",
+      "serviceType": "Free meals",
+      "description": "Free meals from the Vinnies Van. Monday 11.30am at the Nagle Centre, 22 Iolanthe Street, Campbelltown. Tuesday 5pm to 5.30pm at Samaritan House, 3 Pritchard Road, Macquarie Fields (2nd, 3rd and 4th Tuesdays; on the 1st Tuesday the van is outside the Vinnies shop, 69 Saywell Road). Thursday 11.30am to 1.30pm at the Macarthur Gateway barbecue, 12 Browne Street, Campbelltown. Thursday 5pm to 5.30pm at The Junction Works, 6 Gould Road, Claymore. No referral needed.",
+      "contact": {
+        "phone": "0478 853 149",
+        "email": null,
+        "website": "https://www.vinnies.org.au/"
+      },
+      "social": {
+        "facebook": "https://www.facebook.com/VinniesNSW",
+        "instagram": "https://www.instagram.com/vinniesnsw/",
+        "linkedin": "https://www.linkedin.com/company/vinniesnsw/",
+        "x": "https://twitter.com/VinniesNSW",
+        "youtube": "https://www.youtube.com/channel/UCmtFWDjJb_L9P9h9xx3Uerg"
+      },
+      "location": {
+        "suburb": "Campbelltown",
+        "lga": "Campbelltown",
+        "coverage": "Local"
+      },
+      "identifiers": {
+        "abn": "91 161 127 340",
+        "acncLink": "https://www.acnc.gov.au/charity?search_text=91161127340"
+      },
+      "flags": {
+        "aod": false,
+        "legal": false
+      },
+      "listedIn": null,
+      "geo": {
+        "lat": -34.0693,
+        "lng": 150.812,
+        "approx": true
+      }
+    },
+    {
       "serviceName": "WalkSoccer (Wetherill Park)",
       "organisation": "Walking Football NSW",
       "logo": "https://oakdene.hubeasy.com.au/org-logos/walking-football-nsw.png",
@@ -27092,6 +27779,41 @@
       "geo": {
         "lat": -33.82273,
         "lng": 151.00932,
+        "approx": false
+      }
+    },
+    {
+      "serviceName": "We are Community (Airds)",
+      "organisation": "We are Community Inc.",
+      "logo": null,
+      "logoDark": false,
+      "category": "Community Support",
+      "categoryGroup": "Other Support",
+      "serviceType": "Free meals",
+      "description": "Free community meals: Saturday breakfast 8am to 9.30am, Monday dinner 4pm to 6.30pm, and a roast dinner on the first Sunday of the month, 4pm to 6pm. Hot meals delivered Monday to Friday, 6pm to 8pm, for people referred by a support service (call to register). A gold-coin community pantry runs Tuesday, Thursday and Saturday afternoons. Older listings give 0402 775 156.",
+      "contact": {
+        "phone": "0481 100 964",
+        "email": null,
+        "website": null
+      },
+      "social": {},
+      "location": {
+        "suburb": "Airds",
+        "lga": "Campbelltown",
+        "coverage": "Local"
+      },
+      "identifiers": {
+        "abn": null,
+        "acncLink": null
+      },
+      "flags": {
+        "aod": false,
+        "legal": false
+      },
+      "listedIn": null,
+      "geo": {
+        "lat": -34.08432,
+        "lng": 150.82865,
         "approx": false
       }
     },
