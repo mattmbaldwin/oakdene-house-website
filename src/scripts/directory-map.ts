@@ -20,6 +20,7 @@ export function createDirectoryMap(box: HTMLElement, words: { approx: string; ca
   const here = L.layerGroup().addTo(map);
   const style = getComputedStyle(document.documentElement);
   const teal = style.getPropertyValue('--color-primary').trim() || '#003E51';
+  const canHover = window.matchMedia('(hover: hover)').matches;
 
   function update(shown: HTMLElement[], origin: { lat: number; lng: number; label: string } | null, radiusKm: number) {
     // The box was hidden when the map was made; let Leaflet measure it before fitting anything.
@@ -33,19 +34,26 @@ export function createDirectoryMap(box: HTMLElement, words: { approx: string; ca
       const approx = card.dataset.approx === '1';
       const name = card.querySelector('.svc-card__name')?.textContent ?? '';
       const suburb = card.dataset.suburb ?? '';
-      L.circleMarker(at, { radius: 7, weight: 2, color: '#ffffff', fillColor: teal, fillOpacity: approx ? 0.55 : 0.95 })
+      const dot = L.circleMarker(at, { radius: 7, weight: 2, color: '#ffffff', fillColor: teal, fillOpacity: approx ? 0.55 : 0.95 })
         .bindPopup(
           `<strong>${esc(name)}</strong>${suburb ? `<br>${esc(suburb)}` : ''}` +
           `${approx ? `<br><em>${esc(words.approx)}</em>` : ''}<br><a href="#${card.id}">${esc(words.card)}</a>`
         )
         .addTo(dots);
+      // Name on hover, for mouse users only (a tap already opens the popup).
+      if (canHover) {
+        dot.bindTooltip(esc(name), { direction: 'top', offset: [0, -6] });
+        // Keep the name label out of the way while the popup (which shows the name too) is open.
+        dot.on('popupopen tooltipopen', () => { if (dot.isPopupOpen()) dot.closeTooltip(); });
+      }
       points.push(at);
     }
     if (origin) {
       const o: L.LatLngTuple = [origin.lat, origin.lng];
       L.circleMarker(o, { radius: 8, weight: 3, color: teal, fillColor: '#ffffff', fillOpacity: 1 }).bindTooltip(esc(origin.label)).addTo(here);
       if (radiusKm) {
-        const ring = L.circle(o, { radius: radiusKm * 1000, color: teal, weight: 1, fillOpacity: 0.05 }).addTo(here);
+        // Not interactive: the ring is drawn over the dots and would otherwise swallow their clicks.
+        const ring = L.circle(o, { radius: radiusKm * 1000, color: teal, weight: 1, fillOpacity: 0.05, interactive: false }).addTo(here);
         map.fitBounds(ring.getBounds(), { padding: [16, 16] });
       } else if (points.length) map.fitBounds(L.latLngBounds([o, ...points]), { padding: [24, 24], maxZoom: 13 });
       else map.setView(o, 12);
