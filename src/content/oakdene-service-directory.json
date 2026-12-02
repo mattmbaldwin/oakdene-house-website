@@ -3,7 +3,7 @@
     "version": "v6",
     "lastVerified": "2026-12-02",
     "generatedAt": "2026-12-02",
-    "totalServices": 716,
+    "totalServices": 748,
     "source": "HubEasy service directory, synced automatically",
     "description": "ABN + ACNC links + complete socials",
     "notes": [
@@ -51,9 +51,10 @@
         "Children & Families",
         "Disability Services / Disability Employment & Training Services",
         "Sport / Field Team Sports",
-        "Multicultural"
+        "Multicultural",
+        "Community hub"
       ],
-      "count": 242
+      "count": 244
     },
     {
       "name": "Mental Health & AOD",
@@ -70,7 +71,7 @@
         "Men's Services",
         "Public health service"
       ],
-      "count": 208
+      "count": 209
     },
     {
       "name": "Family, Children & DV",
@@ -97,7 +98,7 @@
         "Child development",
         "Community Services"
       ],
-      "count": 108
+      "count": 114
     },
     {
       "name": "Legal & Justice",
@@ -105,9 +106,11 @@
         "Health / Community Service",
         "Legal / Justice",
         "Domestic & Family Violence",
-        "Youth Services / General Youth Services"
+        "Youth Services / General Youth Services",
+        "Courts",
+        "Legal"
       ],
-      "count": 32
+      "count": 34
     },
     {
       "name": "Housing & Homelessness",
@@ -116,9 +119,13 @@
         "Housing / Homelessness",
         "Community Organisation",
         "Community Support",
-        "Mental Disorders"
+        "Mental Disorders",
+        "Homelessness",
+        "Homelessness and domestic violence",
+        "Social housing",
+        "Youth homelessness"
       ],
-      "count": 26
+      "count": 41
     },
     {
       "name": "Migrant & Multicultural",
@@ -148,9 +155,10 @@
         "Community Organisation",
         "Drug & Alcohol",
         "Mental Disorders",
-        "Mental Health"
+        "Mental Health",
+        "Aboriginal community services"
       ],
-      "count": 15
+      "count": 17
     },
     {
       "name": "Other Support",
@@ -165,26 +173,28 @@
         "Community Services",
         "Information & Counselling / Financial & Gambling Management & Budgeting",
         "Mental Disorders",
-        "Neighbourhood Centre"
+        "Neighbourhood Centre",
+        "Food",
+        "Food and emergency relief"
       ],
-      "count": 25
+      "count": 29
     }
   ],
   "coverageTiers": [
     {
       "name": "Local",
       "definition": "Single LGA in/near Western Sydney",
-      "count": 407
+      "count": 421
     },
     {
       "name": "Regional",
       "definition": "Multi-LGA region (e.g. Western Sydney, SW Sydney)",
-      "count": 91
+      "count": 107
     },
     {
       "name": "Statewide",
       "definition": "NSW-wide service",
-      "count": 65
+      "count": 66
     },
     {
       "name": "National",
@@ -213,7 +223,7 @@
     },
     {
       "name": "South Western Sydney",
-      "count": 41
+      "count": 42
     },
     {
       "name": "Inner West",
@@ -295,7 +305,7 @@
     {
       "name": "Fairfield",
       "description": "South-Western Sydney",
-      "count": 43
+      "count": 47
     },
     {
       "name": "Multi-LGA (Blacktown + Cumberland)",
@@ -320,7 +330,7 @@
     {
       "name": "Campbelltown",
       "description": "Macarthur region",
-      "count": 52
+      "count": 61
     },
     {
       "name": "Multi-LGA (Parramatta + Cumberland)",
@@ -337,7 +347,7 @@
     },
     {
       "name": "NSW",
-      "count": 39
+      "count": 40
     },
     {
       "name": "Western Sydney",
@@ -349,11 +359,11 @@
     },
     {
       "name": "Liverpool",
-      "count": 37
+      "count": 54
     },
     {
       "name": "South Western Sydney",
-      "count": 13
+      "count": 14
     },
     {
       "name": "Burwood",
@@ -876,6 +886,41 @@
         "lat": -33.7671,
         "lng": 150.8182,
         "approx": true
+      }
+    },
+    {
+      "serviceName": "Aboriginal Housing Office - Services Our Way (South West Sydney)",
+      "organisation": "Aboriginal Housing Office",
+      "logo": null,
+      "logoDark": false,
+      "category": "Aboriginal & Torres Strait Islander",
+      "categoryGroup": "Aboriginal Services",
+      "serviceType": "Aboriginal family support",
+      "description": "Services Our Way: support for Aboriginal and Torres Strait Islander people and families, linking them with housing, health, education and other services. The Campbelltown-based team covers Camden, Campbelltown, Fairfield, Liverpool and Wollondilly.",
+      "contact": {
+        "phone": "1800 952 717",
+        "email": "sowenquiries@aho.nsw.gov.au",
+        "website": "https://aho.nsw.gov.au/sow/locations.html"
+      },
+      "social": {},
+      "location": {
+        "suburb": "Campbelltown",
+        "lga": "Campbelltown",
+        "coverage": "Regional"
+      },
+      "identifiers": {
+        "abn": null,
+        "acncLink": null
+      },
+      "flags": {
+        "aod": false,
+        "legal": false
+      },
+      "listedIn": null,
+      "geo": {
+        "lat": -34.06701,
+        "lng": 150.81377,
+        "approx": false
       }
     },
     {
@@ -2579,6 +2624,43 @@
       }
     },
     {
+      "serviceName": "BaptistCare Facing Up Men's Behaviour Change Program - Campbelltown",
+      "organisation": "BaptistCare",
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/baptistcare.svg",
+      "logoDark": true,
+      "category": "Men's Services",
+      "categoryGroup": "Family, Children & DV",
+      "serviceType": "Men's behaviour change program",
+      "description": "A 20-week group program (2-hour sessions) in Campbelltown and Penrith for men who want to stop using violent or controlling behaviour in their family relationships. Men can refer themselves or be referred; from a mobile, call 02 8713 4333. Fees apply; contact BaptistCare for details.",
+      "contact": {
+        "phone": "1300 275 227",
+        "email": null,
+        "website": "https://baptistcare.org.au/facing-up"
+      },
+      "social": {
+        "facebook": "https://www.facebook.com/BaptistCareAU",
+        "instagram": "https://www.instagram.com/baptistcare",
+        "linkedin": "https://www.linkedin.com/company/baptistcare",
+        "x": "http://twitter.com/baptistcarenswact",
+        "youtube": "https://www.youtube.com/@BaptistCareAUS"
+      },
+      "location": {
+        "suburb": null,
+        "lga": "Campbelltown",
+        "coverage": "Regional"
+      },
+      "identifiers": {
+        "abn": "90 000 049 525",
+        "acncLink": "https://www.acnc.gov.au/charity?search_text=90000049525"
+      },
+      "flags": {
+        "aod": false,
+        "legal": false
+      },
+      "listedIn": null,
+      "geo": null
+    },
+    {
       "serviceName": "BaptistCare HopeStreet NSW & ACT",
       "organisation": "BaptistCare",
       "logo": "https://oakdene.hubeasy.com.au/org-logos/baptistcare.svg",
@@ -3011,6 +3093,46 @@
       "geo": {
         "lat": -33.77369,
         "lng": 150.91336,
+        "approx": false
+      }
+    },
+    {
+      "serviceName": "Bill Crews Foundation Free Meals Liverpool and Miller",
+      "organisation": "The Rev. Bill Crews Foundation",
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/the-rev-bill-crews-foundation.svg",
+      "logoDark": true,
+      "category": "Food",
+      "categoryGroup": "Other Support",
+      "serviceType": "Free meals",
+      "description": "Free lunch served daily at Pirie Street, Liverpool, and daily at the Miller Hub, 16 Woodward Crescent, Miller (12pm to 1pm). Open to anyone who needs a meal.",
+      "contact": {
+        "phone": "02 8752 4600",
+        "email": "info@billcrews.org",
+        "website": "https://www.billcrews.org/free-meals-sydney"
+      },
+      "social": {
+        "facebook": "https://www.facebook.com/billcrewsfoundation/",
+        "instagram": "https://www.instagram.com/billcrewsfoundation/",
+        "linkedin": "https://www.linkedin.com/company/exodus-foundation_2",
+        "x": "https://twitter.com/billcrewsfdn"
+      },
+      "location": {
+        "suburb": "Liverpool",
+        "lga": "Liverpool",
+        "coverage": "Local"
+      },
+      "identifiers": {
+        "abn": "98 632 776 768",
+        "acncLink": "https://www.acnc.gov.au/charity?search_text=98632776768"
+      },
+      "flags": {
+        "aod": false,
+        "legal": false
+      },
+      "listedIn": null,
+      "geo": {
+        "lat": -33.92658,
+        "lng": 150.92354,
         "approx": false
       }
     },
@@ -3593,6 +3715,37 @@
       }
     },
     {
+      "serviceName": "Bonnie Support Services",
+      "organisation": "Bonnie Support Services Ltd",
+      "logo": null,
+      "logoDark": false,
+      "category": "Homelessness and domestic violence",
+      "categoryGroup": "Housing & Homelessness",
+      "serviceType": "Women's refuge and outreach",
+      "description": "Supports women and children who are homeless or escaping domestic and family violence, with crisis and transitional accommodation, outreach, safety planning and help into rentals. Staff speak over 15 languages. 24/7 line: 1800 65 64 63.",
+      "contact": {
+        "phone": "02 9729 0939",
+        "email": null,
+        "website": "https://bonnie.org.au"
+      },
+      "social": {},
+      "location": {
+        "suburb": null,
+        "lga": "Liverpool",
+        "coverage": "Regional"
+      },
+      "identifiers": {
+        "abn": null,
+        "acncLink": null
+      },
+      "flags": {
+        "aod": false,
+        "legal": false
+      },
+      "listedIn": null,
+      "geo": null
+    },
+    {
       "serviceName": "Boronia Multicultural Services",
       "organisation": "Boronia Multicultural Services",
       "logo": null,
@@ -3937,6 +4090,46 @@
         "lat": -33.89636,
         "lng": 150.94333,
         "approx": false
+      }
+    },
+    {
+      "serviceName": "Cabramatta Immigrant Women's Health Centre (Well Women's Clinic)",
+      "organisation": "South Western Sydney Local Health District",
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/south-western-sydney-local-health-district.png",
+      "logoDark": true,
+      "category": "Women's health",
+      "categoryGroup": "Health & Community",
+      "serviceType": "Women's health",
+      "description": "Free well women's clinic in Cabramatta offering health checks, cervical screening (Pap tests), pelvic and breast examinations, counselling and health information, with a focus on migrant women and women facing disadvantage. Open to all women. Appointments are essential.",
+      "contact": {
+        "phone": "02 9726 1016",
+        "email": null,
+        "website": "https://www.swslhd.health.nsw.gov.au/CommunityHealth/womenHealth.html"
+      },
+      "social": {
+        "facebook": "https://www.facebook.com/SWSLHD",
+        "linkedin": "https://www.linkedin.com/company/1785587",
+        "x": "https://twitter.com/SWSLHD",
+        "youtube": "https://www.youtube.com/user/SWSHealth"
+      },
+      "location": {
+        "suburb": "Cabramatta",
+        "lga": "Fairfield",
+        "coverage": "Local"
+      },
+      "identifiers": {
+        "abn": "46 738 965 845",
+        "acncLink": null
+      },
+      "flags": {
+        "aod": false,
+        "legal": false
+      },
+      "listedIn": null,
+      "geo": {
+        "lat": -33.8954,
+        "lng": 150.9352,
+        "approx": true
       }
     },
     {
@@ -6317,6 +6510,46 @@
       }
     },
     {
+      "serviceName": "Community Living Supports (CLS) South Western Sydney",
+      "organisation": "NEAMI",
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/neami.png",
+      "logoDark": false,
+      "category": "Mental Health",
+      "categoryGroup": "Mental Health & AOD",
+      "serviceType": "Psychosocial support",
+      "description": "Support from Neami for people aged 16 and over with severe mental illness to live well in the community and keep their housing, in the Liverpool, Fairfield and Bankstown areas. HASI and Community Living Supports became a single program on 1 July 2026. Self-referral and referral by families and other services are accepted. Monday to Friday, 8.30am to 5pm.",
+      "contact": {
+        "phone": "02 9134 1280",
+        "email": "swscls@neaminational.org.au",
+        "website": "https://www.neaminational.org.au/services/neami-south-western-sydney/"
+      },
+      "social": {
+        "facebook": "https://www.facebook.com/NeamiNational",
+        "instagram": "https://www.instagram.com/neami_national/",
+        "linkedin": "https://www.linkedin.com/company/neami",
+        "youtube": "https://www.youtube.com/user/neaminational"
+      },
+      "location": {
+        "suburb": "Liverpool",
+        "lga": "Liverpool",
+        "coverage": "Regional"
+      },
+      "identifiers": {
+        "abn": "52 105 082 460",
+        "acncLink": "https://www.acnc.gov.au/charity?search_text=52105082460"
+      },
+      "flags": {
+        "aod": false,
+        "legal": false
+      },
+      "listedIn": null,
+      "geo": {
+        "lat": -33.92071,
+        "lng": 150.92797,
+        "approx": false
+      }
+    },
+    {
       "serviceName": "Community Mental Health Emergency Team",
       "organisation": "Community Mental Health Emergency Team",
       "logo": "https://oakdene.hubeasy.com.au/org-logos/community-mental-health-emergency-team.png",
@@ -6907,6 +7140,82 @@
         "lng": 150.952,
         "approx": true
       }
+    },
+    {
+      "serviceName": "CORE Community Services The Hub at Miller",
+      "organisation": "CORE Community Services Limited",
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/core-community-services-limited.svg",
+      "logoDark": false,
+      "category": "Community hub",
+      "categoryGroup": "Health & Community",
+      "serviceType": "Community centre and food relief",
+      "description": "Community hub offering food relief, a youth service, multilingual outreach, a Justice of the Peace and a needle exchange. Also hosts free lunches and tenancy advice outreach.",
+      "contact": {
+        "phone": "02 8582 4110",
+        "email": "strongfamilies@corecs.org.au",
+        "website": "https://corecs.org.au/department/the-hub-at-miller/"
+      },
+      "social": {
+        "facebook": "https://www.facebook.com/corecsorgau",
+        "instagram": "https://www.instagram.com/corecsorgau",
+        "linkedin": "https://www.linkedin.com/company/core-community-services/",
+        "youtube": "https://www.youtube.com/channel/UCCIurcPnxvrmi5qCd6bCxuw"
+      },
+      "location": {
+        "suburb": "Miller",
+        "lga": "Liverpool",
+        "coverage": "Local"
+      },
+      "identifiers": {
+        "abn": "14 381 178 268",
+        "acncLink": "https://www.acnc.gov.au/charity?search_text=14381178268"
+      },
+      "flags": {
+        "aod": false,
+        "legal": false
+      },
+      "listedIn": null,
+      "geo": {
+        "lat": -33.92029,
+        "lng": 150.8842,
+        "approx": false
+      }
+    },
+    {
+      "serviceName": "CORE Youth Services and Youth Refuge",
+      "organisation": "CORE Community Services Limited",
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/core-community-services-limited.svg",
+      "logoDark": false,
+      "category": "Youth homelessness",
+      "categoryGroup": "Housing & Homelessness",
+      "serviceType": "Youth refuge and case management",
+      "description": "Case management, crisis refuge and outreach for young people aged 12 to 25 who are homeless or at risk, including couch surfing. Also handles youth homelessness intake for Liverpool and Fairfield.",
+      "contact": {
+        "phone": "1800 074 922",
+        "email": "info@corecs.org.au",
+        "website": "https://corecs.org.au/youth-services/"
+      },
+      "social": {
+        "facebook": "https://www.facebook.com/corecsorgau",
+        "instagram": "https://www.instagram.com/corecsorgau",
+        "linkedin": "https://www.linkedin.com/company/core-community-services/",
+        "youtube": "https://www.youtube.com/channel/UCCIurcPnxvrmi5qCd6bCxuw"
+      },
+      "location": {
+        "suburb": null,
+        "lga": "Liverpool",
+        "coverage": "Regional"
+      },
+      "identifiers": {
+        "abn": "14 381 178 268",
+        "acncLink": "https://www.acnc.gov.au/charity?search_text=14381178268"
+      },
+      "flags": {
+        "aod": false,
+        "legal": false
+      },
+      "listedIn": null,
+      "geo": null
     },
     {
       "serviceName": "Cranebrook Community Health Centre",
@@ -9618,6 +9927,41 @@
       }
     },
     {
+      "serviceName": "Gandangara Local Aboriginal Land Council",
+      "organisation": "Gandangara Local Aboriginal Land Council",
+      "logo": null,
+      "logoDark": false,
+      "category": "Aboriginal community services",
+      "categoryGroup": "Aboriginal Services",
+      "serviceType": "Land council and community services",
+      "description": "Aboriginal community-controlled organisation offering cultural services, housing, community transport, employment and training, and links to its health service for First Nations people.",
+      "contact": {
+        "phone": "(02) 9602 5280",
+        "email": "reception@glalc.org.au",
+        "website": "https://www.gandangara.org.au/"
+      },
+      "social": {},
+      "location": {
+        "suburb": "Liverpool",
+        "lga": "Liverpool",
+        "coverage": "Local"
+      },
+      "identifiers": {
+        "abn": null,
+        "acncLink": null
+      },
+      "flags": {
+        "aod": false,
+        "legal": false
+      },
+      "listedIn": null,
+      "geo": {
+        "lat": -33.92106,
+        "lng": 150.91108,
+        "approx": false
+      }
+    },
+    {
       "serviceName": "Gidget Foundation",
       "organisation": "Gidget Foundation",
       "logo": "https://oakdene.hubeasy.com.au/org-logos/gidget-foundation.svg",
@@ -11104,6 +11448,43 @@
       }
     },
     {
+      "serviceName": "Homeless Youth Assistance Program (HYAP) - South Western Sydney",
+      "organisation": "Uniting",
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/uniting.svg",
+      "logoDark": false,
+      "category": "Housing / Homelessness",
+      "categoryGroup": "Housing & Homelessness",
+      "serviceType": "Youth homelessness service",
+      "description": "Short-term crisis accommodation and casework to help children aged 12 to 15 who are homeless, or at risk, return safely to family where possible. Covers Campbelltown, Camden, Wollondilly and Wingecarribee. Referral from agencies, family or the community.",
+      "contact": {
+        "phone": "1800 864 846",
+        "email": null,
+        "website": "https://www.nsw.gov.au/housing-and-construction/social-affordable/emergency-housing/find-a-specialist-homelessness-service"
+      },
+      "social": {
+        "facebook": "https://www.facebook.com/unitingnswact/",
+        "instagram": "https://www.instagram.com/weareuniting/",
+        "linkedin": "https://www.linkedin.com/company/uniting-nsw-act/",
+        "youtube": "https://www.youtube.com/UnitingCareNSWACT",
+        "tiktok": "https://www.tiktok.com/@weareuniting"
+      },
+      "location": {
+        "suburb": null,
+        "lga": "Campbelltown",
+        "coverage": "Regional"
+      },
+      "identifiers": {
+        "abn": "78 722 539 923",
+        "acncLink": "https://www.acnc.gov.au/charity?search_text=78722539923"
+      },
+      "flags": {
+        "aod": false,
+        "legal": false
+      },
+      "listedIn": null,
+      "geo": null
+    },
+    {
       "serviceName": "Homelessness Mental Health Team",
       "organisation": "Nepean Blue Mountains Local Health District",
       "logo": "https://oakdene.hubeasy.com.au/org-logos/nepean-blue-mountains-local-health-district.png",
@@ -11141,6 +11522,40 @@
       }
     },
     {
+      "serviceName": "Homelessness Response Service for People from Culturally Diverse Backgrounds - South Western Sydney",
+      "organisation": "The Women’s Housing Company",
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/the-womens-housing-company.svg",
+      "logoDark": false,
+      "category": "Housing / Homelessness",
+      "categoryGroup": "Housing & Homelessness",
+      "serviceType": "Housing / Homelessness Support",
+      "description": "Outreach case management, short-term accommodation and help into a new home, with interpreters, for families, women and children from culturally diverse communities who are homeless or at risk, including those affected by domestic violence. Covers Fairfield and Liverpool. Self-referral or referral by another service.",
+      "contact": {
+        "phone": "02 9602 9160",
+        "email": null,
+        "website": "https://www.womenshousingcompany.org.au"
+      },
+      "social": {
+        "facebook": "https://www.facebook.com/womenshousingcompany/",
+        "linkedin": "https://www.linkedin.com/company/women's-housing-company-ltd/"
+      },
+      "location": {
+        "suburb": null,
+        "lga": "Fairfield",
+        "coverage": "Regional"
+      },
+      "identifiers": {
+        "abn": "38 002 704 056",
+        "acncLink": "https://www.acnc.gov.au/charity?search_text=38002704056"
+      },
+      "flags": {
+        "aod": false,
+        "legal": false
+      },
+      "listedIn": null,
+      "geo": null
+    },
+    {
       "serviceName": "Homes NSW",
       "organisation": "Homes NSW",
       "logo": "https://oakdene.hubeasy.com.au/org-logos/homes-nsw.svg",
@@ -11173,6 +11588,111 @@
         "lat": -33.8178,
         "lng": 151.0035,
         "approx": true
+      }
+    },
+    {
+      "serviceName": "Homes NSW Campbelltown Office (DCJ Housing)",
+      "organisation": "Homes NSW",
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/homes-nsw.svg",
+      "logoDark": false,
+      "category": "Housing / Homelessness",
+      "categoryGroup": "Housing & Homelessness",
+      "serviceType": "Social housing office",
+      "description": "Local Homes NSW housing office for applying for social housing, temporary accommodation, Rent Choice and bond loans, and for public housing tenancy matters. Open Monday to Friday, 9am to 5pm. The Housing Contact Centre is on 1800 422 322.",
+      "contact": {
+        "phone": "02 4629 3222",
+        "email": null,
+        "website": "https://www.nsw.gov.au/housing-and-construction/social-affordable/find-your-nearest-housing-office"
+      },
+      "social": {},
+      "location": {
+        "suburb": "Campbelltown",
+        "lga": "Campbelltown",
+        "coverage": "Local"
+      },
+      "identifiers": {
+        "abn": null,
+        "acncLink": null
+      },
+      "flags": {
+        "aod": false,
+        "legal": false
+      },
+      "listedIn": null,
+      "geo": {
+        "lat": -34.06732,
+        "lng": 150.81455,
+        "approx": false
+      }
+    },
+    {
+      "serviceName": "Homes NSW Fairfield Office (DCJ Housing)",
+      "organisation": "Homes NSW",
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/homes-nsw.svg",
+      "logoDark": false,
+      "category": "Housing / Homelessness",
+      "categoryGroup": "Housing & Homelessness",
+      "serviceType": "Social housing office",
+      "description": "Local Homes NSW housing office for applying for social housing, temporary accommodation, Rent Choice and bond loans, and for public housing tenancy matters. Walk in or phone. Open Monday to Friday, 9am to 5pm. The Housing Contact Centre is on 1800 422 322.",
+      "contact": {
+        "phone": "02 9754 6800",
+        "email": null,
+        "website": "https://www.nsw.gov.au/housing-and-construction/social-affordable/find-your-nearest-housing-office"
+      },
+      "social": {},
+      "location": {
+        "suburb": "Fairfield",
+        "lga": "Fairfield",
+        "coverage": "Local"
+      },
+      "identifiers": {
+        "abn": null,
+        "acncLink": null
+      },
+      "flags": {
+        "aod": false,
+        "legal": false
+      },
+      "listedIn": null,
+      "geo": {
+        "lat": -33.86752,
+        "lng": 150.95676,
+        "approx": false
+      }
+    },
+    {
+      "serviceName": "Homes NSW Liverpool Office (DCJ Housing)",
+      "organisation": "Homes NSW",
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/homes-nsw.svg",
+      "logoDark": false,
+      "category": "Social housing",
+      "categoryGroup": "Housing & Homelessness",
+      "serviceType": "Housing office",
+      "description": "Government housing office for social housing applications, rent help, tenancy matters and emergency housing advice. Self-service kiosk and free wifi on site.",
+      "contact": {
+        "phone": "02 9821 6022",
+        "email": null,
+        "website": "https://www.nsw.gov.au/housing-and-construction/social-affordable/find-your-nearest-housing-office"
+      },
+      "social": {},
+      "location": {
+        "suburb": "Liverpool",
+        "lga": "Liverpool",
+        "coverage": "Local"
+      },
+      "identifiers": {
+        "abn": null,
+        "acncLink": null
+      },
+      "flags": {
+        "aod": false,
+        "legal": false
+      },
+      "listedIn": null,
+      "geo": {
+        "lat": -33.92522,
+        "lng": 150.92583,
+        "approx": false
       }
     },
     {
@@ -13487,6 +14007,41 @@
       }
     },
     {
+      "serviceName": "Liverpool Local Court",
+      "organisation": "Local Court of NSW",
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/local-court-of-nsw.svg",
+      "logoDark": false,
+      "category": "Courts",
+      "categoryGroup": "Legal & Justice",
+      "serviceType": "Local court registry",
+      "description": "The local court for the Liverpool area, dealing with criminal, civil and AVO matters. The registry can help with court dates, forms and general enquiries.",
+      "contact": {
+        "phone": "1300 679 272",
+        "email": null,
+        "website": "https://localcourt.nsw.gov.au/locations--lists-and-forms/cl-2/court-locations-l.html"
+      },
+      "social": {},
+      "location": {
+        "suburb": "Liverpool",
+        "lga": "Liverpool",
+        "coverage": "Local"
+      },
+      "identifiers": {
+        "abn": null,
+        "acncLink": null
+      },
+      "flags": {
+        "aod": false,
+        "legal": true
+      },
+      "listedIn": null,
+      "geo": {
+        "lat": -33.91891,
+        "lng": 150.92562,
+        "approx": false
+      }
+    },
+    {
       "serviceName": "Liverpool Medicare Mental Health Centre",
       "organisation": "NEAMI",
       "logo": "https://oakdene.hubeasy.com.au/org-logos/neami.png",
@@ -13679,6 +14234,41 @@
       }
     },
     {
+      "serviceName": "Liverpool Vinnies Van",
+      "organisation": "ST VINCENT DE PAUL SOCIETY NSW",
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/st-vincent-de-paul-society-nsw.webp",
+      "logoDark": true,
+      "category": "Food",
+      "categoryGroup": "Other Support",
+      "serviceType": "Mobile meals and outreach",
+      "description": "Night van with free meals, hot drinks, blankets, toiletries, company and referrals for people sleeping rough or doing it tough. Tue to Sat at Pioneers Memorial Park, Liverpool, then Edwin Wheeler Oval, Sadleir. Call 13 18 12 and choose option 5.",
+      "contact": {
+        "phone": "13 18 12",
+        "email": null,
+        "website": "https://vinnies.org.au/nsw/find-help/vinnies-vans"
+      },
+      "social": {},
+      "location": {
+        "suburb": "Liverpool",
+        "lga": "Liverpool",
+        "coverage": "Local"
+      },
+      "identifiers": {
+        "abn": null,
+        "acncLink": null
+      },
+      "flags": {
+        "aod": false,
+        "legal": false
+      },
+      "listedIn": null,
+      "geo": {
+        "lat": -33.9238,
+        "lng": 150.9195,
+        "approx": true
+      }
+    },
+    {
       "serviceName": "Liverpool Women's Health Centre",
       "organisation": "Liverpool Women's Health Centre",
       "logo": null,
@@ -13716,6 +14306,37 @@
         "lng": 150.92262,
         "approx": false
       }
+    },
+    {
+      "serviceName": "Liverpool Women's Shelter (Ellara House)",
+      "organisation": "Liverpool Women's Shelter",
+      "logo": null,
+      "logoDark": false,
+      "category": "Domestic & Family Violence",
+      "categoryGroup": "Family, Children & DV",
+      "serviceType": "Women's refuge",
+      "description": "Crisis accommodation for women and children, with trauma-informed support, safety planning and help into longer-term housing. Part of the Women's Community Shelters network, run by Liverpool Women's Shelter Incorporated. The address is confidential. Referrals by email, or through Link2home (1800 152 152).",
+      "contact": {
+        "phone": null,
+        "email": "referrals@liverpoolwomensshelter.org.au",
+        "website": "https://liverpoolwomensshelter.org.au"
+      },
+      "social": {},
+      "location": {
+        "suburb": null,
+        "lga": "Liverpool",
+        "coverage": "Local"
+      },
+      "identifiers": {
+        "abn": "13 829 542 824",
+        "acncLink": null
+      },
+      "flags": {
+        "aod": false,
+        "legal": false
+      },
+      "listedIn": null,
+      "geo": null
     },
     {
       "serviceName": "Liverpool/Fairfield Sexual Assault Service",
@@ -13877,6 +14498,45 @@
       }
     },
     {
+      "serviceName": "Macarthur Community Hub",
+      "organisation": "Campbelltown City Council",
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/campbelltown-city-council.png",
+      "logoDark": false,
+      "category": "Community Support",
+      "categoryGroup": "Housing & Homelessness",
+      "serviceType": "Drop-in hub",
+      "description": "A monthly drop-in where people, including people sleeping rough, can see several housing, health and support services in one place. First Thursday of each month, 10am to 12pm. No appointment needed.",
+      "contact": {
+        "phone": "02 4645 4000",
+        "email": null,
+        "website": "https://www.campbelltown.nsw.gov.au/Services-and-Facilities/Community-Services-and-Programs/Programs-suitable-for-you/Homelessness-and-Housing"
+      },
+      "social": {
+        "facebook": "https://www.facebook.com/campbelltowncity",
+        "linkedin": "https://www.linkedin.com/company/campbelltown-city-council",
+        "tiktok": "https://www.tiktok.com/@campbelltowncity"
+      },
+      "location": {
+        "suburb": "Campbelltown",
+        "lga": "Campbelltown",
+        "coverage": "Local"
+      },
+      "identifiers": {
+        "abn": null,
+        "acncLink": null
+      },
+      "flags": {
+        "aod": false,
+        "legal": false
+      },
+      "listedIn": null,
+      "geo": {
+        "lat": -34.06236,
+        "lng": 150.81932,
+        "approx": false
+      }
+    },
+    {
       "serviceName": "Macarthur Disability Services",
       "organisation": "Macarthur Disability Services",
       "logo": "https://oakdene.hubeasy.com.au/org-logos/macarthur-disability-services.png",
@@ -13945,6 +14605,41 @@
       "geo": {
         "lat": -34.06362,
         "lng": 150.8192,
+        "approx": false
+      }
+    },
+    {
+      "serviceName": "Macarthur Gateway Resource Services",
+      "organisation": "Marcia Women's Refuge Inc",
+      "logo": null,
+      "logoDark": false,
+      "category": "Housing / Homelessness",
+      "categoryGroup": "Housing & Homelessness",
+      "serviceType": "Housing / Homelessness Support",
+      "description": "Case management and outreach for Aboriginal women, children and families who are homeless, escaping domestic and family violence or working towards family restoration. Covers Campbelltown, Liverpool, Camden and Wollondilly. Phone first.",
+      "contact": {
+        "phone": "02 4628 0008",
+        "email": null,
+        "website": null
+      },
+      "social": {},
+      "location": {
+        "suburb": "Campbelltown",
+        "lga": "Campbelltown",
+        "coverage": "Regional"
+      },
+      "identifiers": {
+        "abn": null,
+        "acncLink": null
+      },
+      "flags": {
+        "aod": false,
+        "legal": false
+      },
+      "listedIn": null,
+      "geo": {
+        "lat": -34.06541,
+        "lng": 150.81728,
         "approx": false
       }
     },
@@ -14062,6 +14757,43 @@
         "lng": 150.81703,
         "approx": false
       }
+    },
+    {
+      "serviceName": "Macarthur Women with Children Service (Eden House and Vinchez Family Refuge)",
+      "organisation": "St Vincent de Paul Society",
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/st-vincent-de-paul-society.jpg",
+      "logoDark": false,
+      "category": "Domestic & Family Violence",
+      "categoryGroup": "Family, Children & DV",
+      "serviceType": "Women's refuge",
+      "description": "Two refuges for women and children who are homeless or escaping domestic and family violence in Campbelltown, Camden and Wollondilly, with early intervention, transitional housing and help to find a new home. Addresses are confidential. After hours, call the NSW Domestic Violence Line on 1800 65 64 63.",
+      "contact": {
+        "phone": "02 9820 9048",
+        "email": null,
+        "website": "https://www.nsw.gov.au/housing-and-construction/social-affordable/emergency-housing/find-a-specialist-homelessness-service"
+      },
+      "social": {
+        "facebook": "https://www.facebook.com/VinniesNSW",
+        "instagram": "https://www.instagram.com/vinniesnsw/",
+        "linkedin": "https://www.linkedin.com/company/vinniesnsw/",
+        "x": "https://twitter.com/VinniesNSW",
+        "youtube": "https://www.youtube.com/channel/UCmtFWDjJb_L9P9h9xx3Uerg"
+      },
+      "location": {
+        "suburb": null,
+        "lga": "Campbelltown",
+        "coverage": "Regional"
+      },
+      "identifiers": {
+        "abn": "91 161 127 340",
+        "acncLink": "https://www.acnc.gov.au/charity?search_text=91161127340"
+      },
+      "flags": {
+        "aod": false,
+        "legal": false
+      },
+      "listedIn": null,
+      "geo": null
     },
     {
       "serviceName": "Macarthur Women's Domestic Violence Court Advocacy Service (WDVCAS)",
@@ -19299,6 +20031,41 @@
       }
     },
     {
+      "serviceName": "Power Care Link Free Takeaway Meals",
+      "organisation": "Power Care Link",
+      "logo": null,
+      "logoDark": false,
+      "category": "Community Support",
+      "categoryGroup": "Other Support",
+      "serviceType": "Free meals",
+      "description": "Free takeaway meals and a community pantry on Wednesdays, 11am to 3pm. Phone to register first. Donations welcome.",
+      "contact": {
+        "phone": "0415 300 482",
+        "email": null,
+        "website": null
+      },
+      "social": {},
+      "location": {
+        "suburb": "Wetherill Park",
+        "lga": "Fairfield",
+        "coverage": "Local"
+      },
+      "identifiers": {
+        "abn": null,
+        "acncLink": null
+      },
+      "flags": {
+        "aod": false,
+        "legal": false
+      },
+      "listedIn": null,
+      "geo": {
+        "lat": -33.85207,
+        "lng": 150.88124,
+        "approx": false
+      }
+    },
+    {
       "serviceName": "Prairiewood Community Health Centre",
       "organisation": "South Western Sydney Local Health District",
       "logo": "https://oakdene.hubeasy.com.au/org-logos/south-western-sydney-local-health-district.png",
@@ -19978,6 +20745,37 @@
         "lng": 150.81377,
         "approx": false
       }
+    },
+    {
+      "serviceName": "Rent Choice Youth",
+      "organisation": "Homes NSW",
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/homes-nsw.svg",
+      "logoDark": false,
+      "category": "Housing / Homelessness",
+      "categoryGroup": "Housing & Homelessness",
+      "serviceType": "Private rental assistance",
+      "description": "Help with rent for up to three years, plus support from a support provider, so young people aged 16 to 24 who are homeless or at risk can set up their own private rental. Apply through a local youth support agency such as CORE (1800 074 922), Uniting Doorways for Youth (02 4629 5110) or Tharawal (02 4628 2837).",
+      "contact": {
+        "phone": "1800 422 322",
+        "email": null,
+        "website": "https://www.nsw.gov.au/departments-and-agencies/homes-nsw/social-housing-resources/rent-choice-youth"
+      },
+      "social": {},
+      "location": {
+        "suburb": null,
+        "lga": "NSW",
+        "coverage": "Statewide"
+      },
+      "identifiers": {
+        "abn": null,
+        "acncLink": null
+      },
+      "flags": {
+        "aod": false,
+        "legal": false
+      },
+      "listedIn": null,
+      "geo": null
     },
     {
       "serviceName": "Ronald McDonald House Charities Australia",
@@ -21112,6 +21910,43 @@
       }
     },
     {
+      "serviceName": "South West Sydney Tenants Advice and Advocacy Service (SWSTAAS)",
+      "organisation": "Macarthur Legal Centre",
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/macarthur-legal-centre.png",
+      "logoDark": false,
+      "category": "Legal",
+      "categoryGroup": "Legal & Justice",
+      "serviceType": "Tenancy advice and advocacy",
+      "description": "Free advice and advocacy for renters in Liverpool, Fairfield, Campbelltown, Camden and Wollondilly, including help at the Tribunal. Outreach at the Miller Hub and the Liverpool NCAT registry.",
+      "contact": {
+        "phone": "(02) 4628 1678",
+        "email": "sws_taas@maclegal.net.au",
+        "website": "https://maclegal.net.au/our-services/tenancy/"
+      },
+      "social": {
+        "facebook": "https://www.facebook.com/MacarthurLegal/"
+      },
+      "location": {
+        "suburb": "Miller",
+        "lga": "Liverpool",
+        "coverage": "Regional"
+      },
+      "identifiers": {
+        "abn": "52 551 005 502",
+        "acncLink": "https://www.acnc.gov.au/charity?search_text=52551005502"
+      },
+      "flags": {
+        "aod": false,
+        "legal": true
+      },
+      "listedIn": null,
+      "geo": {
+        "lat": -33.92029,
+        "lng": 150.8842,
+        "approx": false
+      }
+    },
+    {
       "serviceName": "South West Sydney Women's Centre",
       "organisation": "South West Sydney Women's Centre",
       "logo": "https://oakdene.hubeasy.com.au/org-logos/south-west-sydney-women-s-centre.png",
@@ -21173,6 +22008,43 @@
       "flags": {
         "aod": false,
         "legal": true
+      },
+      "listedIn": null,
+      "geo": null
+    },
+    {
+      "serviceName": "South Western Sydney Early Intervention and Tenancy Support Service",
+      "organisation": "Mission Australia",
+      "logo": null,
+      "logoDark": false,
+      "category": "Homelessness",
+      "categoryGroup": "Housing & Homelessness",
+      "serviceType": "Homelessness prevention",
+      "description": "Helps adults and families who are at risk of losing their home or have just become homeless, including women and children leaving violence. Also gives food vouchers to Liverpool residents.",
+      "contact": {
+        "phone": "02 8784 5400",
+        "email": null,
+        "website": "https://www.missionaustralia.com.au/servicedirectory/211-homelessness/early-intervention-and-tenancy-support-service-south-west-sydney"
+      },
+      "social": {
+        "facebook": "https://www.facebook.com/MissionAust/",
+        "instagram": "https://www.instagram.com/mission_aust/",
+        "linkedin": "https://www.linkedin.com/company/mission-australia/",
+        "x": "https://twitter.com/MissionAust",
+        "youtube": "https://www.youtube.com/MissionAust"
+      },
+      "location": {
+        "suburb": null,
+        "lga": "Liverpool",
+        "coverage": "Regional"
+      },
+      "identifiers": {
+        "abn": "15 000 002 522",
+        "acncLink": "https://www.acnc.gov.au/charity?search_text=15000002522"
+      },
+      "flags": {
+        "aod": false,
+        "legal": false
       },
       "listedIn": null,
       "geo": null
@@ -22125,6 +22997,41 @@
       "geo": null
     },
     {
+      "serviceName": "Staying Home Leaving Violence - Fairfield and Liverpool",
+      "organisation": "Justice Support Centre (formerly South West Sydney Legal Centre)",
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/justice-support-centre.svg",
+      "logoDark": false,
+      "category": "Domestic & Family Violence",
+      "categoryGroup": "Family, Children & DV",
+      "serviceType": "Staying Home Leaving Violence",
+      "description": "Helps women and children who have experienced domestic and family violence to stay safely in their own home after the violent person has left, with case management, safety planning and home security upgrades. Covers Fairfield, Liverpool and the Bankstown part of Canterbury-Bankstown. Self-referral or referral by another service.",
+      "contact": {
+        "phone": "02 9602 7795",
+        "email": null,
+        "website": "https://jsc.org.au"
+      },
+      "social": {
+        "facebook": "https://www.facebook.com/justicesupportcentrensw",
+        "instagram": "https://www.instagram.com/justsuppcntr/",
+        "linkedin": "https://www.linkedin.com/company/justice-support-centre"
+      },
+      "location": {
+        "suburb": null,
+        "lga": "Liverpool",
+        "coverage": "Regional"
+      },
+      "identifiers": {
+        "abn": "91 991 317 875",
+        "acncLink": "https://www.acnc.gov.au/charity?search_text=91991317875"
+      },
+      "flags": {
+        "aod": false,
+        "legal": false
+      },
+      "listedIn": null,
+      "geo": null
+    },
+    {
       "serviceName": "Staying Home Leaving Violence - Parramatta and Cumberland",
       "organisation": "Staying Home Leaving Violence program (NSW Department of Communities and Justice funded)",
       "logo": "https://oakdene.hubeasy.com.au/org-logos/staying-home-leaving-violence-program.svg",
@@ -22338,6 +23245,43 @@
         "legal": false
       },
       "listedIn": "ACNC (via On the Line); healthdirect",
+      "geo": null
+    },
+    {
+      "serviceName": "Supporting Recovery - South Western Sydney",
+      "organisation": "South Western Sydney PHN",
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/south-western-sydney-phn.svg",
+      "logoDark": true,
+      "category": "Domestic & Family Violence",
+      "categoryGroup": "Family, Children & DV",
+      "serviceType": "Counselling / Mental Health Support",
+      "description": "Free counselling and mental health support for adults, young people and children recovering from family, domestic or sexual violence, delivered by Anglicare Sydney and CatholicCare Sydney with hubs in Liverpool, Campbelltown and Fairfield. Not a crisis service. Self-referral by phone or online form, or through a GP.",
+      "contact": {
+        "phone": "1300 223 566",
+        "email": "referrals@supportingrecoverysws.org.au",
+        "website": "https://swsphn.com.au/what-we-do/supporting-recovery/"
+      },
+      "social": {
+        "facebook": "https://www.facebook.com/swsphn/",
+        "instagram": "https://www.instagram.com/swsphn/",
+        "linkedin": "https://au.linkedin.com/company/south-western-sydney-phn/",
+        "x": "https://twitter.com/SWSPHN",
+        "youtube": "https://www.youtube.com/c/southwesternsydneyphn"
+      },
+      "location": {
+        "suburb": null,
+        "lga": "South Western Sydney",
+        "coverage": "South Western Sydney"
+      },
+      "identifiers": {
+        "abn": "74 605 441 067",
+        "acncLink": "https://www.acnc.gov.au/charity?search_text=74605441067"
+      },
+      "flags": {
+        "aod": false,
+        "legal": false
+      },
+      "listedIn": null,
       "geo": null
     },
     {
@@ -24145,6 +25089,46 @@
       }
     },
     {
+      "serviceName": "The Salvation Army Liverpool Community Welfare Centre",
+      "organisation": "Salvation Army",
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/salvation-army.svg",
+      "logoDark": false,
+      "category": "Food and emergency relief",
+      "categoryGroup": "Other Support",
+      "serviceType": "Emergency relief, meals and food parcels",
+      "description": "Free takeaway breakfast and lunch on set days, low-cost fruit, vegetable and bread parcels, and food vouchers for people doing it tough. Book face to face or call the assessment line. The assessment line is (02) 8775 7988.",
+      "contact": {
+        "phone": "(02) 9601 2813",
+        "email": null,
+        "website": "https://www.salvationarmy.org.au/locations/church/greater-liverpool-corps/"
+      },
+      "social": {
+        "facebook": "https://www.facebook.com/SalvosAustralia/",
+        "instagram": "https://www.instagram.com/salvosaustralia/",
+        "linkedin": "https://www.linkedin.com/company/the-salvation-army-australia",
+        "youtube": "https://www.youtube.com/user/SalvArmyAUS"
+      },
+      "location": {
+        "suburb": "Liverpool",
+        "lga": "Liverpool",
+        "coverage": "Local"
+      },
+      "identifiers": {
+        "abn": null,
+        "acncLink": null
+      },
+      "flags": {
+        "aod": false,
+        "legal": false
+      },
+      "listedIn": null,
+      "geo": {
+        "lat": -33.9238,
+        "lng": 150.9195,
+        "approx": true
+      }
+    },
+    {
       "serviceName": "The Salvation Army Macquarie Fields Connect Centre",
       "organisation": "The Salvation Army Macquarie Fields Connect Centre",
       "logo": "https://oakdene.hubeasy.com.au/org-logos/the-salvation-army-macquarie-fields-connect-centre.svg",
@@ -24415,6 +25399,43 @@
         "lng": 150.99282,
         "approx": false
       }
+    },
+    {
+      "serviceName": "The Willow Women's Refuge (Liverpool)",
+      "organisation": "Wesley Mission",
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/wesley-mission.svg",
+      "logoDark": false,
+      "category": "Domestic & Family Violence",
+      "categoryGroup": "Family, Children & DV",
+      "serviceType": "Women's refuge",
+      "description": "Crisis accommodation in ten self-contained units, with support on site, for women and children escaping domestic and family violence in the Liverpool area. Opened December 2025. The address is confidential: call the NSW Domestic Violence Line (1800 65 64 63, 24 hours) or Link2home (1800 152 152) to be referred.",
+      "contact": {
+        "phone": "1800 656 463",
+        "email": null,
+        "website": "https://www.nsw.gov.au/ministerial-releases/new-liverpool-refuge-expands-support-for-victim-survivors"
+      },
+      "social": {
+        "facebook": "https://www.facebook.com/wesleymission/",
+        "instagram": "https://www.instagram.com/wesleymission/",
+        "linkedin": "https://au.linkedin.com/company/wesley-mission",
+        "x": "https://twitter.com/wesleymission",
+        "youtube": "https://www.youtube.com/channel/UCO1vb8zm-2XOWKijDA5dsYQ"
+      },
+      "location": {
+        "suburb": null,
+        "lga": "Liverpool",
+        "coverage": "Local"
+      },
+      "identifiers": {
+        "abn": "42 164 655 145",
+        "acncLink": "https://www.acnc.gov.au/charity?search_text=42164655145"
+      },
+      "flags": {
+        "aod": false,
+        "legal": false
+      },
+      "listedIn": null,
+      "geo": null
     },
     {
       "serviceName": "The Women's Housing Company",
@@ -25140,6 +26161,88 @@
       "geo": {
         "lat": -33.81414,
         "lng": 151.00162,
+        "approx": false
+      }
+    },
+    {
+      "serviceName": "Uniting Doorways for Men and Couples with Families - Macarthur",
+      "organisation": "Uniting",
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/uniting.svg",
+      "logoDark": false,
+      "category": "Housing / Homelessness",
+      "categoryGroup": "Housing & Homelessness",
+      "serviceType": "Family homelessness support",
+      "description": "Early intervention, crisis and transitional accommodation and help into a new home for men and couples with children who are homeless or at risk in Campbelltown, Camden and Wollondilly. Self-referral or referral by another service.",
+      "contact": {
+        "phone": "02 4629 5159",
+        "email": null,
+        "website": "https://www.nsw.gov.au/housing-and-construction/social-affordable/emergency-housing/find-a-specialist-homelessness-service"
+      },
+      "social": {
+        "facebook": "https://www.facebook.com/unitingnswact/",
+        "instagram": "https://www.instagram.com/weareuniting/",
+        "linkedin": "https://www.linkedin.com/company/uniting-nsw-act/",
+        "youtube": "https://www.youtube.com/UnitingCareNSWACT",
+        "tiktok": "https://www.tiktok.com/@weareuniting"
+      },
+      "location": {
+        "suburb": "Campbelltown",
+        "lga": "Campbelltown",
+        "coverage": "Regional"
+      },
+      "identifiers": {
+        "abn": "78 722 539 923",
+        "acncLink": "https://www.acnc.gov.au/charity?search_text=78722539923"
+      },
+      "flags": {
+        "aod": false,
+        "legal": false
+      },
+      "listedIn": null,
+      "geo": {
+        "lat": -34.0693,
+        "lng": 150.812,
+        "approx": true
+      }
+    },
+    {
+      "serviceName": "Uniting Doorways for Youth Macarthur",
+      "organisation": "Uniting",
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/uniting.svg",
+      "logoDark": false,
+      "category": "Housing / Homelessness",
+      "categoryGroup": "Housing & Homelessness",
+      "serviceType": "Youth homelessness service",
+      "description": "Help for young people aged 12 to 24 in Campbelltown, Camden and Wollondilly who are homeless or at risk, including young parents and young people leaving care: case management, crisis and transitional accommodation, and help into a rental, including Rent Choice Youth. Drop in on weekdays 9am to 5pm, no appointment needed.",
+      "contact": {
+        "phone": "02 4629 5110",
+        "email": "doorwaysyouthmac@uniting.org",
+        "website": "https://www.uniting.org/services/housing-and-homelessness/facility/uniting-doorways-for-youth-macarthur"
+      },
+      "social": {
+        "facebook": "https://www.facebook.com/unitingnswact/",
+        "instagram": "https://www.instagram.com/weareuniting/",
+        "linkedin": "https://www.linkedin.com/company/uniting-nsw-act/",
+        "youtube": "https://www.youtube.com/UnitingCareNSWACT",
+        "tiktok": "https://www.tiktok.com/@weareuniting"
+      },
+      "location": {
+        "suburb": "Campbelltown",
+        "lga": "Campbelltown",
+        "coverage": "Regional"
+      },
+      "identifiers": {
+        "abn": "78 722 539 923",
+        "acncLink": "https://www.acnc.gov.au/charity?search_text=78722539923"
+      },
+      "flags": {
+        "aod": false,
+        "legal": false
+      },
+      "listedIn": null,
+      "geo": {
+        "lat": -34.06236,
+        "lng": 150.81932,
         "approx": false
       }
     },
@@ -26368,6 +27471,43 @@
       }
     },
     {
+      "serviceName": "Wesley Homelessness Service for Families (Fairfield and Liverpool)",
+      "organisation": "Wesley Mission",
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/wesley-mission.svg",
+      "logoDark": false,
+      "category": "Homelessness",
+      "categoryGroup": "Housing & Homelessness",
+      "serviceType": "Family homelessness support",
+      "description": "Accommodation and case management for families and couples with children who are homeless or at risk, including families facing domestic violence. Covers Fairfield and Liverpool.",
+      "contact": {
+        "phone": "1300 259 789",
+        "email": "shswest@wesleymission.org.au",
+        "website": "https://www.wesleymission.org.au/get-support/housing-and-homelessness/homelessness-services-for-families/"
+      },
+      "social": {
+        "facebook": "https://www.facebook.com/wesleymission/",
+        "instagram": "https://www.instagram.com/wesleymission/",
+        "linkedin": "https://au.linkedin.com/company/wesley-mission",
+        "x": "https://twitter.com/wesleymission",
+        "youtube": "https://www.youtube.com/channel/UCO1vb8zm-2XOWKijDA5dsYQ"
+      },
+      "location": {
+        "suburb": null,
+        "lga": "Liverpool",
+        "coverage": "Regional"
+      },
+      "identifiers": {
+        "abn": "42 164 655 145",
+        "acncLink": "https://www.acnc.gov.au/charity?search_text=42164655145"
+      },
+      "flags": {
+        "aod": false,
+        "legal": false
+      },
+      "listedIn": null,
+      "geo": null
+    },
+    {
       "serviceName": "Wesley Mission - Mount Druitt",
       "organisation": "Wesley Mission",
       "logo": "https://oakdene.hubeasy.com.au/org-logos/wesley-mission.svg",
@@ -27418,6 +28558,40 @@
         "lng": 151.20277,
         "approx": false
       }
+    },
+    {
+      "serviceName": "Women's Housing Company Homelessness Support Services",
+      "organisation": "The Women’s Housing Company",
+      "logo": "https://oakdene.hubeasy.com.au/org-logos/the-womens-housing-company.svg",
+      "logoDark": false,
+      "category": "Homelessness",
+      "categoryGroup": "Housing & Homelessness",
+      "serviceType": "Women's homelessness support",
+      "description": "Case management, crisis and transitional housing for single women who are homeless or at risk, including women leaving violence. Strong focus on women from culturally diverse backgrounds in Liverpool and Fairfield.",
+      "contact": {
+        "phone": "(02) 9602 9160",
+        "email": "info@whss.org.au",
+        "website": "https://www.womenshousingcompany.org.au/homelessness/"
+      },
+      "social": {
+        "facebook": "https://www.facebook.com/womenshousingcompany/",
+        "linkedin": "https://www.linkedin.com/company/women's-housing-company-ltd/"
+      },
+      "location": {
+        "suburb": null,
+        "lga": "Liverpool",
+        "coverage": "Regional"
+      },
+      "identifiers": {
+        "abn": "38 002 704 056",
+        "acncLink": "https://www.acnc.gov.au/charity?search_text=38002704056"
+      },
+      "flags": {
+        "aod": false,
+        "legal": false
+      },
+      "listedIn": null,
+      "geo": null
     },
     {
       "serviceName": "Women's Legal Service NSW - Legal Help line",
