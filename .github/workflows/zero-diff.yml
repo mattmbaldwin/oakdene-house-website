@@ -1,41 +1,44 @@
 name: Zero difference
 
-# Website-editor rule: a stage changes HOW the site is edited, never WHAT it shows. This builds the PR's
-# merge-base with main and the PR head, and fails if any page differs as a parsed DOM.
+# Website-editor rule: a stage changes HOW the site is edited, never WHAT it shows. This builds the branch's
+# merge-base with the chosen base branch and the branch head, and fails if any page differs as a parsed DOM.
 # See scripts/check-zero-diff.mjs for exactly what is normalised.
 #
-# Skipped for Decap editor saves (cms/**) and HubEasy sync PRs (sync/**): those change content on purpose.
-# GitHub's branch filters only match the base branch, so the head-branch skip is the job's `if`.
+# Manual only since December 2026. The website-editor project is finished, and most pull requests now change what
+# the site shows on purpose (SEO, speed, directory), so running on every pull request only produced expected
+# failures. Run it when a change should leave every page identical (a refactor, a dependency or editor change):
+# Actions > Zero difference > Run workflow, pick the branch. Or locally: node scripts/check-zero-diff.mjs origin/main HEAD
 on:
-  pull_request:
-    branches: [main]
+  workflow_dispatch:
+    inputs:
+      base:
+        description: Branch to compare against
+        default: main
+        required: true
 
 permissions:
   contents: read
 
 concurrency:
-  group: zero-diff-${{ github.event.pull_request.number }}
+  group: zero-diff-${{ github.ref }}
   cancel-in-progress: true
 
 jobs:
   zero-diff:
-    if: ${{ !startsWith(github.head_ref, 'cms/') && !startsWith(github.head_ref, 'sync/') }}
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: ${{ github.event.pull_request.head.sha }}
           fetch-depth: 0
       - uses: actions/setup-node@v4
         with:
           node-version: 22
           cache: npm
       - run: npm ci
-      - name: Compare merge-base with PR head
+      - name: Compare merge-base with branch head
         env:
-          BASE_SHA: ${{ github.event.pull_request.base.sha }}
-          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+          BASE_BRANCH: ${{ inputs.base }}
         run: |
-          BASE=$(git merge-base "$BASE_SHA" "$HEAD_SHA")
-          echo "Baseline (merge-base): $BASE"
-          node scripts/check-zero-diff.mjs "$BASE" "$HEAD_SHA"
+          BASE=$(git merge-base "origin/$BASE_BRANCH" HEAD)
+          echo "Baseline (merge-base with $BASE_BRANCH): $BASE"
+          node scripts/check-zero-diff.mjs "$BASE" HEAD
