@@ -146,3 +146,57 @@ areaPages:
       description: '{count} community services with an office in Fairfield City: counselling, family and child health, housing, legal, migrant and multicultural support.'
     heading: Community services in Fairfield
     lead: '{count} support services with an office in Fairfield City, from Cabramatta and Carramar to Wetherill Park and Bonnyrigg. Phone and online services that cover everyone are in the full directory.'
+  - slug: liverpool
+    lga: Liverpool
+    suburbs: [Ashcroft, Austral, Badgerys Creek, Bradfield, Bringelly, Busby, Carnes Hill, Cartwright, Casula, Cecil Hills, Cecil Park, Chipping Norton, Denham Court, Edmondson Park, Green Valley, Greendale, Hammondville, Heckenberg, Hinchinbrook, Holsworthy, Horningsea Park, Hoxton Park, Kemps Creek, Leppington, Liverpool, Luddenham, Lurnea, Middleton Grange, Miller, Moorebank, Mount Pritchard, Pleasure Point, Prestons, Rossmore, Sadleir, Voyager Point, Wallacia, Warwick Farm, Wattle Grove, West Hoxton]
+    linkText: Liverpool
+    seo:
+      title: Free Community Services in Liverpool NSW | Oakdene
+      description: '{count} community services with an office in Liverpool: mental health and drug health, community health, family support and help for migrants and refugees.'
+    heading: Community services in Liverpool
+    lead: '{count} support services with an office in the Liverpool council area, from Liverpool and Miller to Austral and Moorebank. Phone and online services that cover everyone are in the full directory.'
+  - slug: canterbury-bankstown
+    lga: Canterbury-Bankstown
+    suburbs: [Ashbury, Bankstown, Bankstown Aerodrome, Bass Hill, Belfield, Belmore, Beverly Hills, Birrong, Campsie, Canterbury, Chester Hill, Chullora, Clemton Park, Condell Park, Croydon Park, Earlwood, East Hills, Georges Hall, Greenacre, Hurlstone Park, Kingsgrove, Lakemba, Lansdowne, Leightonfield, Milperra, Mount Lewis, Narwee, Padstow, Padstow Heights, Panania, Picnic Point, Potts Hill, Punchbowl, Regents Park, Revesby, Revesby Heights, Riverwood, Roselands, Sefton, Undercliffe, Villawood, Wiley Park, Yagoona]
+    linkText: Canterbury-Bankstown
+    seo:
+      title: Free Community Services, Canterbury-Bankstown | Oakdene
+      description: '{count} community services with an office in Canterbury-Bankstown: health, mental health, family support and migrant and multicultural services.'
+    heading: Community services in Canterbury-Bankstown
+    lead: '{count} support services with an office in Canterbury-Bankstown, from Bankstown and Campsie to Lakemba and Belmore. Phone and online services that cover everyone are in the full directory.'
+  - slug: parramatta
+    lga: Parramatta
+    suburbs: [Baulkham Hills, Beecroft, Camellia, Carlingford, Clyde, Constitution Hill, Dundas, Dundas Valley, Eastwood, Epping, Ermington, Granville, Harris Park, Lidcombe, Mays Hill, Melrose Park, Newington, North Parramatta, North Rocks, Northmead, Oatlands, Old Toongabbie, Parramatta, Pendle Hill, Rosehill, Rydalmere, Seven Hills, Silverwater, Sydney Olympic Park, Telopea, Toongabbie, Wentworth Point, Wentworthville, Westmead, Winston Hills]
+    linkText: Parramatta
+    seo:
+      title: Free Community Services in Parramatta NSW | Oakdene
+      description: '{count} community services with an office in Parramatta: mental health and AOD, health, legal, housing, family and multicultural support.'
+    heading: Community services in Parramatta
+    lead: '{count} support services with an office in the City of Parramatta, from Parramatta and Westmead to Harris Park and Granville. Phone and online services that cover everyone are in the full directory.'
+  - slug: blacktown
+    lga: Blacktown
+    suburbs: [Acacia Gardens, Angus, Arndell Park, Bidwill, Blackett, Blacktown, Bungarribee, Colebee, Dean Park, Dharruk, Doonside, Eastern Creek, Emerton, Glendenning, Glenwood, Grantham Farm, Hassall Grove, Hebersham, Huntingwood, Kellyville Ridge, Kings Langley, Kings Park, Lalor Park, Lethbridge Park, Marayong, Marsden Park, Melonba, Minchinbury, Mount Druitt, Nirimba Fields, Oakhurst, Parklea, Plumpton, Prospect, Quakers Hill, Richards, Riverstone, Rooty Hill, Ropes Crossing, Rouse Hill, Schofields, Seven Hills, Shalvey, Shanes Park, St Marys, Stanhope Gardens, Tallawong, The Ponds, Toongabbie, Tregear, Vineyard, Whalan, Willmot, Woodcroft]
+    linkText: Blacktown
+    seo:
+      title: Free Community Services in Blacktown NSW | Oakdene
+      description: '{count} community services with an office in Blacktown City: health, mental health and AOD, family, Aboriginal, housing and legal support.'
+    heading: Community services in Blacktown
+    lead: '{count} support services with an office in Blacktown City, from Blacktown and Mount Druitt to Doonside and St Marys. Phone and online services that cover everyone are in the full directory.'
+  - slug: campbelltown
+    lga: Campbelltown
+    suburbs: [Airds, Ambarvale, Bardia, Blair Athol, Blairmount, Bow Bowing, Bradbury, Campbelltown, Claymore, Denham Court, Eagle Vale, Edmondson Park, Englorie Park, Eschol Park, Gilead, Glen Alpine, Glenfield, Ingleburn, Kearns, Kentlyn, Leumeah, Long Point, Macarthur Heights, Macquarie Fields, Macquarie Links, Menangle Park, Minto, Minto Heights, Raby, Rosemeadow, Ruse, St Andrews, St Helens Park, Varroville, Wedderburn, Woodbine]
+    linkText: Campbelltown
+    seo:
+      title: Free Community Services in Campbelltown NSW | Oakdene
+      description: '{count} community services with an office in Campbelltown: mental health and AOD, community health and family and children''s support.'
+    heading: Community services in Campbelltown
+    lead: '{count} support services with an office in the City of Campbelltown, from Campbelltown and Minto to Ingleburn and Rosemeadow. Phone and online services that cover everyone are in the full directory.'
+  - slug: penrith
+    lga: Penrith
+    suburbs: [Agnes Banks, Badgerys Creek, Berkshire Park, Caddens, Cambridge Gardens, Cambridge Park, Castlereagh, Claremont Meadows, Colyton, Cranebrook, Emu Heights, Emu Plains, Erskine Park, Glenmore Park, Jamisontown, Jordan Springs, Kemps Creek, Kingswood, Leonay, Llandilo, Londonderry, Luddenham, Mount Vernon, Mulgoa, North St Marys, Orchard Hills, Oxley Park, Penrith, Regentville, St Clair, St Marys, Shanes Park, South Penrith, Wallacia, Werrington, Werrington County, Werrington Downs]
+    linkText: Penrith
+    seo:
+      title: Free Community Services in Penrith NSW | Oakdene
+      description: '{count} community services with an office in Penrith: mental health and AOD, community health and family support.'
+    heading: Community services in Penrith
+    lead: '{count} support services with an office in the City of Penrith, from Penrith and Kingswood to St Marys and Cranebrook. Phone and online services that cover everyone are in the full directory.'
