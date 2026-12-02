@@ -444,6 +444,11 @@ const hoursRows = [
 
       if (!res.ok) throw new Error('non-200');
 
+      // Conversion event for GA4 and Ad Grants (see src/lib/conversions.mjs). Never let analytics break the form.
+      try {
+        if (typeof window.gtag === 'function') window.gtag('event', 'generate_lead', { form: 'contact', reason: String(fd.get('reason') || '') });
+      } catch (_) {}
+
       form.style.display = 'none';
       submitBtn.disabled = false;
       submitBtn.textContent = 'Send message';
