@@ -113,9 +113,9 @@ test('content that does not match its schema is reported; a missing file only wa
   const dir = await mkdtemp(join(tmpdir(), 'cms-content-'));
   await mkdir(join(dir, 'src/content'), { recursive: true });
   const hours = {
-    kitchen: { days: 'd', hours: 'h', seoDays: 's', homeSummary: 'h', programsSummary: 'p', contactSummary: 'c' },
-    laundrette: { days: 'd', hours: 'h', lastEntry: 'l', seoDescription: 's', groupBookingDays: 'g', contactSummary: 'c' },
-    staplePacks: { day: 'd', hours: 'h', seoDay: 's', distributionDay: 'd', alsoRunningDay: 'a', contactSummary: 'c' },
+    kitchen: { days: 'd', hours: 'h', seoDays: 's', homeSummary: 'h', programsSummary: 'p', contactSummary: 'c', faqAnswer: 'f' },
+    laundrette: { days: 'd', hours: 'h', lastEntry: 'l', seoDescription: 's', groupBookingDays: 'g', contactSummary: 'c', faqAnswer: 'f' },
+    staplePacks: { day: 'd', hours: 'h', seoDay: 's', distributionDay: 'd', alsoRunningDay: 'a', contactSummary: 'c', faqAnswer: 'f' },
     clothingStore: { days: 'd', hours: 'h', contactSummary: 'c' },
     office: { days: 'd', hours: 'h', availability: 'a', notInSchema: 'x' },
   };

@@ -2,9 +2,10 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import Prose from '../components/Prose.astro';
 import faqsYaml from '../content/faqs.yaml?raw';
-import { FAQS_FILE, loadFaqs, faqPageSections } from '../lib/faqs.ts';
+import hours from '../content/opening-hours.json';
+import { FAQS_FILE, loadFaqs, faqPageSections, faqHours } from '../lib/faqs.ts';
 
-const sections = faqPageSections(loadFaqs(faqsYaml));
+const sections = faqPageSections(loadFaqs(faqsYaml, faqHours(hours)));
 ---
 
 <BaseLayout

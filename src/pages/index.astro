@@ -12,7 +12,7 @@ import Prose from '../components/Prose.astro';
 import allTestimonials from '../content/testimonials.json';
 import hours from '../content/opening-hours.json';
 import faqsYaml from '../content/faqs.yaml?raw';
-import { loadFaqs, homeFaqs } from '../lib/faqs.ts';
+import { loadFaqs, homeFaqs, faqHours } from '../lib/faqs.ts';
 import { pageContent, fieldSource } from '../lib/pages';
 import video from '../../docs/video-launch/content/video.json';
 
@@ -23,7 +23,7 @@ const { seo, hero, pathways, mission, impact, services: svc, steps, cta } = page
 const src = (path: string) => fieldSource(ID, path);
 
 const testimonials = allTestimonials.filter(t => t.page === 'home');
-const faqs = homeFaqs(loadFaqs(faqsYaml));
+const faqs = homeFaqs(loadFaqs(faqsYaml, faqHours(hours)));
 
 const stats = impact.stats;
 

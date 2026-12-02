@@ -59,6 +59,7 @@ export const openingHoursSchema = z
         homeSummary: text('Home page summary', `${SHOWN_ON} on the home page Kitchen card.`),
         programsSummary: text('Community Programs summary', `${SHOWN_ON} on the Community Programs page card.`),
         contactSummary: text('Contact page summary', `${SHOWN_ON} in the Contact page hours table.`),
+        faqAnswer: text('FAQ answer', `${SHOWN_ON} in the FAQ answer "When is the Kitchen open?", where it says {kitchen-hours}.`),
       })
       .meta({ title: 'Oakdene Kitchen' }),
     laundrette: z
@@ -69,6 +70,7 @@ export const openingHoursSchema = z
         seoDescription: text('Search description', 'The Laundrette sentence used in the search-engine description.'),
         groupBookingDays: text('Group booking days', `${SHOWN_ON} in the group bookings paragraph.`),
         contactSummary: text('Contact page summary', `${SHOWN_ON} in the Contact page hours table.`),
+        faqAnswer: text('FAQ answer', `${SHOWN_ON} in the FAQ answer "When is the Laundrette open?", where it says {laundrette-hours}.`),
       })
       .meta({ title: 'Oakdene Laundrette' }),
     staplePacks: z
@@ -79,6 +81,7 @@ export const openingHoursSchema = z
         distributionDay: text('Distribution day', `${SHOWN_ON} in "Packs are distributed …".`),
         alsoRunningDay: text('"Also running on" day', `${SHOWN_ON} in "Also running on …".`),
         contactSummary: text('Contact page summary', `${SHOWN_ON} in the Contact page hours table.`),
+        faqAnswer: text('FAQ answer', `${SHOWN_ON} in the FAQ answer "Can I get food to take home?", where it says {staple-packs-hours}.`),
       })
       .meta({ title: 'Staple Food Packs' }),
     clothingStore: z
@@ -121,7 +124,10 @@ export const faqsSchema = z
         z
           .strictObject({
             question: text('Question'),
-            answer: prose('Answer', 'Bold, italic and links only. Press Shift+Enter for a line break, not Enter.'),
+            answer: prose(
+              'Answer',
+              'Bold, italic and links only. Press Shift+Enter for a line break, not Enter. {kitchen-hours}, {laundrette-hours} and {staple-packs-hours} are filled in from Opening hours.',
+            ),
             section: z
               .string()
               .meta({ title: 'Section id', description: 'One of the section ids above, e.g. "general".', cms: { hidden: true } }),

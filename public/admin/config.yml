@@ -53,6 +53,10 @@ collections:
                 label: Contact page summary
                 hint: Shown word for word in the Contact page hours table.
                 widget: string
+              - name: faqAnswer
+                label: FAQ answer
+                hint: Shown word for word in the FAQ answer "When is the Kitchen open?", where it says {kitchen-hours}.
+                widget: string
           - name: laundrette
             label: Oakdene Laundrette
             widget: object
@@ -81,6 +85,10 @@ collections:
                 label: Contact page summary
                 hint: Shown word for word in the Contact page hours table.
                 widget: string
+              - name: faqAnswer
+                label: FAQ answer
+                hint: Shown word for word in the FAQ answer "When is the Laundrette open?", where it says {laundrette-hours}.
+                widget: string
           - name: staplePacks
             label: Staple Food Packs
             widget: object
@@ -108,6 +116,10 @@ collections:
               - name: contactSummary
                 label: Contact page summary
                 hint: Shown word for word in the Contact page hours table.
+                widget: string
+              - name: faqAnswer
+                label: FAQ answer
+                hint: Shown word for word in the FAQ answer "Can I get food to take home?", where it says {staple-packs-hours}.
                 widget: string
           - name: clothingStore
             label: Used Clothing Store
@@ -179,7 +191,7 @@ collections:
                 widget: string
               - name: answer
                 label: Answer
-                hint: Bold, italic and links only. Press Shift+Enter for a line break, not Enter.
+                hint: Bold, italic and links only. Press Shift+Enter for a line break, not Enter. {kitchen-hours}, {laundrette-hours} and {staple-packs-hours} are filled in from Opening hours.
                 widget: markdown
                 buttons:
                   - bold
