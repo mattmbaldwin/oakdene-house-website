@@ -27,12 +27,59 @@ export interface FaqData {
 
 const FAQ_KEYS = ['question', 'answer', 'section', 'showOnFaqPage', 'showOnHome', 'order'];
 
+/** The opening-hours phrases an answer may use, keyed by placeholder name ({kitchen-hours} and so on). */
+export type FaqHours = Record<string, string>;
+
+interface OpeningHoursForFaqs {
+  kitchen: { faqAnswer: string };
+  laundrette: { faqAnswer: string };
+  staplePacks: { faqAnswer: string };
+}
+
+/**
+ * The placeholders FAQ answers may contain, filled from src/content/opening-hours.json, so a service's hours are
+ * edited in one place (Opening hours) and the FAQ answers, the website chat and the pages stay in step.
+ */
+export function faqHours(hours: OpeningHoursForFaqs): FaqHours {
+  return {
+    'kitchen-hours': hours.kitchen.faqAnswer,
+    'laundrette-hours': hours.laundrette.faqAnswer,
+    'staple-packs-hours': hours.staplePacks.faqAnswer,
+  };
+}
+
+// {name}, or \{name\} if the editor escaped the braces when saving. {new} is the prose renderer's new-tab link
+// marker and is left for it; any other name must be a known placeholder, so a typo fails the build.
+const PLACEHOLDER = /\\?\{([a-z][a-z0-9-]*)\\?\}/g;
+
+function fillPlaceholders(answer: string, hours: FaqHours, fail: (message: string) => never): string {
+  return answer.replace(PLACEHOLDER, (match: string, name: string) => {
+    if (name === 'new') return match;
+    if (!Object.hasOwn(hours, name)) {
+      const known = Object.keys(hours).map((k) => `{${k}}`).join(', ') || 'none';
+      return fail(`unknown placeholder {${name}} (known: ${known})`);
+    }
+    return escapeProse(hours[name]);
+  });
+}
+
+// Every character the prose renderer treats as markup. Hours phrases are plain text typed in Opening hours, so a
+// bracket or asterisk there shows as itself instead of breaking the build or turning text bold.
+const PROSE_MARKUP = /[\\`*_{}[\]()#+\-.!<>|~]/g;
+
+function escapeProse(text: string): string {
+  return text.replace(PROSE_MARKUP, (c) => `\\${c}`);
+}
+
 function isObject(v: unknown): v is Record<string, unknown> {
   return typeof v === 'object' && v !== null && !Array.isArray(v);
 }
 
-/** Parse and check the FAQ file. Throws, naming the file and entry, on any missing, extra or wrong field. */
-export function loadFaqs(text: string, file = FAQS_FILE): FaqData {
+/**
+ * Parse and check the FAQ file. Throws, naming the file and entry, on any missing, extra or wrong field, or on a
+ * placeholder that `hours` does not supply. `answer` and `answerHtml` come back with the placeholders filled.
+ */
+export function loadFaqs(text: string, hours: FaqHours = {}, file = FAQS_FILE): FaqData {
   const fail = (message: string): never => {
     throw new Error(`${file}: ${message}`);
   };
@@ -68,10 +115,11 @@ export function loadFaqs(text: string, file = FAQS_FILE): FaqData {
     if (f.showOnFaqPage && !sectionIds.has(f.section as string)) {
       fail(`${where}: section "${f.section}" is not one of the listed sections`);
     }
+    const answer = fillPlaceholders(f.answer as string, hours, (message) => fail(`${where}: ${message}`));
     return {
       question: f.question as string,
-      answer: f.answer as string,
-      answerHtml: renderProse(f.answer as string, `${file} ${where} answer`),
+      answer,
+      answerHtml: renderProse(answer, `${file} ${where} answer`),
       section: f.section as string,
       showOnFaqPage: f.showOnFaqPage as boolean,
       showOnHome: f.showOnHome as boolean,

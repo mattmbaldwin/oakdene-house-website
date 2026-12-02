@@ -197,8 +197,8 @@ All images are in public/images/ and served from /images/
 - Wednesday 11:00am–12:30pm in-person
 - Thursday 11:00am–12:30pm in-person
 - Friday 5:00pm–6:30pm in-person
-- Source of truth: the `schedule` array in src/pages/services/life-choices-program.astro. If this list and the page disagree, the page is right; update this list.
-- AA and GA meeting times live in `aaSchedule` and `gaSchedule` in src/pages/services/aa-ga-meetings.astro. Do not copy them here.
+- Source of truth: HubEasy. Program times (Life Choices, DBT, AA and GA) reach the site through src/content/program-schedules.json, which the program sync workflow updates from HubEasy. Change times in HubEasy, never in that file or the pages. If this list and the page disagree, the page is right; update this list.
+- Service hours (Kitchen, Laundrette, Staple Food Packs, Used Clothing Store, office) live in src/content/opening-hours.json (Opening hours in /admin). FAQ answers use {kitchen-hours}, {laundrette-hours} and {staple-packs-hours}, filled from that file by src/lib/faqs.ts.
 
 ## Impact stats — use these exact numbers
 Both sets are confirmed by Simon. Updated 9 October 2026: individuals figure is 5,000+ on both the homepage and About page.

@@ -5,7 +5,8 @@
     "seoDays": "Tuesday to Thursday",
     "homeSummary": "every Tuesday, Wednesday and Thursday, 12pm–2pm",
     "programsSummary": "Tuesday to Thursday",
-    "contactSummary": "Tuesday–Thursday, 12pm–2pm"
+    "contactSummary": "Tuesday–Thursday, 12pm–2pm",
+    "faqAnswer": "Tuesday, Wednesday, and Thursday, 12pm–2pm"
   },
   "laundrette": {
     "days": "Tuesday to Thursday",
@@ -13,7 +14,8 @@
     "lastEntry": "1pm",
     "seoDescription": "Open Tuesday to Thursday, 12pm–2:30pm. Last entry 1pm.",
     "groupBookingDays": "Tuesday to Thursday",
-    "contactSummary": "Tuesday–Thursday, 12pm–2:30pm (last entry 1pm)"
+    "contactSummary": "Tuesday–Thursday, 12pm–2:30pm (last entry 1pm)",
+    "faqAnswer": "Tuesday to Thursday, 12pm–2:30pm (last entry 1pm)"
   },
   "staplePacks": {
     "day": "Every Friday",
@@ -21,7 +23,8 @@
     "seoDay": "every Friday",
     "distributionDay": "every Friday",
     "alsoRunningDay": "Fridays",
-    "contactSummary": "Every Friday, 12pm–1pm (commencing 17 April 2026)"
+    "contactSummary": "Every Friday, 12pm–1pm (commencing 17 April 2026)",
+    "faqAnswer": "every Friday, 12pm–1pm"
   },
   "clothingStore": {
     "days": "Tuesday, Wednesday, Thursday",

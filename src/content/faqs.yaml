@@ -106,21 +106,21 @@ faqs:
     showOnHome: false
     order: 11
   - question: When is the Kitchen open?
-    answer: Tuesday, Wednesday, and Thursday, 12pm–2pm. Free nutritious meals are
-      available to eligible community members.
+    answer: '{kitchen-hours}. Free nutritious meals are
+      available to eligible community members.'
     section: c
     showOnFaqPage: true
     showOnHome: false
     order: 12
   - question: When is the Laundrette open?
-    answer: Tuesday to Thursday, 12pm–2:30pm (last entry 1pm). Washing, drying, and
-      detergent are provided free of charge.
+    answer: '{laundrette-hours}. Washing, drying, and
+      detergent are provided free of charge.'
     section: c
     showOnFaqPage: true
     showOnHome: false
     order: 13
   - question: Can I get food to take home?
-    answer: Yes. Staple Food Packs are available every Friday, 12pm–1pm.
+    answer: Yes. Staple Food Packs are available {staple-packs-hours}.
     section: c
     showOnFaqPage: true
     showOnHome: false

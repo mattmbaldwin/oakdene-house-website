@@ -4,7 +4,10 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { renderProse, ProseError } from './prose.ts';
-import { loadFaqs, faqPageSections, homeFaqs } from './faqs.ts';
+import { loadFaqs, faqPageSections, homeFaqs, faqHours } from './faqs.ts';
+
+const HOURS = JSON.parse(readFileSync(new URL('../content/opening-hours.json', import.meta.url), 'utf8'));
+const FAQS_YAML = readFileSync(new URL('../content/faqs.yaml', import.meta.url), 'utf8');
 
 // protects: the four allowed marks render to the exact HTML the pages used to hard-code.
 // fails_when: a mark is dropped, mis-nested or wrapped in an extra element. no_claim: page layout.
@@ -90,7 +93,7 @@ test('anything else throws, naming the source', () => {
 // protects: the data file and its loader keep the two lists the site shows today.
 // fails_when: a question is lost, the home page shows a different 4, or an answer stops rendering.
 test('faqs.yaml loads: 26 FAQ-page questions in 6 sections, the same 4 on the home page', () => {
-  const data = loadFaqs(readFileSync(new URL('../content/faqs.yaml', import.meta.url), 'utf8'));
+  const data = loadFaqs(FAQS_YAML, faqHours(HOURS));
   assert.equal(data.faqs.length, 32);
   const sections = faqPageSections(data);
   assert.deepEqual(sections.map((s) => [s.id, s.faqs.length]), [['a', 6], ['b', 5], ['c', 5], ['d', 4], ['e', 4], ['f', 2]]);
@@ -122,4 +125,50 @@ test('scopeAttributes are added to every element, after its own attributes', () 
       '<a href="/e" target="_blank" rel="noopener noreferrer" data-astro-cid-abc123>d</a><br data-astro-cid-abc123>f',
   );
   assert.throws(() => renderProse('x', 'x', { scopeAttributes: ['onclick'] }), /not an Astro scope attribute/);
+});
+
+// protects: service hours in FAQ answers come from opening-hours.json and read exactly as they did when typed in.
+// fails_when: a placeholder is left unfilled, the wording changes, or an answer still carries its own hours.
+// no_claim: that the hours themselves are current (that is the Opening hours editor's job).
+test('FAQ hour placeholders are filled from opening-hours.json, word for word as before', () => {
+  const byQuestion = new Map(loadFaqs(FAQS_YAML, faqHours(HOURS)).faqs.map((f) => [f.question, f]));
+  assert.equal(
+    byQuestion.get('When is the Kitchen open?').answer,
+    'Tuesday, Wednesday, and Thursday, 12pm–2pm. Free nutritious meals are available to eligible community members.',
+  );
+  assert.equal(
+    byQuestion.get('When is the Laundrette open?').answerHtml,
+    'Tuesday to Thursday, 12pm–2:30pm (last entry 1pm). Washing, drying, and detergent are provided free of charge.',
+  );
+  assert.equal(byQuestion.get('Can I get food to take home?').answerHtml, 'Yes. Staple Food Packs are available every Friday, 12pm–1pm.');
+  for (const f of byQuestion.values()) assert.doesNotMatch(`${f.answer} ${f.answerHtml}`, /\{[a-z-]+-hours\}/, f.question);
+  // The source file holds no hours of its own for these three services.
+  assert.doesNotMatch(FAQS_YAML, /12pm–2pm|12pm–2:30pm|12pm–1pm/);
+});
+
+// protects: an editor's mistake fails the build instead of showing "{kitchen-hour}" on the live site.
+// fails_when: an unknown placeholder renders, escaped braces from the editor are not recognised, or a file with
+// placeholders loads without hours.
+test('loadFaqs fills placeholders, accepts editor-escaped braces and rejects unknown ones', () => {
+  const one = (answer) =>
+    `sections:\n  - id: a\n    heading: A\nfaqs:\n  - question: Q\n    answer: '${answer}'\n    section: a\n    showOnFaqPage: true\n    showOnHome: false\n    order: 1\n`;
+  const hours = { 'kitchen-hours': 'Tuesday, 12pm–2pm' };
+  assert.equal(loadFaqs(one('Open {kitchen-hours}.'), hours).faqs[0].answerHtml, 'Open Tuesday, 12pm–2pm.');
+  assert.equal(loadFaqs(one('Open \\{kitchen-hours\\}.'), hours).faqs[0].answer, 'Open Tuesday, 12pm–2pm.');
+  assert.throws(() => loadFaqs(one('Open {kitchen-hour}.'), hours), /faqs\[0\] \("Q"\): unknown placeholder/);
+  assert.throws(() => loadFaqs(one('Open {laundry-hours}.'), hours), /unknown placeholder \{laundry-hours\} \(known: \{kitchen-hours\}\)/);
+  assert.throws(() => loadFaqs(one('Open {kitchen-hours}.')), /unknown placeholder \{kitchen-hours\} \(known: none\)/);
+  assert.equal(loadFaqs(one('[Terms](/terms-of-use/){new}'), hours).faqs[0].answerHtml, '<a href="/terms-of-use/" target="_blank" rel="noopener noreferrer">Terms</a>');
+  assert.deepEqual(Object.keys(faqHours(HOURS)), ['kitchen-hours', 'laundrette-hours', 'staple-packs-hours']);
+});
+
+// protects: an Opening hours phrase is plain text. fails_when: a bracket, asterisk, brace or leading list or
+// heading mark in the phrase breaks the build, turns text bold, or is read as another placeholder.
+test('hours phrases with markup characters show as typed', () => {
+  const one = 'sections:\n  - id: a\n    heading: A\nfaqs:\n  - question: Q\n    answer: "{kitchen-hours}. Free."\n    section: a\n    showOnFaqPage: true\n    showOnHome: false\n    order: 1\n';
+  const html = (phrase) => loadFaqs(one, { 'kitchen-hours': phrase }).faqs[0].answerHtml;
+  assert.equal(html('Tues [not public holidays]'), 'Tues [not public holidays]. Free.');
+  assert.equal(html('*12pm*–2pm_'), '*12pm*–2pm_. Free.');
+  assert.equal(html('# Tues {laundrette-hours} <b>'), '# Tues {laundrette-hours} &lt;b&gt;. Free.');
+  assert.equal(html('- Tuesday'), '- Tuesday. Free.');
 });
