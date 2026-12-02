@@ -200,3 +200,21 @@ areaPages:
       description: '{count} community services with an office in Penrith: mental health and AOD, community health and family support.'
     heading: Community services in Penrith
     lead: '{count} support services with an office in the City of Penrith, from Penrith and Kingswood to St Marys and Cranebrook. Phone and online services that cover everyone are in the full directory.'
+  - slug: cumberland
+    lga: Cumberland
+    suburbs: [Auburn, Berala, Girraween, Granville, Greystanes, Guildford, Guildford West, Holroyd, Lidcombe, Mays Hill, Merrylands, Merrylands West, Pemulwuy, Pendle Hill, Prospect, Regents Park, Rookwood, Smithfield, South Granville, South Wentworthville, Toongabbie, Wentworthville, Westmead, Woodpark, Yennora]
+    linkText: Cumberland
+    seo:
+      title: Free Community Services in Cumberland NSW | Oakdene
+      description: '{count} community services with an office in Cumberland: migrant and multicultural services, health, mental health and AOD, and legal support.'
+    heading: Community services in Cumberland
+    lead: '{count} support services with an office in Cumberland, from Auburn and Merrylands to Granville and Westmead. Phone and online services that cover everyone are in the full directory.'
+  - slug: camden
+    lga: Camden
+    suburbs: [Bickley Vale, Bringelly, Camden, Camden South, Catherine Field, Cobbitty, Currans Hill, Elderslie, Ellis Lane, Gledswood Hills, Grasmere, Gregory Hills, Harrington Park, Kirkham, Leppington, Mount Annan, Narellan, Narellan Vale, Oran Park, Rossmore, Smeaton Grange, Spring Farm]
+    linkText: Camden
+    seo:
+      title: Free Community Services in Camden NSW | Oakdene
+      description: '{count} community services with an office in Camden: community health, mental health and family support.'
+    heading: Community services in Camden
+    lead: '{count} support services with an office in the Camden council area, from Narellan and Oran Park to Camden and Mount Annan. Phone and online services that cover everyone are in the full directory.'
