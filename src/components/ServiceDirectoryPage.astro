@@ -8,7 +8,7 @@ import CTABand from './CTABand.astro';
 import Prose from './Prose.astro';
 import directoryData from '../content/oakdene-service-directory.json';
 import { pageContent, fieldSource } from '../lib/pages';
-import { groupCounts, categoryPagesToBuild, fill } from '../lib/directory.mjs';
+import { groupCounts, categoryPagesToBuild, fill, directoryJsonLd, jsonLdScript } from '../lib/directory.mjs';
 
 interface Props {
   /** A category page's slug; leave out for the full directory. */
@@ -34,6 +34,14 @@ const title = current ? current.seo.title : seo.title;
 const description = current ? fill(current.seo.description, { count: total }) : seo.description;
 const heading = current ? current.heading : hero.heading;
 const lead = current ? fill(current.lead, { count: total }) : hero.lead.replace('{total}', String(total));
+
+// Structured data: this page as a CollectionPage holding an ItemList of the services it lists.
+const jsonLdHtml = jsonLdScript(directoryJsonLd({
+  name: title,
+  description,
+  path: current ? `/service-directory/${current.slug}/` : '/service-directory/',
+  services,
+}));
 
 // Suppress "by [organisation]" subtitle when one string contains the other
 function showOrg(serviceName: string, organisation: string): boolean {
@@ -618,6 +626,8 @@ const otherDirs = directoryData.otherDirectories.filter((d: any) => d.name !== '
   })();
 </script>
 
+<!-- Structured data goes last: on the full directory it is ~470 KB, and in <head> it would hold back the first paint. -->
+<script type="application/ld+json" set:html={jsonLdHtml} />
 </BaseLayout>
 
 <style>

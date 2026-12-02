@@ -34,3 +34,66 @@ export function groupsWithoutPage(categoryPages, services) {
 export function fill(text, values) {
   return text.replace(/\{(\w+)\}/g, (whole, key) => (key in values ? String(values[key]) : whole));
 }
+
+const SITE = 'https://oakdenehouse.org.au';
+const OAKDENE = { '@type': 'NGO', name: 'Oakdene House Foundation', url: SITE };
+
+/** Where a service is offered, as schema.org areaServed, or undefined when the feed doesn't say. */
+export function areaServed(location) {
+  const { suburb, lga, coverage } = location ?? {};
+  if (coverage === 'National') return { '@type': 'Country', name: 'Australia' };
+  if (coverage === 'Statewide') return { '@type': 'State', name: 'New South Wales' };
+  if (coverage === 'Telehealth') return undefined;
+  const place = (s) => (s && !/N\/A|anywhere|australia|unknown|varies/i.test(s) ? s.trim() : null);
+  const town = place(suburb);
+  const area = place(lga);
+  if (town) return { '@type': 'Place', name: [town, area && area !== town ? area : null, 'NSW'].filter(Boolean).join(', ') };
+  if (area) return { '@type': 'AdministrativeArea', name: `${area}, NSW` };
+  const region = place(coverage);
+  if (region && !['Local', 'Regional', 'Other NSW'].includes(region)) return { '@type': 'AdministrativeArea', name: `${region}, NSW` };
+  return undefined;
+}
+
+/**
+ * CollectionPage structured data for a directory page: an ItemList of the listed services, each a schema.org
+ * Service with its provider's phone and website. Empty fields are left out.
+ */
+export function directoryJsonLd({ name, description, path, services }) {
+  const clean = (o) => Object.fromEntries(Object.entries(o).filter(([, v]) => v !== undefined && v !== null && v !== ''));
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'CollectionPage',
+    name,
+    description,
+    url: new URL(path, SITE).href,
+    inLanguage: 'en-AU',
+    publisher: OAKDENE,
+    mainEntity: {
+      '@type': 'ItemList',
+      numberOfItems: services.length,
+      itemListElement: services.map((s, i) => ({
+        '@type': 'ListItem',
+        position: i + 1,
+        item: clean({
+          '@type': 'Service',
+          name: s.serviceName,
+          description: s.description || undefined,
+          serviceType: s.category || s.categoryGroup || undefined,
+          url: s.contact?.website || undefined,
+          areaServed: areaServed(s.location),
+          provider: clean({
+            '@type': 'Organization',
+            name: s.organisation || s.serviceName,
+            telephone: s.contact?.phone || undefined,
+            url: s.contact?.website || undefined,
+          }),
+        }),
+      })),
+    },
+  };
+}
+
+/** JSON for a <script type="application/ld+json">, with "<" escaped so text can't close the tag. */
+export function jsonLdScript(data) {
+  return JSON.stringify(data).replace(/</g, '\\u003c');
+}
