@@ -8,7 +8,7 @@ hero:
 notice:
   label: Client Privacy Notice
   text: Your privacy matters to us. Please read this notice before we begin.
-version: 'Version: April 2026'
+version: 'Version: December 2026'
 sections:
   - heading: Who we are
     blocks:
@@ -33,6 +33,25 @@ sections:
     blocks:
       - paragraph: Videos on our website are hosted on YouTube. We use YouTube's privacy-enhanced mode, so nothing loads from YouTube until you press play. Once you play a video, Google handles your information under its own privacy policy.
       - paragraph: We use Google Analytics, run through Cloudflare, to understand how our website is used, such as which pages are visited and how often our video is played. It does not collect your name or contact details, and we use what it tells us only to improve our website. You can turn it off with your browser's privacy settings or a content blocker.
+  - heading: Our website chat
+    blocks:
+      - paragraph: Our website has a chat, opened with the "Chat with us" button. It starts with an automated assistant (a computer program that uses artificial intelligence, not a person) that answers questions about our services and programs from the information on our website. During office hours, you may also be able to talk with a staff member. Please don't share personal details with the assistant, such as your name, address or health information.
+      - paragraph: 'This is what happens to your messages:'
+      - items:
+          - When you chat with the assistant, your messages are sent to Anthropic, the company whose AI writes the answers. We don't keep a copy of chats with the assistant. Under its terms for business customers, Anthropic does not use these chats to train its AI.
+          - Each message is checked automatically for signs that someone may be at risk. If a message suggests serious risk, the chat shows where to get help straight away, and we alert our on-call staff by text message and email. The alert says only that this happened and when. It does not include your messages or any details about you.
+          - If you ask to talk with a person, a staff member reads the chat, including your earlier messages with the assistant. We keep a temporary copy of the conversation and delete it automatically seven days after the chat ends.
+          - Before you are connected, we ask whether we can save a copy to help with any follow-up. If you say yes, we may keep it with your record, as we would notes from a phone call. If you say no, we don't save it, and the help you get is the same.
+          - A chat with a staff member is treated like a phone call. The confidentiality rules and the limits explained in this notice apply in the same way.
+          - The chat does not use cookies or store anything in your browser. Closing or refreshing the page ends the chat.
+          - To stop spam, Cloudflare Turnstile checks that a person is using the chat. It uses technical details from your browser, such as your internet address. We don't keep these details.
+          - We count chats, for example how many there are and what time they happen, to improve the service. These counts do not include anything you wrote.
+      - paragraph: 'These services run the chat for us:'
+      - items:
+          - Anthropic, which provides the automated assistant
+          - Cloudflare, which runs the chat and the spam check
+          - ClickSend and Resend, which send safety alerts to our staff (the alerts contain no information about you)
+      - paragraph: Anthropic is based in the United States, and Cloudflare handles data in several countries, so your messages may be processed outside Australia. Each of them is bound by its business agreement with us to protect this information.
   - heading: Why do we collect this information?
     blocks:
       - paragraph: 'We use your information to:'
