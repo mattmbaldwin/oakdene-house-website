@@ -28,6 +28,7 @@ Adding the Oakdene video (produced by Lead Story) to the homepage and a new watc
 - CMS: Decap CMS planned (for staff content editing via browser), not yet configured
 - Forms: Jotform embeds for referral and volunteering. The Contact page form is the one exception (see Forms)
 - No database and no server-side rendering. The only server code is the Cloudflare Pages Function in functions/api/contact.js
+- Website chat: HubSpeak, a separate Cloudflare Worker (HubEasy/hubspeak repo) at hubspeak.s-jarvis.workers.dev. BaseLayout loads its widget with one script tag; the chat's settings, hours and stop switch are in HubEasy (Admin > Website Chat). The site feeds it /chat-knowledge.json
 
 ## Build and deploy
 - The live site is published by the Cloudflare Pages project `oakdene-house-website` in Matt Baldwin's Cloudflare account (the account that also holds the oakdenehouse.org.au domain). That project builds from this repository, mattmbaldwin/oakdene-house-website, main branch
