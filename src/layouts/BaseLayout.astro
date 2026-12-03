@@ -6,7 +6,6 @@ import '../styles/global.css';
 import imageSizes from '../content/image-sizes.json';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
-// import ChatWidget from '../components/ChatWidget.astro';
 
 interface Props {
   title: string;
@@ -95,6 +94,8 @@ const ogImageUrl = new URL(ogImage, siteUrl).href;
       // Conversion events (form leads, phone taps, donate clicks) for GA4 and Ad Grants.
       import '../scripts/conversions';
     </script>
-    <!-- <ChatWidget /> -->
+    <!-- Website chat (HubSpeak). The Worker serves the widget and its settings; it hides itself when the chat is
+         switched off in HubEasy (Admin > Website Chat). No cookies or browser storage. -->
+    <script is:inline src="https://hubspeak.s-jarvis.workers.dev/widget.js?tenant=oakdene" defer></script>
   </body>
 </html>
