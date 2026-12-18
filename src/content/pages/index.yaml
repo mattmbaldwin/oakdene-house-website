@@ -3,10 +3,10 @@
 layout: home
 seo:
   title: Free Addiction Counselling & Support in Fairfield | Oakdene
-  description: Free counselling for gambling and alcohol addiction, plus free meals, laundry and food packs in Fairfield, Western Sydney. Call (02) 8717 0999.
+  description: Walk in to Oakdene at 29 Vine St, Fairfield. Free counselling, gambling and money help, plus free meals, laundry and food packs. No referral needed. Call (02) 8717 0999.
 hero:
-  heading: Practical support, real connection, and a place to take the next step.
-  subheading: Oakdene House Foundation supports people and families facing addiction, hardship, homelessness, and life challenges through practical help, counselling, community programs, and connection to the right support.
+  heading: Walk in. We're here in Fairfield.
+  subheading: Oakdene House Foundation is a free local charity at 29 Vine St, Fairfield. Drop in Monday to Friday, 9am to 5pm, and talk to our team about counselling, gambling, money worries, meals, laundry or clothing. You don't need an appointment or a referral.
   image:
     src: /images/hero/hero-centre-2.jpg
     alt: Oakdene House Foundation centre exterior
@@ -14,8 +14,8 @@ hero:
     - label: Get Support
       href: /contact/
       style: white
-    - label: Explore Services
-      href: /services/
+    - label: Find Us
+      href: /contact/
       style: white-outline
 pathways:
   heading: How can we help?
@@ -100,7 +100,7 @@ steps:
   listLabel: How support works at Oakdene
   items:
     - title: Connect
-      body: Reach out online, by phone, or in person.
+      body: Walk in to 29 Vine St, call us, or get in touch online. No referral needed.
     - title: Talk
       body: We listen, understand what is happening, and help identify needs.
     - title: Support
