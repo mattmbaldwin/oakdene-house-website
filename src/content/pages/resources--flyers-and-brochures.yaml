@@ -41,6 +41,27 @@ downloads:
       cover:
         src: /images/downloads/oakdene-life-choices-program-brochure-cover.jpg
         alt: Front of the Oakdene Life Choices Program brochure, with the words "Positive change. Stronger futures." over a photo of a group in the courtyard.
+    - title: Life Choices brochure (A4)
+      description: A full-colour guide to the free Life Choices group program, covering how to join, the six sessions, how to complete the program and how to find us.
+      file: /downloads/oakdene-life-choices-brochure-a4.pdf
+      fileDetails: PDF, 4 pages, 4.5 MB
+      cover:
+        src: /images/downloads/oakdene-life-choices-brochure-a4-cover.jpg
+        alt: Cover of the Life Choices brochure, showing chairs set out in a circle in the group room at Oakdene House.
+    - title: Life Choices folded brochure
+      description: A shorter version of the Life Choices brochure that prints on one A4 sheet, both sides, and folds in three.
+      file: /downloads/oakdene-life-choices-brochure-folded.pdf
+      fileDetails: PDF, 2 pages, 2.2 MB
+      cover:
+        src: /images/downloads/oakdene-life-choices-brochure-folded-cover.jpg
+        alt: Front panel of the Life Choices folded brochure, with the group room above a teal band.
+    - title: Life Choices program guide
+      description: The detailed guide for people starting Life Choices, with what each session covers, the group agreements and a page to keep track of your sessions.
+      file: /downloads/oakdene-life-choices-program-guide.pdf
+      fileDetails: PDF, 4 pages, 130 KB
+      cover:
+        src: /images/downloads/oakdene-life-choices-program-guide-cover.jpg
+        alt: First page of the Life Choices program guide.
   note: Need printed copies or a different format? [Contact our team](/contact/) and we will help.
 cta:
   heading: Need printed materials?
