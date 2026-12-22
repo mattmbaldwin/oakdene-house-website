@@ -39,7 +39,7 @@ const { seo, hero, downloads, cta } = page;
       <ul class="downloads__list" role="list">
         {downloads.items.map((item) => (
           <li class="download-card">
-            <img class="download-card__cover" src={item.cover.src} alt={item.cover.alt} loading="lazy" width="496" height="702" />
+            <img class="download-card__cover" src={item.cover.src} alt={item.cover.alt} loading="lazy" />
             <div class="download-card__body">
               <h3>{item.title}</h3>
               <p>{item.description}</p>
@@ -120,8 +120,11 @@ const { seo, hero, downloads, cta } = page;
   }
 
   .download-card__cover {
-    width: 100%;
-    height: auto;
+    display: block;
+    height: 254px;
+    width: auto;
+    max-width: 100%;
+    margin-inline: auto;
     border: 1px solid var(--color-secondary);
   }
 
@@ -159,7 +162,8 @@ const { seo, hero, downloads, cta } = page;
     }
 
     .download-card__cover {
-      max-width: 200px;
+      height: 220px;
+      margin-inline: 0;
     }
   }
 </style>

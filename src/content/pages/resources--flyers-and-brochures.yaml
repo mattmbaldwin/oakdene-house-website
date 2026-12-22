@@ -20,6 +20,20 @@ downloads:
       cover:
         src: /images/downloads/oakdene-impact-report-2026-cover.jpg
         alt: Cover of the Oakdene House Foundation impact report 2026, showing the front entrance of the centre at 29 Vine St, Fairfield.
+    - title: Counselling Programs flyer
+      description: Free, confidential counselling at Oakdene, including individual, gambling and financial counselling, the DBT group program and the Outpatients Program, and how to get started.
+      file: /downloads/oakdene-counselling-programs-flyer.pdf
+      fileDetails: PDF, 2 pages, 1.3 MB
+      cover:
+        src: /images/downloads/oakdene-counselling-programs-flyer-cover.jpg
+        alt: Front of the Oakdene Counselling Programs flyer, with the words "A space to talk openly" over a photo of the centre's lounge.
+    - title: Life Choices Program brochure
+      description: The six-week Life Choices group program, covering what to expect, the topics, who it is for, session times and how to join.
+      file: /downloads/oakdene-life-choices-program-brochure.pdf
+      fileDetails: PDF, 2 pages, 2.3 MB
+      cover:
+        src: /images/downloads/oakdene-life-choices-program-brochure-cover.jpg
+        alt: Front of the Oakdene Life Choices Program brochure, with the words "Positive change. Stronger futures." over a photo of a group in the courtyard.
   note: Need printed copies or a different format? [Contact our team](/contact/) and we will help.
 cta:
   heading: Need printed materials?
