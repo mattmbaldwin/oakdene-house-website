@@ -213,7 +213,7 @@ const W10_PAGES = [
   ['support-us', (d) => delete d.otherWays.cheque.text, 'otherWays.cheque.text'],
   ['need-help-now', (d) => delete d.emergency.number, 'emergency.number'],
   ['resources', (d) => delete d.available.videosLabel, 'available.videosLabel'],
-  ['resources--flyers-and-brochures', (d) => delete d.comingSoon.heading, 'comingSoon.heading'],
+  ['resources--flyers-and-brochures', (d) => delete d.downloads.heading, 'downloads.heading'],
   ['resources--information-sheets', (d) => delete d.cta.secondary, 'cta.secondary'],
   ['service-directory', (d) => delete d.filter.searchLabel, 'filter.searchLabel'],
 ];

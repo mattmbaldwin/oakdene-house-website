@@ -1434,7 +1434,7 @@ export const resourcesLayout = z
   })
   .meta({ title: 'Resources page' });
 
-// Layouts: resources/flyers-and-brochures.astro and resources/information-sheets.astro (same fields, own markup)
+// Layout: resources/information-sheets.astro
 const resourcePlaceholderLayout = (name, title) =>
   z
     .strictObject({
@@ -1452,7 +1452,34 @@ const resourcePlaceholderLayout = (name, title) =>
       cta: ctaBandW10({ subheading: true, secondary: name === 'information-sheets' }),
     })
     .meta({ title });
-export const flyersAndBrochuresLayout = resourcePlaceholderLayout('flyers-and-brochures', 'Flyers and Brochures page');
+// Layout: resources/flyers-and-brochures.astro. Each download is a file in public/downloads/ with a cover picture.
+const download = () =>
+  z
+    .strictObject({
+      title: text('Title'),
+      description: longText('Description'),
+      file: href('File', 'The PDF in public/downloads/, for example /downloads/oakdene-impact-report-2026.pdf.'),
+      fileDetails: text('File details', 'Shown next to the button, for example "PDF, 10 pages, 2 MB".'),
+      cover: image('Cover picture'),
+    })
+    .meta({ title: 'Download' });
+export const flyersAndBrochuresLayout = z
+  .strictObject({
+    layout: layoutField('flyers-and-brochures'),
+    seo: seo(),
+    hero: hero(),
+    downloads: z
+      .strictObject({
+        heading: heading(),
+        lead: prose('Line under the heading'),
+        buttonLabel: text('Button text', 'The same on every download, for example "Download PDF".'),
+        items: z.array(download()).min(1).meta({ title: 'Downloads', description: 'Shown in this order.', cms: { summary: '{{fields.title}}' } }),
+        note: prose('Note under the list'),
+      })
+      .meta({ title: 'Downloads' }),
+    cta: ctaBandW10({ subheading: true, secondary: false }),
+  })
+  .meta({ title: 'Flyers and Brochures page' });
 export const informationSheetsLayout = resourcePlaceholderLayout('information-sheets', 'Information Sheets page');
 
 // Layout: service-directory.astro (the listing comes from oakdene-service-directory.json, written by its sync)

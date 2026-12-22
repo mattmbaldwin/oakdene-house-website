@@ -8,7 +8,7 @@ import { pageContent, fieldSource } from '../../lib/pages';
 const ID = 'resources--flyers-and-brochures';
 const page = await pageContent(ID, 'flyers-and-brochures');
 const src = (path: string) => fieldSource(ID, path);
-const { seo, hero, comingSoon, cta } = page;
+const { seo, hero, downloads, cta } = page;
 ---
 
 <BaseLayout
@@ -30,19 +30,28 @@ const { seo, hero, comingSoon, cta } = page;
     </div>
   </section>
 
-  <section class="section" aria-labelledby="flyers-heading">
+  <section class="section" aria-labelledby="downloads-heading">
     <div class="container">
-      <div class="placeholder-content">
-        <div class="placeholder-icon" aria-hidden="true">
-          <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
-        </div>
-        <h2 id="flyers-heading">{comingSoon.heading}</h2>
-        <p>{comingSoon.text}</p>
-        <div class="btn-group">
-          <a href={comingSoon.contact.href} class="btn btn--primary">{comingSoon.contact.label}</a>
-          <a href={comingSoon.back.href} class="btn btn--secondary">{comingSoon.back.label}</a>
-        </div>
+      <div class="downloads__intro">
+        <h2 id="downloads-heading">{downloads.heading}</h2>
+        <p><Prose md={downloads.lead} source={src('downloads.lead')} /></p>
       </div>
+      <ul class="downloads__list" role="list">
+        {downloads.items.map((item) => (
+          <li class="download-card">
+            <img class="download-card__cover" src={item.cover.src} alt={item.cover.alt} loading="lazy" />
+            <div class="download-card__body">
+              <h3>{item.title}</h3>
+              <p>{item.description}</p>
+              <div class="download-card__actions">
+                <a href={item.file} class="btn btn--primary" aria-label={`${downloads.buttonLabel}: ${item.title}`}>{downloads.buttonLabel}</a>
+                <span class="download-card__details">{item.fileDetails}</span>
+              </div>
+            </div>
+          </li>
+        ))}
+      </ul>
+      <p class="downloads__note"><Prose md={downloads.note} source={src('downloads.note')} /></p>
     </div>
   </section>
 
@@ -76,29 +85,85 @@ const { seo, hero, comingSoon, cta } = page;
     margin-bottom: 0;
   }
 
-  .placeholder-content {
-    max-width: 560px;
-    text-align: center;
-    margin-inline: auto;
-    padding: 48px 32px;
+  .downloads__intro {
+    max-width: 640px;
+    margin-bottom: 40px;
   }
 
-  .placeholder-icon {
-    color: var(--color-secondary);
+  .downloads__intro h2 {
+    color: var(--color-primary);
+    margin-bottom: 10px;
+  }
+
+  .downloads__list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: grid;
+    gap: 28px;
+  }
+
+  .download-card {
+    display: grid;
+    grid-template-columns: 180px 1fr;
+    gap: 32px;
+    align-items: center;
+    background: var(--color-white);
+    border-radius: 10px;
+    box-shadow: 0 2px 12px rgba(0,62,81,0.08);
+    padding: 24px;
+    transition: box-shadow 0.2s ease;
+  }
+
+  .download-card:hover {
+    box-shadow: 0 4px 20px rgba(0,62,81,0.14);
+  }
+
+  .download-card__cover {
+    display: block;
+    height: 254px;
+    width: auto;
+    max-width: 100%;
+    margin-inline: auto;
+    border: 1px solid var(--color-secondary);
+  }
+
+  .download-card h3 {
+    color: var(--color-primary);
+    margin-bottom: 8px;
+  }
+
+  .download-card p {
+    max-width: 620px;
     margin-bottom: 20px;
   }
 
-  .placeholder-content h2 {
-    font-size: 1.5rem;
-    font-weight: 600;
-    color: var(--color-primary);
-    margin-bottom: 14px;
+  .download-card__actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 16px;
   }
 
-  .placeholder-content p {
-    font-size: 1rem;
-    color: var(--color-text);
-    line-height: 1.7;
-    margin-bottom: 28px;
+  .download-card__details {
+    font-size: 0.9375rem;
+    color: var(--color-muted);
+  }
+
+  .downloads__note {
+    margin-top: 36px;
+    color: var(--color-muted);
+  }
+
+  @media (max-width: 640px) {
+    .download-card {
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+
+    .download-card__cover {
+      height: 220px;
+      margin-inline: 0;
+    }
   }
 </style>

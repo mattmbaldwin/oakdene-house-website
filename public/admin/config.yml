@@ -6599,44 +6599,69 @@ collections:
                   - italic
                   - link
                 editor_components: []
-          - name: comingSoon
-            label: Coming soon box
+          - name: downloads
+            label: Downloads
             widget: object
             fields:
               - name: heading
                 label: Heading
                 widget: string
-              - name: text
-                label: Text
-                widget: text
-              - name: contact
-                label: First button
-                widget: object
+              - name: lead
+                label: Line under the heading
+                widget: markdown
+                buttons:
+                  - bold
+                  - italic
+                  - link
+                editor_components: []
+              - name: buttonLabel
+                label: Button text
+                hint: The same on every download, for example "Download PDF".
+                widget: string
+              - name: items
+                label: Downloads
+                hint: Shown in this order.
+                widget: list
+                summary: "{{fields.title}}"
+                label_singular: Download
                 fields:
-                  - name: label
-                    label: Text
+                  - name: title
+                    label: Title
                     widget: string
-                  - name: href
-                    label: Goes to
-                    hint: "A page on this site (/contact/), a web address (https://…), mailto: or tel:."
+                  - name: description
+                    label: Description
+                    widget: text
+                  - name: file
+                    label: File
+                    hint: The PDF in public/downloads/, for example /downloads/oakdene-impact-report-2026.pdf.
                     widget: string
                     pattern:
                       - ^(?:https?:\/\/[^\s<>"]+|mailto:[^\s<>"]+|tel:\+?[0-9]+|\/[^\s<>"]*|#[^\s<>"]*)$
                       - Must match ^(?:https?:\/\/[^\s<>"]+|mailto:[^\s<>"]+|tel:\+?[0-9]+|\/[^\s<>"]*|#[^\s<>"]*)$
-              - name: back
-                label: Second button
-                widget: object
-                fields:
-                  - name: label
-                    label: Text
+                  - name: fileDetails
+                    label: File details
+                    hint: Shown next to the button, for example "PDF, 10 pages, 2 MB".
                     widget: string
-                  - name: href
-                    label: Goes to
-                    hint: "A page on this site (/contact/), a web address (https://…), mailto: or tel:."
-                    widget: string
-                    pattern:
-                      - ^(?:https?:\/\/[^\s<>"]+|mailto:[^\s<>"]+|tel:\+?[0-9]+|\/[^\s<>"]*|#[^\s<>"]*)$
-                      - Must match ^(?:https?:\/\/[^\s<>"]+|mailto:[^\s<>"]+|tel:\+?[0-9]+|\/[^\s<>"]*|#[^\s<>"]*)$
+                  - name: cover
+                    label: Cover picture
+                    widget: object
+                    fields:
+                      - name: src
+                        label: Image file
+                        widget: image
+                        choose_url: false
+                      - name: alt
+                        label: Alt text
+                        hint: Describes the image for people who use screen readers.
+                        widget: string
+              - name: note
+                label: Note under the list
+                widget: markdown
+                buttons:
+                  - bold
+                  - italic
+                  - link
+                editor_components: []
           - name: cta
             label: Call to action band
             widget: object
