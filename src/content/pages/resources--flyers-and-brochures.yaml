@@ -1,21 +1,26 @@
 # Words for /resources/flyers-and-brochures/. Layout: src/pages/resources/flyers-and-brochures.astro.
+# Each download's file goes in public/downloads/ and its cover picture in public/images/downloads/.
 layout: flyers-and-brochures
 seo:
   title: Flyers and Brochures — Oakdene House Foundation
-  description: Oakdene House Foundation flyers and brochures. Contact us for printed materials.
+  description: Download Oakdene House Foundation's impact report, flyers and brochures, free to read, print and share.
 hero:
   breadcrumb: Flyers and Brochures
   heading: Flyers and Brochures
-  lead: Printed and digital materials about Oakdene House services.
-comingSoon:
-  heading: Coming soon
-  text: Flyers and brochures will be available here. Please contact us if you need printed materials — we will be happy to help.
-  contact:
-    label: Contact Us
-    href: /contact/
-  back:
-    label: Back to Resources
-    href: /resources/
+  lead: Reports, flyers and brochures about Oakdene House, free to download, print and share.
+downloads:
+  heading: Downloads
+  lead: Everything here is free to read, print and share with anyone who might find it useful.
+  buttonLabel: Download PDF
+  items:
+    - title: Impact report 2026
+      description: Oakdene's year in 2026, covering counselling and recovery groups, community support, volunteers, partners and what comes next in 2027.
+      file: /downloads/oakdene-impact-report-2026.pdf
+      fileDetails: PDF, 10 pages, 2 MB
+      cover:
+        src: /images/downloads/oakdene-impact-report-2026-cover.jpg
+        alt: Cover of the Oakdene House Foundation impact report 2026, showing the front entrance of the centre at 29 Vine St, Fairfield.
+  note: Need printed copies or a different format? [Contact our team](/contact/) and we will help.
 cta:
   heading: Need printed materials?
   subheading: Contact our team and we will arrange what you need.
